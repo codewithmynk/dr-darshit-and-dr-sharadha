@@ -708,10 +708,10 @@ const html = `
     <p class="lead-gu" lang="gu" style="margin-top:.75rem;color:var(--gold-bright)">${esc(C.ui.journeySub.gu)}</p>
     <p class="lead-en" lang="en" style="margin-top:.5rem;color:var(--gold-bright)">${esc(C.ui.journeySub.en)}</p>
     <div class="day-tabs" role="tablist" aria-label="Event days">
-      ${C.days.map((d, i) => `<button type="button" class="day-tab" role="tab" data-day="${d.id}" aria-selected="${i === 0}">${both(d.tab)}</button>`).join("")}
-      <button type="button" class="day-tab" role="tab" data-day="all" aria-selected="false">${both(C.ui.allDays)}</button>
+      <button type="button" class="day-tab" role="tab" data-day="all" aria-selected="true">${both(C.ui.allDays)}</button>
+      ${C.days.map(d => `<button type="button" class="day-tab" role="tab" data-day="${d.id}" aria-selected="false">${both(d.tab)}</button>`).join("")}
     </div>
-    <div id="scheduleBody">${renderEvents("day-1")}</div>
+    <div id="scheduleBody">${renderEvents("all")}</div>
   </div>
 </section>
 
