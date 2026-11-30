@@ -14,6 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Mukta+Vaani:wght@400;500;600&family=Rasa:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="a/royal-gate.jpg" fetchpriority="high">
 <link rel="preload" as="image" href="a/couple-engagement.jpg" fetchpriority="high">
 <link rel="prefetch" href="a/door-santoor.1972965edd.mp3">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -82,50 +83,39 @@ section::before{content:"";position:absolute;inset:0;pointer-events:none;opacity
 [data-reveal=clip]{clip-path:inset(0 0 100% 0);transform:translateY(12px)}
 [data-reveal].in{opacity:1;transform:none;clip-path:inset(0 0 0 0)}
 
-/* ---------- custom emerald & gold royal gate ---------- */
-.door-stage{position:fixed;inset:0;z-index:60;overflow:hidden;cursor:pointer;background:var(--emerald-deep);perspective:2000px}
+/* ---------- custom royal emerald palace gate ---------- */
+.door-stage{position:fixed;inset:0;z-index:60;overflow:hidden;cursor:pointer;
+  background:radial-gradient(ellipse at 50% 50%,#143d30 0%,var(--emerald-deep) 78%);perspective:2000px}
 .door-stage.leaving{pointer-events:none}
-.door-frame{position:absolute;inset:0;perspective:2000px}
+.door-frame{position:absolute;top:0;bottom:0;left:50%;width:min(100vw,calc(100svh * 2 / 3));transform:translateX(-50%);perspective:2000px;
+  box-shadow:0 0 80px rgba(0,0,0,.75)}
+@media(max-aspect-ratio:2/3){.door-frame{width:100vw}}
 .door-half{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;backface-visibility:hidden;
-  background:radial-gradient(circle at 100% 50%,rgba(212,175,55,.16),transparent 58%),
-    linear-gradient(160deg,#133a2e 0%,#0b261e 55%,#071812 100%);
-  box-shadow:inset 0 0 60px rgba(0,0,0,.55);
   transition:transform 1.45s cubic-bezier(.45,0,.2,1) .25s}
-.door-half.l{left:0;transform-origin:left center;border-right:1.5px solid rgba(243,220,155,.5)}
-.door-half.r{right:0;transform-origin:right center;border-left:1.5px solid rgba(243,220,155,.5);
-  background:radial-gradient(circle at 0% 50%,rgba(212,175,55,.16),transparent 58%),
-    linear-gradient(200deg,#133a2e 0%,#0b261e 55%,#071812 100%)}
+.door-half.l{left:0;transform-origin:left center;border-right:1px solid rgba(243,220,155,.45)}
+.door-half.r{right:0;transform-origin:right center;border-left:1px solid rgba(243,220,155,.45)}
 .door-stage.leaving .door-half.l{transform:rotateY(102deg)}
 .door-stage.leaving .door-half.r{transform:rotateY(-102deg)}
-.door-half::before{content:"";position:absolute;inset:18px;border:1.5px solid rgba(243,220,155,.4);pointer-events:none}
-.door-half.l::before{border-right:0;border-radius:16px 0 0 16px}
-.door-half.r::before{border-left:0;border-radius:0 16px 16px 0}
-.door-half::after{content:"";position:absolute;inset:0;opacity:.07;pointer-events:none;
-  background-image:radial-gradient(circle at 14px 14px,var(--gold-bright) 1.5px,transparent 1.6px),
-    linear-gradient(45deg,transparent 47%,var(--gold) 49%,var(--gold) 51%,transparent 53%),
-    linear-gradient(-45deg,transparent 47%,var(--gold) 49%,var(--gold) 51%,transparent 53%);
-  background-size:28px 28px}
-.door-arch{position:absolute;top:10%;bottom:10%;width:min(76%,300px);border:1.5px solid rgba(243,220,155,.32);pointer-events:none}
-.door-half.l .door-arch{right:22px;border-right:0;border-radius:180px 0 0 24px;
-  background:linear-gradient(to left,rgba(109,24,43,.28),transparent 70%)}
-.door-half.r .door-arch{left:22px;border-left:0;border-radius:0 180px 24px 0;
-  background:linear-gradient(to right,rgba(109,24,43,.28),transparent 70%)}
+.door-half img.gate-img{position:absolute;top:0;bottom:0;width:200%;height:100%;max-width:none;object-fit:cover;user-select:none;-webkit-user-drag:none}
+.door-half.l img.gate-img{left:0;object-position:center center}
+.door-half.r img.gate-img{right:0;object-position:center center}
 .door-shade{position:absolute;inset:0;background:#000;opacity:0;transition:opacity 1.45s cubic-bezier(.45,0,.2,1) .25s}
 .door-stage.leaving .door-shade{opacity:.65}
 .door-toran{position:absolute;top:0;left:0;right:0;height:64px;pointer-events:none;transition:opacity .45s}
-.door-toran .toran{color:var(--gold-bright);opacity:.9}
+.door-toran .toran{color:var(--gold-bright);opacity:.92}
 .door-stage.leaving .door-toran{opacity:0}
-.medal{position:absolute;top:48%;width:clamp(146px,34vw,210px);aspect-ratio:1;transform:translateY(-50%);pointer-events:none;
-  filter:drop-shadow(0 14px 28px rgba(0,0,0,.55))}
-.door-half.l .medal{right:calc(clamp(146px,34vw,210px) / -2)}
-.door-half.r .medal{left:calc(clamp(146px,34vw,210px) / -2)}
+.medal{position:absolute;top:50%;width:clamp(140px,33vw,196px);aspect-ratio:1;transform:translateY(-50%);pointer-events:none;
+  filter:drop-shadow(0 14px 28px rgba(0,0,0,.6))}
+.door-half.l .medal{right:calc(clamp(140px,33vw,196px) / -2)}
+.door-half.r .medal{left:calc(clamp(140px,33vw,196px) / -2)}
 .medal svg{width:100%;height:100%;display:block}
-.door-open-btn{position:absolute;left:50%;top:48%;width:clamp(146px,34vw,210px);aspect-ratio:1;transform:translate(-50%,-50%);
+.door-open-btn{position:absolute;left:50%;top:50%;width:clamp(140px,33vw,196px);aspect-ratio:1;transform:translate(-50%,-50%);
   border:0;background:transparent;border-radius:50%;cursor:pointer}
 .door-open-btn:focus-visible{outline:2px solid var(--gold-bright);outline-offset:6px}
-.door-prompt{position:absolute;left:50%;top:calc(48% + clamp(96px,22vw,136px));transform:translateX(-50%);
-  padding:.5rem 1.25rem;border-radius:999px;border:1px solid rgba(243,220,155,.45);background:rgba(109,24,43,.85);
-  color:var(--gold-bright);font-size:.85rem;letter-spacing:.12em;white-space:nowrap;pointer-events:none;transition:opacity .4s}
+.door-prompt{position:absolute;left:50%;top:calc(50% + clamp(92px,21vw,126px));transform:translateX(-50%);
+  padding:.5rem 1.25rem;border-radius:999px;border:1px solid rgba(243,220,155,.55);background:rgba(109,24,43,.9);
+  color:var(--gold-bright);font-size:.85rem;letter-spacing:.12em;white-space:nowrap;pointer-events:none;
+  box-shadow:0 8px 24px rgba(0,0,0,.45);transition:opacity .4s}
 .door-prompt .gu{font-size:1rem;letter-spacing:0}
 .door-stage.leaving .door-prompt{opacity:0}
 .ripple{position:absolute;inset:0;border-radius:50%;border:2px solid rgba(243,220,155,.8);animation:ripple 2.8s ease-out infinite}
@@ -233,6 +223,8 @@ section::before{content:"";position:absolute;inset:0;pointer-events:none;opacity
 .ev-card.hastmelap{background:linear-gradient(180deg,rgba(133,30,52,.94),rgba(79,15,30,.96));border-color:rgba(243,220,155,.7)}
 .ev-num{position:absolute;top:1rem;right:1.25rem;font-family:var(--display);font-size:.78rem;letter-spacing:.12em;color:var(--gold-bright);opacity:.6}
 .ev-card .art{margin:0 auto 1.25rem;display:flex;justify-content:center;position:relative}
+.ev-img{width:clamp(136px,36vw,176px);aspect-ratio:1;object-fit:cover;border-radius:1.15rem;border:1.5px solid rgba(243,220,155,.42);
+  box-shadow:0 12px 26px rgba(0,0,0,.38);user-select:none;-webkit-user-drag:none}
 .ev-card .ev-name-gu{font-family:var(--gu-display);font-size:clamp(1.65rem,5vw,2.1rem);color:var(--ivory);margin-top:.4rem}
 .ev-card .ev-name-en{font-family:var(--display);font-size:1.45rem;font-weight:600;color:var(--ivory);margin-top:.4rem}
 .ev-card .ev-time{display:inline-flex;align-items:center;gap:.4rem;margin-top:.85rem;padding:.38rem 1rem;border-radius:999px;
@@ -448,7 +440,7 @@ const CONFIG = {
     { id: "day-1", tab: { gu: "૪ ડિસેમ્બર · શુક્રવાર", en: "4 Dec · Fri" }, mood: "sacred",
       title: { gu: "પહેલો દિવસ · કારતક વદ ૧૧, શુક્રવાર, ૪ ડિસેમ્બર ૨૦૨૬", en: "Day One · Friday, 4 December 2026" },
       events: [
-        { id: "mehendi", art: null, time: { gu: "બપોરે ૧:૦૦ કલાકે", en: "1:00 PM" },
+        { id: "mehendi", art: "evMehendi", featured: true, time: { gu: "બપોરે ૧:૦૦ કલાકે", en: "1:00 PM" },
           kicker: { gu: "મંગળ પ્રસંગોનો પ્રારંભ", en: "The celebrations begin" },
           name: { gu: "મહેંદી", en: "Mehendi" },
           text: { gu: "સોહાગણ અને સખીઓ સાથે તૃપ્તિના હાથમાં શુકનવંતી મહેંદીના રંગ સાથે માંગલિક પ્રસંગોનો શુભ પ્રારંભ થશે.",
@@ -457,22 +449,22 @@ const CONFIG = {
     { id: "day-2", tab: { gu: "૫ ડિસેમ્બર · શનિવાર", en: "5 Dec · Sat" }, mood: "garba",
       title: { gu: "બીજો દિવસ · કારતક વદ ૧૨, શનિવાર, ૫ ડિસેમ્બર ૨૦૨૬", en: "Day Two · Saturday, 5 December 2026" },
       events: [
-        { id: "shreeji-sthapna", art: null, time: { gu: "સવારે ૧૦:૦૦ કલાકે", en: "10:00 AM" },
+        { id: "shreeji-sthapna", art: "evSthapna", time: { gu: "સવારે ૧૦:૦૦ કલાકે", en: "10:00 AM" },
           kicker: { gu: "મંગળ પ્રારંભ", en: "Sacred invocation" },
           name: { gu: "શ્રીજી સ્થાપના", en: "Shreeji Sthapna" },
           text: { gu: "શ્રીજી મહારાજની સ્થાપના અને પૂજન સાથે શુભ પ્રસંગોના નિર્વિઘ્ન આશીર્વાદ મેળવીશું.",
                   en: "Installing Shreeji Maharaj, Bhagwan Swaminarayan, and seeking his blessings." } },
-        { id: "mandap-muhurt", art: null, time: { gu: "સવારે ૧૧:૦૦ કલાકે", en: "11:00 AM" },
+        { id: "mandap-muhurt", art: "evMandap", time: { gu: "સવારે ૧૧:૦૦ કલાકે", en: "11:00 AM" },
           kicker: { gu: "શુભ મુહૂર્ત", en: "The auspicious hour" },
           name: { gu: "મંડપ મુહૂર્ત", en: "Mandap Muhurt" },
           text: { gu: "વૈદિક મંત્રોચ્ચાર અને શુભ મુહૂર્તે લગ્ન મંડપનું રોપણ થશે.",
                   en: "The wedding mandap is raised with Vedic chants at the auspicious hour." } },
-        { id: "grahshanti", art: null, time: { gu: "બપોરે ૧:૦૦ કલાકે", en: "1:00 PM" },
+        { id: "grahshanti", art: "evGrahshanti", time: { gu: "બપોરે ૧:૦૦ કલાકે", en: "1:00 PM" },
           kicker: { gu: "વૈદિક પૂજન", en: "Sacred prayers" },
           name: { gu: "ગ્રહશાંતિ", en: "Grahshanti" },
           text: { gu: "શુભ લગ્ન માટે નવગ્રહ પૂજન, ગ્રહશાંતિ અને વડીલોના આશીર્વાદ.",
                   en: "Navgraha and Grahshanti prayers for peace, harmony, and elders' blessings." } },
-        { id: "ras-garba", art: "garba", featured: true, time: { gu: "રાત્રે ૯:૦૦ કલાકે", en: "9:00 PM" },
+        { id: "ras-garba", art: "garba", time: { gu: "રાત્રે ૯:૦૦ કલાકે", en: "9:00 PM" },
           kicker: { gu: "ઉજવણીની રાત", en: "A night of dance" },
           name: { gu: "રાસ ગરબા", en: "Ras Garba" },
           text: { gu: "પરિવાર અને સ્નેહીજનો સાથે મળીને ઢોલના તાલે રાસ-ગરબાની રમઝટ જમાવીશું.",
@@ -481,7 +473,7 @@ const CONFIG = {
     { id: "day-3", tab: { gu: "૬ ડિસેમ્બર · રવિવાર", en: "6 Dec · Sun" }, mood: "shehnai",
       title: { gu: "ત્રીજો દિવસ · કારતક વદ ૧૩, રવિવાર, ૬ ડિસેમ્બર ૨૦૨૬", en: "Day Three · Sunday, 6 December 2026" },
       events: [
-        { id: "mameru", art: null, time: { gu: "સવારે ૧૧:૦૦ કલાકે", en: "11:00 AM" },
+        { id: "mameru", art: "evMameru", time: { gu: "સવારે ૧૧:૦૦ કલાકે", en: "11:00 AM" },
           kicker: { gu: "મોસાળ પક્ષનો આશીર્વાદ", en: "The maternal family's blessing" },
           name: { gu: "મામેરૂ", en: "Mameru" },
           text: { gu: "માલવણ નિવાસી મોસાળ પક્ષ ભેટ, મોસાળું અને આશીર્વાદ સાથે મામેરૂ શોભાવશે.",
@@ -491,12 +483,12 @@ const CONFIG = {
           name: { gu: "જાન આગમન", en: "Jan Aagman" },
           text: { gu: "વરરાજા હર્ષિલની જાનનું ગોધર મુકામે પોંખણું અને હર્ષોલ્લાસથી ભવ્ય સ્વાગત કરવામાં આવશે.",
                   en: "Warmly welcoming Harshil and the groom's procession with traditional Pokhnu as they arrive in Godhar." } },
-        { id: "bhojan-samarambh", art: null, time: { gu: "સવારે ૧૧:૦૦ અને સાંજે ૦૫:૦૦ કલાકે", en: "11:00 AM & 5:00 PM onwards" },
+        { id: "bhojan-samarambh", art: "evBhojan", time: { gu: "સવારે ૧૧:૦૦ અને સાંજે ૦૫:૦૦ કલાકે", en: "11:00 AM & 5:00 PM onwards" },
           kicker: { gu: "ભોજન સમારંભ", en: "Wedding Feast" },
           name: { gu: "ભોજન સમારંભ", en: "Bhojan Samarambh" },
           text: { gu: "પરિવાર, વડીલો અને મહેમાનો સાથે મળીને સ્નેહભોજન લઈશું.",
                   en: "Family, elders, and guests gather together for the wedding feast." } },
-        { id: "hastmelap", art: "havan", featured: true, isHastmelap: true, time: { gu: "રાત્રે ૯:૩૦ કલાકે", en: "9:30 PM" },
+        { id: "hastmelap", art: "havan", isHastmelap: true, time: { gu: "રાત્રે ૯:૩૦ કલાકે", en: "9:30 PM" },
           kicker: { gu: "શુભ લગ્ન", en: "The wedding" },
           name: { gu: "હસ્ત મેળાપ", en: "Hastmelap (Wedding)" },
           text: { gu: "ગોધર મુકામે વૈદિક મંત્રોચ્ચાર અને અગ્નિની સાક્ષીએ કન્યાદાન તથા સપ્તપદીના સાત ફેરા સાથે તૃપ્તિ અને હર્ષિલ જીવનભરના પવિત્ર બંધનમાં જોડાશે.",
@@ -527,7 +519,7 @@ const CONFIG = {
 };
 </script>
 
-<script>window.ASSETS = {"doorLeft": "a/door-left.158427cee3.webp", "doorRight": "a/door-right.cfa098f6b8.webp", "doorTallLeft": "a/door-tall-left.3853d5f48a.webp", "doorTallRight": "a/door-tall-right.24e13e657b.webp", "wallLeft": "a/wall-left.20270c54a7.webp", "wallRight": "a/wall-right.36a95f256a.webp", "paper": "a/paper.a3c7ff158f.webp", "groom": "a/groom.6c5406bc59.webp", "bride": "a/bride.5823a11d99.webp", "groomNamaste": "a/groom-namaste.3b34bf6b78.webp", "brideNamaste": "a/bride-namaste.110ac28729.webp", "groomGarba": "a/groom-garba-dance.1257adf273.webp", "brideGarba": "a/bride-garba-dance.abb157cd90.webp", "groomJan": "a/groom-jan-prasthan.0b6671543c.webp", "coupleHastmedap": "a/couple-hastmedap.806768f3b7.webp", "photoEngagement": "a/couple-engagement.jpg", "photoGarba": "a/couple-garba.4c55b32e1f.webp", "audioDoor": "a/door-santoor.1972965edd.mp3", "audioSacred": "a/bed.d321e71fde.m4a", "audioGarba": "a/garba.8fee4f5c65.m4a", "audioProcession": "a/procession.4c2e7ae3aa.m4a", "audioShehnai": "a/mangal.6c65345724.m4a"};</script>
+<script>window.ASSETS = {"royalGate": "a/royal-gate.jpg", "paper": "a/paper.a3c7ff158f.webp", "groom": "a/groom.6c5406bc59.webp", "bride": "a/bride.5823a11d99.webp", "groomNamaste": "a/groom-namaste.3b34bf6b78.webp", "brideNamaste": "a/bride-namaste.110ac28729.webp", "groomGarba": "a/groom-garba-dance.1257adf273.webp", "brideGarba": "a/bride-garba-dance.abb157cd90.webp", "groomJan": "a/groom-jan-prasthan.0b6671543c.webp", "coupleHastmedap": "a/couple-hastmedap.806768f3b7.webp", "evMehendi": "a/ev-mehendi.jpg", "evSthapna": "a/ev-sthapna.jpg", "evMandap": "a/ev-mandap.jpg", "evGrahshanti": "a/ev-grahshanti.jpg", "evMameru": "a/ev-mameru.jpg", "evBhojan": "a/ev-bhojan.jpg", "photoEngagement": "a/couple-engagement.jpg", "photoGarba": "a/couple-garba.4c55b32e1f.webp", "audioDoor": "a/door-santoor.1972965edd.mp3", "audioSacred": "a/bed.d321e71fde.m4a", "audioGarba": "a/garba.8fee4f5c65.m4a", "audioProcession": "a/procession.4c2e7ae3aa.m4a", "audioShehnai": "a/mangal.6c65345724.m4a"};</script>
 
 <script>
 (() => {
@@ -558,6 +550,7 @@ const artFor = ev => {
   if (ev.art === "garba") return `<div class="art" style="--fig-h:clamp(150px,22svh,220px)">${pair("garba", ["sway-l", "sway-r"])}</div>`;
   if (ev.art === "jan") return `<div class="art"><img class="pic" decoding="async" src="${src(C.groom.images.jan)}" alt="${esc(C.groom.full.en)}" draggable="false" style="width:min(76vw,340px);height:auto"></div>`;
   if (ev.art === "havan") return `<div class="art" style="--fig-h:clamp(180px,26svh,260px)"><div class="havan">${pic(C.coupleImage, `${C.bride.first.en} and ${C.groom.first.en}`, 1, "breathe")}<span class="glow" aria-hidden="true"></span><span class="bowl" aria-hidden="true"></span><span class="flames" aria-hidden="true"><i></i><i></i><i></i></span>${petals}</div></div>`;
+  if (ev.art) return `<div class="art"><img class="ev-img" decoding="async" src="${src(ev.art)}" alt="${esc(ev.name.en)}" draggable="false"></div>`;
   return "";
 };
 
@@ -603,8 +596,8 @@ const units = ["days", "hours", "minutes", "seconds"];
 const html = `
 <div class="door-stage" id="door" role="dialog" aria-modal="true" aria-label="${esc(C.bride.first.en)} & ${esc(C.groom.first.en)}">
   <div class="door-frame">
-    <div class="door-half l"><div class="door-arch"></div><div class="medal">${medal()}</div><div class="door-shade"></div></div>
-    <div class="door-half r"><div class="door-arch"></div><div class="medal">${medal()}</div><div class="door-shade"></div></div>
+    <div class="door-half l"><img class="gate-img" src="${src("royalGate")}" alt="" draggable="false"><div class="medal">${medal()}</div><div class="door-shade"></div></div>
+    <div class="door-half r"><img class="gate-img" src="${src("royalGate")}" alt="" draggable="false"><div class="medal">${medal()}</div><div class="door-shade"></div></div>
     <div class="door-toran" aria-hidden="true">${toran()}</div>
     <button class="door-open-btn" id="doorBtn" type="button"><span class="sr-only">${both(C.ui.open)}</span><span class="ripple" aria-hidden="true"></span><span class="ripple two" aria-hidden="true"></span></button>
     <p class="door-prompt" aria-hidden="true">${both(C.ui.open)}</p>
@@ -777,7 +770,7 @@ document.getElementById("app").innerHTML = html;
 const $ = id => document.getElementById(id);
 document.documentElement.style.setProperty("--paper-tex", `url("${src("paper")}")`);
 /* Preload all event & couple illustrations so tab switching is instant */
-["groom", "bride", "groomGarba", "brideGarba", "groomJan", "coupleHastmedap", "photoGarba"].forEach(k => { const im = new Image(); im.src = src(k); });
+["groom", "bride", "groomGarba", "brideGarba", "groomJan", "coupleHastmedap", "evMehendi", "evSthapna", "evMandap", "evGrahshanti", "evMameru", "evBhojan", "photoGarba"].forEach(k => { const im = new Image(); im.src = src(k); });
 
 /* ---------- language ---------- */
 const Lang = (() => {
