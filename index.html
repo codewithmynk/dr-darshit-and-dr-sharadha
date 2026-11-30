@@ -506,8 +506,6 @@ const CONFIG = {
     venueSub: { gu: "તમામ માંગલિક પ્રસંગોનું સ્થળ — ગામ ગોધર", en: "All wedding celebrations take place at Godhar" },
     countdownTitle: { gu: "લગ્નની શુભ ઘડી સુધી", en: "Until the auspicious hour" },
     scratch: { gu: "સ્ક્રેચ કરીને શુભ ઘડી જુઓ", en: "Scratch to reveal the countdown" },
-    calendar: { gu: "📅 કેલેન્ડરમાં ઉમેરો", en: "📅 Add to Calendar" },
-    whatsapp: { gu: "💬 WhatsApp પર આશીર્વાદ / RSVP મોકલો", en: "💬 Send Blessings / RSVP on WhatsApp" },
     units: { days: { gu: "દિવસ", en: "Days" }, hours: { gu: "કલાક", en: "Hours" }, minutes: { gu: "મિનિટ", en: "Minutes" }, seconds: { gu: "સેકન્ડ", en: "Seconds" } },
     done: { gu: "શુભ ઘડી આવી ગઈ છે!", en: "The auspicious hour has arrived!" },
     journey: { gu: "માંગલિક પ્રસંગો", en: "Wedding Celebrations" },
@@ -595,8 +593,6 @@ const renderEvents = dayFilter => {
 };
 
 const units = ["days", "hours", "minutes", "seconds"];
-const gcalUrl = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent("Trupti & Harshil — Shubh Vivah (Hastmelap)") + "&dates=20261206T160000Z/20261206T183000Z&location=" + encodeURIComponent("Godhar, Gujarat") + "&details=" + encodeURIComponent("Wedding of Trupti & Harshil in Godhar. Maps: https://maps.app.goo.gl/pEfTGHaJsJuYUL7J6?g_st=aw");
-const waUrl = "https://wa.me/917567347803?text=" + encodeURIComponent("Jay Shree Swaminarayan! Warmest blessings to Trupti & Harshil for their wedding in Godhar (4–6 Dec 2026). We will be joining the celebration!");
 
 const html = `
 <div class="door-stage" id="door" role="dialog" aria-modal="true" aria-label="${esc(C.bride.first.en)} & ${esc(C.groom.first.en)}">
@@ -664,9 +660,6 @@ const html = `
       </div>
       <canvas aria-hidden="true"></canvas>
       <p class="scratch-label" aria-hidden="true">${both(C.ui.scratch)}</p>
-    </div>
-    <div class="action-row" ${R("fade", .2)}>
-      <a class="btn btn-gold" href="${gcalUrl}" target="_blank" rel="noopener">${both(C.ui.calendar)}</a>
     </div>
   </div>
 </section>
@@ -754,9 +747,6 @@ const html = `
     <p class="date-gu" lang="gu">${esc(C.dateRange.gu)}</p><p class="date-en" lang="en">${esc(C.dateRange.en)}</p>
     <p class="from-gu" lang="gu" ${R("up", .15)}>${esc(C.blessing.from.gu)}</p>
     <p class="from-en" lang="en">${esc(C.blessing.from.en)}</p>
-    <div class="action-row" ${R("up", .2)}>
-      <a class="btn btn-gold" href="${waUrl}" target="_blank" rel="noopener">${both(C.ui.whatsapp)}</a>
-    </div>
     <div class="contact" ${R("up", .2)}>
       <p>${both(C.contact.label)}</p>
       <div class="phones">${C.contact.phones.map(p => `<a class="btn" href="tel:+91${esc(p.num)}">📞 ${both(p.name)} · ${esc(p.num)}</a>`).join("")}</div>
