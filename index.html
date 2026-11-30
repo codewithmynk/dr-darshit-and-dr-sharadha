@@ -192,7 +192,7 @@ section::before{content:"";position:absolute;inset:0;pointer-events:none;opacity
 @media(min-width:680px){.collage{grid-template-columns:1fr 1fr}}
 .polaroid{padding:.85rem .85rem 1.5rem;background:#fff;border-radius:1rem;box-shadow:0 18px 40px rgba(20,33,61,.12);cursor:zoom-in;text-align:center}
 .polaroid.placeholder{cursor:default;display:flex;align-items:center;justify-content:center;min-height:300px;background:var(--bg-card);border:1.5px dashed var(--rose);color:var(--rose);padding:2rem}
-.polaroid img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 18%;border-radius:.65rem}
+.polaroid img{width:100%;aspect-ratio:1;object-fit:cover;object-position:center 20%;border-radius:.65rem}
 .venues-grid{display:grid;gap:1.5rem}
 @media(min-width:768px){.venues-grid{grid-template-columns:1fr 1fr}}
 .v-card{padding:1.5rem;border-radius:1.35rem;background:var(--bg-card);border:1px solid rgba(201,156,104,.45);text-align:center;display:flex;flex-direction:column;align-items:center}
@@ -256,7 +256,7 @@ const CONFIG = {
   },
   photos: [
     { key: "dsCouple", alt: "Dr. Darshit and Dr. Shraddha" },
-    { placeholder: { gu: "વધુ ફોટો ટૂંક સમયમાં...", en: "More couple photos coming soon..." } }
+    { key: "dsCake", alt: "Dr. Darshit and Dr. Shraddha engagement celebration" }
   ],
   audio: { doorOpen: "audioDoor", tracks: { sacred: "audioSacred", garba: "audioGarba", procession: "audioProcession", shehnai: "audioShehnai" }, defaultMood: "sacred" },
   blessing: {
@@ -332,7 +332,7 @@ const CONFIG = {
   }
 };
 </script>
-<script>window.ASSETS = {"paper": "a/paper.a3c7ff158f.webp", "dsCouple": "a/ds-couple.jpg", "coupleHastmedap": "a/couple-hastmedap.806768f3b7.webp", "evSthapna": "a/ev-sthapna.jpg", "evMandap": "a/ev-mandap.jpg", "evGrahshanti": "a/ev-grahshanti.jpg", "evGarba": "a/ev-garba.jpg", "evMameru": "a/ev-mameru.jpg", "evJan": "a/ev-jan.jpg", "evBhojan": "a/ev-bhojan.jpg", "audioDoor": "a/door-santoor.1972965edd.mp3", "audioSacred": "a/bed.d321e71fde.m4a", "audioGarba": "a/garba.8fee4f5c65.m4a", "audioProcession": "a/procession.4c2e7ae3aa.m4a", "audioShehnai": "a/mangal.6c65345724.m4a"};</script>
+<script>window.ASSETS = {"paper": "a/paper.a3c7ff158f.webp", "dsCouple": "a/ds-couple.jpg", "dsCake": "a/ds-cake.jpg", "coupleHastmedap": "a/couple-hastmedap.806768f3b7.webp", "evSthapna": "a/ev-sthapna.jpg", "evMandap": "a/ev-mandap.jpg", "evGrahshanti": "a/ev-grahshanti.jpg", "evGarba": "a/ev-garba.jpg", "evMameru": "a/ev-mameru.jpg", "evJan": "a/ev-jan.jpg", "evBhojan": "a/ev-bhojan.jpg", "audioDoor": "a/door-santoor.1972965edd.mp3", "audioSacred": "a/bed.d321e71fde.m4a", "audioGarba": "a/garba.8fee4f5c65.m4a", "audioProcession": "a/procession.4c2e7ae3aa.m4a", "audioShehnai": "a/mangal.6c65345724.m4a"};</script>
 <script>
 (() => {
 document.body.classList.add("locked");
