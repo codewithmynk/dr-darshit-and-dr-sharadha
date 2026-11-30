@@ -221,22 +221,27 @@ section::before{content:"";position:absolute;inset:0;pointer-events:none;opacity
 .day-tab .gu{font:600 .98rem var(--gu-body)}
 .day-tab[aria-selected=true]{background:var(--gold-bright);color:var(--emerald-deep);border-color:var(--gold-bright);font-weight:600}
 .day-tab:hover{border-color:var(--gold-bright)}
-.day-banner{margin-top:2rem}
+.day-banner{margin-top:2rem;animation:fadeUp .35s var(--ease)}
 .day-banner h3{font-family:var(--gu-display);font-size:1.55rem;color:var(--gold-bright)}
 .day-banner .en{font-family:var(--display);font-size:1.15rem;color:var(--gold-bright);margin-top:.25rem}
-.events-grid{display:grid;gap:1.5rem;margin-top:1.75rem;text-align:center}
+.events-grid{display:grid;gap:1.5rem;margin-top:1.75rem;text-align:center;animation:fadeUp .4s var(--ease)}
 @media(min-width:768px){.events-grid{grid-template-columns:repeat(2,1fr)}.events-grid .ev-card.featured{grid-column:1/-1;max-width:36rem;margin:0 auto;width:100%}}
-.ev-card{position:relative;padding:2rem 1.5rem;border-radius:1.5rem;background:linear-gradient(180deg,rgba(19,56,44,.9),rgba(8,28,22,.92));
-  border:1px solid rgba(243,220,155,.32);box-shadow:0 16px 36px rgba(0,0,0,.28);display:flex;flex-direction:column;align-items:center}
-.ev-card.hastmelap{background:linear-gradient(180deg,rgba(133,30,52,.92),rgba(79,15,30,.95));border-color:rgba(243,220,155,.65)}
+.ev-card{position:relative;padding:2.25rem 1.5rem 2rem;border-radius:1.5rem;background:linear-gradient(180deg,rgba(19,56,44,.92),rgba(8,28,22,.95));
+  border:1px solid rgba(243,220,155,.35);box-shadow:0 16px 36px rgba(0,0,0,.28);display:flex;flex-direction:column;align-items:center;transition:transform .3s var(--ease),border-color .3s}
+.ev-card::before{content:"";position:absolute;inset:7px;border-radius:1.15rem;border:1px solid rgba(243,220,155,.14);pointer-events:none}
+.ev-card:hover{transform:translateY(-3px);border-color:rgba(243,220,155,.65)}
+.ev-card.hastmelap{background:linear-gradient(180deg,rgba(133,30,52,.94),rgba(79,15,30,.96));border-color:rgba(243,220,155,.7)}
+.ev-num{position:absolute;top:1rem;right:1.25rem;font-family:var(--display);font-size:.78rem;letter-spacing:.12em;color:var(--gold-bright);opacity:.6}
 .ev-card .art{margin:0 auto 1.25rem;display:flex;justify-content:center;position:relative}
 .ev-card .ev-name-gu{font-family:var(--gu-display);font-size:clamp(1.65rem,5vw,2.1rem);color:var(--ivory);margin-top:.4rem}
 .ev-card .ev-name-en{font-family:var(--display);font-size:1.45rem;font-weight:600;color:var(--ivory);margin-top:.4rem}
-.ev-card .ev-time{display:inline-flex;align-items:center;gap:.4rem;margin-top:.85rem;padding:.35rem .95rem;border-radius:999px;
-  background:rgba(243,220,155,.14);border:1px solid rgba(243,220,155,.35);color:var(--gold-bright);font-size:.9rem}
-.ev-card .ev-desc-gu{margin-top:1rem;font-family:var(--gu-display);font-size:1.1rem;line-height:1.7;color:rgba(250,244,232,.9)}
-.ev-card .ev-desc-en{margin-top:.85rem;font-size:.96rem;line-height:1.6;color:rgba(250,244,232,.86)}
-.ev-card .ev-where{margin-top:1rem;font-size:.82rem;color:var(--gold-bright);opacity:.85;text-decoration:none;border-bottom:1px dashed rgba(243,220,155,.45)}
+.ev-card .ev-time{display:inline-flex;align-items:center;gap:.4rem;margin-top:.85rem;padding:.38rem 1rem;border-radius:999px;
+  background:rgba(243,220,155,.16);border:1px solid rgba(243,220,155,.4);color:var(--gold-bright);font-size:.9rem}
+.ev-card .ev-desc-gu{margin-top:1rem;font-family:var(--gu-display);font-size:1.1rem;line-height:1.7;color:rgba(250,244,232,.92)}
+.ev-card .ev-desc-en{margin-top:.85rem;font-size:.96rem;line-height:1.6;color:rgba(250,244,232,.88)}
+.ev-card .ev-where{margin-top:1.1rem;font-size:.82rem;color:var(--gold-bright);opacity:.88;text-decoration:none;border-bottom:1px dashed rgba(243,220,155,.45);transition:opacity .2s}
+.ev-card .ev-where:hover{opacity:1}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 
 /* hastmedap fire + sway */
 .havan{position:relative;width:fit-content;margin:0 auto}
@@ -546,12 +551,12 @@ const divider = () => `<svg class="divider" viewBox="0 0 160 24" width="160" hei
 const kutchi = () => `<svg class="kutchi" aria-hidden="true"><defs><pattern id="kp" width="64" height="48" patternUnits="userSpaceOnUse"><circle cx="14" cy="24" r="4" fill="currentColor"/>${[0,1,2,3,4,5,6,7].map(i => { const a = i * Math.PI / 4; return `<line x1="${14 + 6 * Math.cos(a)}" y1="${24 + 6 * Math.sin(a)}" x2="${14 + 8 * Math.cos(a)}" y2="${24 + 8 * Math.sin(a)}" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>`; }).join("")}<ellipse cx="38" cy="24" rx="7" ry="4.2" fill="none" stroke="currentColor" stroke-width="1.3"/><ellipse cx="52" cy="24" rx="7" ry="4.2" fill="none" stroke="currentColor" stroke-width="1.3"/></pattern></defs><line x1="0" y1="6" x2="100%" y2="6" stroke="currentColor" stroke-opacity=".45"/><rect width="100%" height="48" fill="url(#kp)"/><line x1="0" y1="42" x2="100%" y2="42" stroke="currentColor" stroke-opacity=".45"/></svg>`;
 const stars = () => `<div class="stars" aria-hidden="true">${Array.from({ length: 34 }, () => `<i style="left:${Math.random() * 100}%;top:${Math.random() * 100}%;animation-delay:${-Math.random() * 3}s"></i>`).join("")}</div>`;
 
-const pic = (key, alt, scale = 1, cls = "") => `<img class="pic ${cls}" src="${src(key)}" alt="${esc(alt)}" draggable="false" loading="lazy" decoding="async" style="height:calc(var(--fig-h) * ${scale})">`;
+const pic = (key, alt, scale = 1, cls = "") => `<img class="pic ${cls}" src="${src(key)}" alt="${esc(alt)}" draggable="false" decoding="async" style="height:calc(var(--fig-h) * ${scale})">`;
 const pair = (look, cls = ["", ""]) => `<div class="pair">${pic(C.groom.images[look], C.groom.full.en, C.groom.heightScale, cls[0])}${pic(C.bride.images[look], C.bride.full.en, C.bride.heightScale, cls[1])}</div>`;
 const petals = [[12, 22, -.4], [82, 30, -1.8], [18, 56, -3], [76, 60, -2.4]].map(([l, t, d]) => `<i class="petal" style="left:${l}%;top:${t}%;animation-delay:${d}s"></i>`).join("");
 const artFor = ev => {
   if (ev.art === "garba") return `<div class="art" style="--fig-h:clamp(150px,22svh,220px)">${pair("garba", ["sway-l", "sway-r"])}</div>`;
-  if (ev.art === "jan") return `<div class="art"><img class="pic" loading="lazy" decoding="async" src="${src(C.groom.images.jan)}" alt="${esc(C.groom.full.en)}" draggable="false" style="width:min(76vw,340px);height:auto"></div>`;
+  if (ev.art === "jan") return `<div class="art"><img class="pic" decoding="async" src="${src(C.groom.images.jan)}" alt="${esc(C.groom.full.en)}" draggable="false" style="width:min(76vw,340px);height:auto"></div>`;
   if (ev.art === "havan") return `<div class="art" style="--fig-h:clamp(180px,26svh,260px)"><div class="havan">${pic(C.coupleImage, `${C.bride.first.en} and ${C.groom.first.en}`, 1, "breathe")}<span class="glow" aria-hidden="true"></span><span class="bowl" aria-hidden="true"></span><span class="flames" aria-hidden="true"><i></i><i></i><i></i></span>${petals}</div></div>`;
   return "";
 };
@@ -578,7 +583,8 @@ const renderEvents = dayFilter => {
       <p class="en" lang="en">${esc(d.title.en)}</p>
     </div>
     <div class="events-grid">
-      ${d.events.map(ev => `<article class="ev-card ${ev.featured ? "featured" : ""} ${ev.isHastmelap ? "hastmelap" : ""}">
+      ${d.events.map((ev, idx) => `<article class="ev-card ${ev.featured ? "featured" : ""} ${ev.isHastmelap ? "hastmelap" : ""}">
+        <span class="ev-num" aria-hidden="true">${both({ gu: guDigits(String(idx + 1).padStart(2, "0")), en: String(idx + 1).padStart(2, "0") })}</span>
         ${artFor(ev)}
         ${eyebrow(ev.kicker)}
         <h4 class="ev-name-gu gu-d" lang="gu">${esc(ev.name.gu)}</h4>
@@ -611,7 +617,7 @@ const html = `
   <a href="#blessing">${both({ gu: "કંકોત્રી", en: "Invite" })}</a>
   <a href="#schedule">${both({ gu: "પ્રસંગો", en: "Events" })}</a>
   <a href="#families">${both({ gu: "પરિવાર", en: "Family" })}</a>
-  <a href="#photos">${both({ gu: "ફોટા", en: "Photos" })}</a>
+  <a href="#photos">${both({ gu: "જોડી", en: "Jodi" })}</a>
   <a href="#venue">${both({ gu: "સ્થળ", en: "Map" })}</a>
 </nav>
 
@@ -770,6 +776,8 @@ document.getElementById("app").innerHTML = html;
 
 const $ = id => document.getElementById(id);
 document.documentElement.style.setProperty("--paper-tex", `url("${src("paper")}")`);
+/* Preload all event & couple illustrations so tab switching is instant */
+["groom", "bride", "groomGarba", "brideGarba", "groomJan", "coupleHastmedap", "photoGarba"].forEach(k => { const im = new Image(); im.src = src(k); });
 
 /* ---------- language ---------- */
 const Lang = (() => {
