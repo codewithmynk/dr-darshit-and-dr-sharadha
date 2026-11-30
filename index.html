@@ -96,15 +96,15 @@ section::before{content:"";position:absolute;inset:0;pointer-events:none;opacity
   border:1px solid var(--gold-bright);color:var(--gold-bright);font-size:.86rem;letter-spacing:.12em;box-shadow:0 8px 24px rgba(0,0,0,.45)}
 .gate-cta .gu{font-size:1rem;letter-spacing:0}
 
-/* ---------- invitation quick nav (no logo) ---------- */
-.topbar{position:sticky;top:0;z-index:45;background:rgba(253,250,246,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
-  border-bottom:1px solid rgba(212,175,55,.32)}
-.nav-links{display:flex;align-items:center;justify-content:center;gap:.25rem;height:52px;overflow-x:auto;scrollbar-width:none}
-.nav-links::-webkit-scrollbar{display:none}
-.nav-links a{text-decoration:none;white-space:nowrap;padding:.38rem .75rem;border-radius:999px;font-size:.82rem;color:var(--muted);transition:all .2s}
+/* ---------- invitation quick nav (centered, no logo) ---------- */
+.topbar{position:sticky;top:max(.5rem,env(safe-area-inset-top,0px));z-index:45;display:flex;justify-content:center;padding:0 .75rem;pointer-events:none}
+.nav-links{pointer-events:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.2rem;padding:.35rem .55rem;border-radius:999px;
+  background:rgba(253,250,246,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border:1px solid rgba(212,175,55,.45);box-shadow:0 8px 24px rgba(92,10,22,.12);max-width:100%}
+.nav-links a{text-decoration:none;white-space:nowrap;padding:.36rem .78rem;border-radius:999px;font-size:.82rem;color:var(--muted);transition:all .2s}
 .nav-links a:hover,.nav-links a.active{background:var(--navy);color:var(--gold-bright)}
 .nav-links .gu{font-size:.92rem}
-@media(max-width:440px){.nav-links{justify-content:flex-start;padding:0 .5rem}.nav-links a{padding:.34rem .58rem;font-size:.76rem}.nav-links .gu{font-size:.84rem}}
+@media(max-width:480px){.nav-links{border-radius:1.15rem;padding:.35rem .45rem;gap:.15rem}.nav-links a{padding:.3rem .52rem;font-size:.74rem}.nav-links .gu{font-size:.82rem}}
 
 /* ---------- invitation hero ---------- */
 .hero{padding:clamp(4rem,8svh,6rem) 0 clamp(3.5rem,7svh,5.5rem);text-align:center}
@@ -239,13 +239,13 @@ const CONFIG = {
   hashtag: "#DarshitWedsShraddha",
   weddingAt: "2026-12-11T19:00:00+05:30",
   kind: { gu: "શુભ વિવાહ", en: "Shubh Vivah" },
-  dateRange: { gu: "૬ – ૧૧ ડિસેમ્બર ૨૦૨૬ · સંવત ૨૦૮૩, માગશર સુદ ૨", en: "6 – 11 December 2026 · Samvat 2083, Magshar Sud 2" },
+  dateRange: { gu: "શુક્રવાર, ૧૧ ડિસેમ્બર ૨૦૨૬ · સંવત ૨૦૮૩, માગશર સુદ ૨", en: "Friday, 11 December 2026 · Samvat 2083, Magshar Sud 2" },
   groom: {
     first: { gu: "ડૉ. દર્શિત", en: "Dr. Darshit" },
     full: { gu: "ચિ.ડૉ. દર્શિત", en: "Dr. Darshit Patel" },
     degree: "M.S. Ortho",
-    parents: { gu: "ડૉ. ભરતભાઈ કુબેરભાઈ પટેલ તથા શ્રીમતી લતાબેન (પિન્કીબેન) ભરતભાઈ પટેલના સુપુત્ર · શ્રી ભીખાભાઈ (કુબેરભાઈ) મોતીભાઈ પટેલના પૌત્ર",
-               en: "Son of Dr. Bharatbhai Kuberbhai Patel & Smt. Lataben (Pinkiben) Bharatbhai Patel · Grandson of Shri Bhikhabhai (Kuberbhai) Motibhai Patel" }
+    parents: { gu: "ડૉ. ભરતભાઈ કુબેરભાઈ પટેલ તથા શ્રીમતી લતાબેન (પિન્કીબેન) ભરતભાઈ પટેલના સુપુત્ર",
+               en: "Son of Dr. Bharatbhai Kuberbhai Patel & Smt. Lataben (Pinkiben) Bharatbhai Patel" }
   },
   bride: {
     first: { gu: "ડૉ. શ્રદ્ધા", en: "Dr. Shraddha" },
@@ -423,7 +423,7 @@ const html = `
 </div>
 
 <header class="topbar">
-  <nav class="container nav-links" aria-label="Quick navigation">
+  <nav class="nav-links" aria-label="Quick navigation">
     <a href="#top">${both({ gu: "મુખ્ય", en: "Home" })}</a>
     <a href="#invitation">${both({ gu: "કંકોત્રી", en: "Invite" })}</a>
     <a href="#schedule">${both({ gu: "પ્રસંગો", en: "Events" })}</a>
