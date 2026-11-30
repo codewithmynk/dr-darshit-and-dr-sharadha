@@ -400,7 +400,7 @@ const gateHaar = side => {
       <path d="M${x} ${len + 18} l-5 14 h10 Z" fill="#f7e2a8"/>
     </g>`;
   };
-  const xs = side === "l" ? [[34, 620, 0], [82, 460, -1.2], [132, 300, -.6]] : [[266, 620, -.4], [218, 460, -1.5], [168, 300, -.9]];
+  const xs = side === "l" ? [[38, 600, 0], [92, 420, -1.2]] : [[262, 600, -.4], [208, 420, -1.5]];
   return `<div class="gate-haar" aria-hidden="true"><svg viewBox="0 0 300 720" preserveAspectRatio="${side === "l" ? "xMinYMin" : "xMaxYMin"} slice">${xs.map(([x, l, d]) => strand(x, l, d)).join("")}</svg></div>`;
 };
 
