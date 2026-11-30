@@ -40,6 +40,8 @@ a{color:inherit}
 
 /* ---------- sections and tones ---------- */
 section{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:clamp(3rem,8svh,6rem) 0;overflow:hidden}
+section[id^="day-"],section[id^="event-"]{min-height:clamp(62svh,76svh,88svh)}
+#venue{min-height:auto;padding:clamp(4rem,9svh,6.5rem) 0}
 section::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.09;mix-blend-mode:multiply;
   background-image:var(--paper-tex);background-size:512px 512px}
 [data-tone=paper]{background:var(--paper);color:var(--ink)}
@@ -275,9 +277,20 @@ section::before{content:"";position:absolute;inset:0;pointer-events:none;opacity
 .contact p{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
 .contact p .gu{font-size:1rem;letter-spacing:0}
 .phones{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem}
-.phones .btn{letter-spacing:.12em;font-size:.9rem}
+.phones .btn{letter-spacing:.04em;font-size:.9rem;max-width:100%;white-space:normal;text-align:center;padding:.75rem 1.15rem}
 .phones .btn-placeholder{opacity:.75;border-style:dashed;cursor:default}
 .phones .btn-placeholder:hover{background:transparent;color:inherit}
+
+/* ---------- venue map section ---------- */
+.map-card{width:100%;max-width:40rem;margin:2rem auto 0;border-radius:1.5rem;overflow:hidden;border:1px solid rgba(43,26,18,.22);
+  box-shadow:0 18px 40px rgba(43,26,18,.12);background:var(--paper)}
+.map-card iframe{width:100%;aspect-ratio:4/3;border:0;display:block}
+@media(min-width:700px){.map-card iframe{aspect-ratio:16/9}}
+.venue-link{display:inline-flex;align-items:center;gap:.45rem;margin-top:1.1rem;padding:.5rem 1.1rem;border-radius:999px;
+  border:1px solid currentColor;border-color:rgba(43,26,18,.28);text-decoration:none;font-size:.82rem;opacity:.9;transition:background .25s,color .25s}
+.venue-link:hover{background:var(--ink);color:var(--paper)}
+[data-tone=sindoor] .venue-link,[data-tone=night] .venue-link{border-color:rgba(246,239,227,.4)}
+[data-tone=sindoor] .venue-link:hover,[data-tone=night] .venue-link:hover{background:var(--paper);color:var(--sindoor)}
 
 /* ---------- language: one at a time ---------- */
 .sep{display:none}
@@ -304,7 +317,7 @@ body[data-lang=en] .tl-day a .en{font-family:var(--display);font-size:1.2rem;let
 body[data-lang=en] .sub-en{font-family:var(--display);font-size:1.25rem;color:var(--ink);margin-top:1.25rem}
 body[data-lang=en] .timer .u-en{font-size:clamp(.58rem,2.7vw,.8rem);letter-spacing:.04em}
 .timer li,.timer .in{min-width:0}
-@media(max-width:360px){.timer{gap:.35rem}.timer .u-gu{font-size:.78rem}}
+@media(max-width:420px){.timer{gap:.4rem}.timer .in{padding:1rem .15rem .65rem}.timer .num{font-size:clamp(1.35rem,6.5vw,3rem)}.timer .u-gu{font-size:.78rem}}
 body[data-lang=en] .prayer-en{margin-top:1rem}
 #closing{padding-bottom:calc(6rem + env(safe-area-inset-bottom,0px))}
 .from-en,.sub-en{color:var(--ink-soft)}
@@ -321,6 +334,7 @@ body[data-lang=en] .prayer-en{margin-top:1rem}
 .lang-switch button:focus-visible{outline:2px solid var(--haldi-pale);outline-offset:2px}
 /* the music hint sits above the buttons on narrow phones */
 @media(max-width:420px){.music-hint{right:calc(1rem + env(safe-area-inset-right,0px));bottom:calc(1rem + 48px + .6rem + env(safe-area-inset-bottom,0px))}}
+@media(max-width:380px){.lang-switch button{padding:0 .7rem;font-size:.78rem}.lang-switch button[lang=gu]{font-size:.9rem}}
 
 /* ---------- photos ---------- */
 .frames{display:grid;gap:2.5rem;justify-items:center;margin-top:2.25rem}
@@ -431,7 +445,8 @@ const CONFIG = {
   },
   venues: {
     godhar: { gu: "ગામ ગોધર", en: "Godhar",
-              map: "https://maps.app.goo.gl/pEfTGHaJsJuYUL7J6?g_st=aw" }
+              map: "https://maps.app.goo.gl/pEfTGHaJsJuYUL7J6?g_st=aw",
+              embed: "https://maps.google.com/maps?q=Godhar,+Mahisagar,+Gujarat&output=embed" }
   },
   days: [
     { n: "૧", title: { gu: "પહેલો દિવસ", en: "Day One" }, date: { gu: "કારતક વદ ૧૧, શુક્રવાર, ૪ ડિસેમ્બર ૨૦૨૬", en: "Friday, 4 December 2026 · Kartak Vad 11" },
@@ -493,7 +508,10 @@ const CONFIG = {
   ui: {
     open: { gu: "આમંત્રણ ખોલો", en: "Open invitation" },
     scroll: { gu: "નીચે જુઓ", en: "Scroll" },
-    directions: { gu: "દિશા મેળવો", en: "Get directions" },
+    directions: { gu: "Google Maps માં ખોલો", en: "Open in Google Maps" },
+    viewMap: { gu: "નકશો જુઓ", en: "View Map" },
+    venueTitle: { gu: "શુભ સ્થળ", en: "Wedding Venue" },
+    venueSub: { gu: "તમામ માંગલિક પ્રસંગોનું સ્થળ — ગામ ગોધર", en: "All wedding celebrations take place at Godhar" },
     countdownTitle: { gu: "લગ્નની શુભ ઘડી સુધી", en: "Until the auspicious hour" },
     scratch: { gu: "સ્ક્રેચ કરીને શુભ ઘડી જુઓ", en: "Scratch to reveal the countdown" },
     units: { days: { gu: "દિવસ", en: "Days" }, hours: { gu: "કલાક", en: "Hours" }, minutes: { gu: "મિનિટ", en: "Minutes" }, seconds: { gu: "સેકન્ડ", en: "Seconds" } },
@@ -508,7 +526,7 @@ const CONFIG = {
     language: { gu: "ભાષા", en: "Language" }
   },
   moods: { hero: "sacred", blessing: "sacred", countdown: "sacred", couple: "sacred", photos: "sacred", families: "sacred", story: "sacred",
-           journey: "sacred", "day-1": "sacred", "day-2": "sacred", "day-3": "procession", closing: "shehnai" }
+           journey: "sacred", "day-1": "sacred", "day-2": "sacred", "day-3": "procession", venue: "sacred", closing: "shehnai" }
 };
 </script>
 
@@ -571,7 +589,7 @@ const eventSection = (ev, day) => {
   const place = ev.from
     ? `<div class="route" ${R("up", .2)}><p class="gu" lang="gu">${esc(C.venues[ev.from].gu)}<span class="arr">→</span>${esc(C.venues[ev.to].gu)}</p><p lang="en" style="opacity:.75">${esc(C.venues[ev.from].en)}<span class="arr">→</span>${esc(C.venues[ev.to].en)}</p>
        <div class="btn-stack">${[ev.from, ev.to].map(k => `<a class="btn" href="${esc(C.venues[k].map)}" target="_blank" rel="noopener"><span class="gu" lang="gu">${esc(C.venues[k].gu)}</span><span class="sep" aria-hidden="true">·</span><span lang="en">${esc(C.venues[k].en)}</span></a>`).join("")}</div></div>`
-    : `<p class="venue-gu" lang="gu" ${R("up", .2)}>${esc(v.gu)}</p><p class="venue-en" lang="en">${esc(v.en)}</p><div ${R("fade", .3)}>${directions(v)}</div>`;
+    : `<p class="venue-gu" lang="gu" ${R("up", .2)}>${esc(v.gu)}</p><p class="venue-en" lang="en">${esc(v.en)}</p><div ${R("fade", .3)}><a class="venue-link" href="#venue">📍 ${both(C.ui.viewMap)}</a></div>`;
   return `<section id="event-${ev.id}" data-tone="${ev.tone}">${ev.tone === "night" ? stars() : ""}${toran()}
     <div class="wrap event">
       ${artFor(ev)}
@@ -717,6 +735,22 @@ ${C.days.map((d, i) => `<section id="day-${i + 1}" data-tone="deep">
     ${divider()}<p class="gu" lang="gu" ${R("up", .2, "margin-top:1.25rem;font-size:1.2rem")}>${esc(d.date.gu)}</p><p class="sub-en" lang="en">${esc(d.date.en)}</p></div></section>
   ${d.events.map(e => eventSection(e, d)).join("")}`).join("")}
 
+<section id="venue" data-tone="paper">${toran()}
+  <div class="wrap">
+    <h2 class="gu-d title" lang="gu" ${R("clip")}>${esc(C.ui.venueTitle.gu)}</h2>
+    <p class="subtitle" lang="en">${esc(C.ui.venueTitle.en)}</p>
+    ${divider()}
+    <p class="lead-gu" lang="gu" ${R("up", .1)}>${esc(C.ui.venueSub.gu)}</p>
+    <p class="lead-en" lang="en" ${R("up", .15)}>${esc(C.ui.venueSub.en)}</p>
+    <div class="map-card" ${R("up", .2)}>
+      <iframe title="${esc(C.venues.godhar.en)} Map" src="${esc(C.venues.godhar.embed)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+    <div ${R("fade", .25)} style="margin-top:1.5rem">
+      <a class="btn" href="${esc(C.venues.godhar.map)}" target="_blank" rel="noopener">📍 <span class="gu" lang="gu">${esc(C.ui.directions.gu)}</span><span class="sep" aria-hidden="true">·</span><span lang="en">${esc(C.ui.directions.en)}</span></a>
+    </div>
+  </div>
+</section>
+
 <section id="closing" data-tone="night">${stars()}${toran()}
   <div class="wrap">
     <p class="lead-gu" lang="gu" ${R("up")}>${esc(C.closing.gu)}</p>
@@ -760,9 +794,10 @@ document.documentElement.style.setProperty("--paper-tex", `url("${src("paper")}"
    ===================================================================== */
 const Music = (() => {
   const KEY = "hs-music", A = C.audio;
-  let ctx = null, master = null, current = null, started = false, mood = A.defaultMood, quietUntil = 0, token = 0;
+  let ctx = null, master = null, current = null, started = false, mood = A.defaultMood, quietUntil = 0, token = 0, onStateChange = () => {};
   const decoded = new Map();
   const isOn = () => { try { return localStorage.getItem(KEY) !== "off"; } catch { return true; } };
+  const isPlaying = () => isOn() && started && !!ctx && ctx.state === "running";
   const setOn = v => { try { localStorage.setItem(KEY, v ? "on" : "off"); } catch {} };
 
   function ensure() {
@@ -770,6 +805,7 @@ const Music = (() => {
     const AC = window.AudioContext || window.webkitAudioContext;
     if (!AC) return null;
     ctx = new AC(); master = ctx.createGain(); master.connect(ctx.destination);
+    ctx.onstatechange = () => onStateChange();
     return ctx;
   }
   async function bytes(key) {
@@ -785,45 +821,66 @@ const Music = (() => {
     if (!decoded.has(key)) decoded.set(key, bytes(key).then(b => new Promise((res, rej) => ctx.decodeAudioData(b, res, rej))).catch(() => { decoded.delete(key); return null; }));
     return decoded.get(key);
   }
-  async function play(name) {
+  async function play(name, force = false) {
     mood = name;
     const key = A.tracks[name];
-    if (!ctx || !key || !isOn() || (current && current.key === key) || ctx.currentTime < quietUntil) return;
-    const my = ++token, buf = await load(key);
+    if (!ctx || !key || !isOn() || (current && current.key === key && !force) || (!force && ctx.currentTime < quietUntil)) return;
+    const my = ++token;
+    if (ctx.state === "suspended") await ctx.resume().catch(() => {});
+    const buf = await load(key);
     if (!buf || my !== token || !isOn()) return;
+    if (current && current.key === key) return;
     const t = ctx.currentTime, g = ctx.createGain(), s = ctx.createBufferSource();
     g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.55, t + 2.5);
     s.buffer = buf; s.loop = true; s.connect(g); g.connect(master); s.start(t);
     const old = current; current = { key, g, s };
     if (old) { old.g.gain.cancelScheduledValues(t); old.g.gain.setValueAtTime(old.g.gain.value, t); old.g.gain.linearRampToValueAtTime(0, t + 2.5); old.s.stop(t + 2.6); }
+    onStateChange();
   }
   return {
     isOn,
+    isPlaying,
+    onChange(fn) { onStateChange = fn; },
     start() {
-      if (started) return; started = true;
+      if (started) { if (isOn() && ctx && ctx.state === "suspended") ctx.resume().then(() => play(mood, true)).catch(() => {}); return; }
       if (!isOn() || !ensure()) return;
-      ctx.resume().catch(() => {}); master.gain.value = 1; quietUntil = ctx.currentTime + 1.5;
-      load(A.tracks[mood]);
-      load(A.doorOpen).then(buf => {
-        let dur = 0;
-        if (buf) { const s = ctx.createBufferSource(), g = ctx.createGain(), t0 = ctx.currentTime; dur = buf.duration;
-          g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime(1, t0 + 1.2);
-          g.gain.setValueAtTime(1, t0 + dur - 2.5); g.gain.linearRampToValueAtTime(0, t0 + dur);
-          s.buffer = buf; s.connect(g); g.connect(master); s.start(t0); quietUntil = t0 + dur - 2.5; }
-        setTimeout(() => { quietUntil = 0; play(mood); }, Math.max(1500, (dur - 2.5) * 1000));
-      });
+      started = true;
+      ctx.resume().then(() => {
+        master.gain.value = 1; quietUntil = ctx.currentTime + 1.5;
+        load(A.tracks[mood]);
+        load(A.doorOpen).then(buf => {
+          let dur = 0;
+          if (buf && isOn()) {
+            const s = ctx.createBufferSource(), g = ctx.createGain(), t0 = ctx.currentTime; dur = buf.duration;
+            g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime(1, t0 + 1.2);
+            g.gain.setValueAtTime(1, t0 + dur - 2.5); g.gain.linearRampToValueAtTime(0, t0 + dur);
+            s.buffer = buf; s.connect(g); g.connect(master); s.start(t0); quietUntil = t0 + dur - 2.5;
+          }
+          setTimeout(() => { quietUntil = 0; if (isOn()) play(mood, true); }, Math.max(1200, (dur - 2.5) * 1000));
+        });
+      }).catch(() => { started = false; onStateChange(); });
+      onStateChange();
     },
-    setMood(name) { mood = name; if (isOn()) play(name); },
+    setMood(name) { mood = name; if (isPlaying()) play(name); },
     toggle() {
-      const on = !isOn(); setOn(on);
-      if (!on) { if (ctx) { master.gain.setTargetAtTime(0, ctx.currentTime, .12); setTimeout(() => { if (!isOn()) ctx.suspend().catch(() => {}); }, 450); } return on; }
-      if (!ensure()) return on;
-      started = true; ctx.resume().catch(() => {}); master.gain.setTargetAtTime(1, ctx.currentTime, .12);
-      const wait = Math.max(0, (quietUntil - ctx.currentTime) * 1000);
-      wait ? setTimeout(() => play(mood), wait + 50) : play(mood);
-      return on;
+      if (!isPlaying()) {
+        setOn(true);
+        if (!ensure()) return true;
+        started = true; quietUntil = 0;
+        ctx.resume().then(() => {
+          master.gain.setTargetAtTime(1, ctx.currentTime, .12);
+          play(mood, true);
+          onStateChange();
+        }).catch(() => {});
+        onStateChange();
+        return true;
+      }
+      setOn(false);
+      if (ctx) { master.gain.setTargetAtTime(0, ctx.currentTime, .12); setTimeout(() => { if (!isOn()) ctx.suspend().catch(() => {}); }, 450); }
+      onStateChange();
+      return false;
     },
-    visibility(hidden) { if (!ctx) return; hidden ? ctx.suspend().catch(() => {}) : isOn() && ctx.resume().catch(() => {}); }
+    visibility(hidden) { if (!ctx) return; hidden ? ctx.suspend().catch(() => {}) : isOn() && started && ctx.resume().catch(() => {}); }
   };
 })();
 
@@ -834,11 +891,12 @@ document.querySelectorAll("main section[id]").forEach(s => moodObs.observe(s));
 
 const btn = $("musicBtn"), hint = $("musicHint");
 const paintBtn = () => {
-  const on = Music.isOn();
+  const on = Music.isPlaying();
   btn.classList.toggle("playing", on); btn.setAttribute("aria-pressed", on); btn.setAttribute("aria-label", on ? C.ui.musicOff : C.ui.musicOn);
   const t = on ? C.ui.musicHintStop : C.ui.musicHint;
   hint.innerHTML = `<span class="gu" lang="gu">${esc(t.gu)}</span><span lang="en">${esc(t.en)}</span>`;
 };
+Music.onChange(paintBtn);
 btn.addEventListener("click", e => { e.stopPropagation(); Music.toggle(); paintBtn(); });
 btn.hidden = false; paintBtn();
 
