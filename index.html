@@ -44,14 +44,17 @@ section::before{content:"";position:absolute;inset:0;pointer-events:none;opacity
 .sec-navy::before{opacity:.06}
 .sec-blush{background:var(--bg-blush)}
 
-/* ---------- ornaments ---------- */
-.toran{position:absolute;top:0;left:0;right:0;height:54px;color:var(--rose);opacity:.68;pointer-events:none}
-.sec-navy .toran,.gate .toran{color:var(--gold-bright);opacity:.88}
+/* ---------- ornaments (asopalav & galgota) ---------- */
+.toran{position:absolute;top:0;left:0;right:0;height:66px;pointer-events:none;z-index:2}
 .toran svg{width:100%;height:100%;display:block}
 .divider{display:block;margin:1.2rem auto 0;color:var(--rose)}
 .sec-navy .divider{color:var(--gold-bright)}
-.sway{animation:sway 2.4s ease-in-out infinite alternate;transform-origin:50% 0}
-@keyframes sway{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+.sway{animation:sway 2.6s ease-in-out infinite alternate;transform-origin:50% 0}
+@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.floral-float{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.fl-item{position:absolute;width:clamp(24px,5vw,38px);opacity:.78;animation:flDrift 7s ease-in-out infinite alternate}
+.fl-item.leaf{width:clamp(20px,4.5vw,32px);opacity:.68}
+@keyframes flDrift{0%{transform:translateY(0) rotate(-8deg) scale(.96)}50%{transform:translateY(-10px) rotate(6deg) scale(1.03)}100%{transform:translateY(4px) rotate(-4deg) scale(.98)}}
 
 /* ---------- ornate royal haveli & jharokha entry gate ---------- */
 .gate{position:fixed;inset:0;z-index:70;overflow:hidden;cursor:pointer;background:var(--navy-deep);perspective:2200px}
@@ -257,12 +260,12 @@ const CONFIG = {
   ],
   audio: { doorOpen: "audioDoor", tracks: { sacred: "audioSacred", garba: "audioGarba", procession: "audioProcession", shehnai: "audioShehnai" }, defaultMood: "sacred" },
   blessing: {
-    invocation: { gu: "॥ શ્રી ગણેશાય નમઃ ॥   ॥ જય શ્રી સ્વામિનારાયણ ॥", en: "Shree Ganeshay Namah · Jay Shree Swaminarayan" },
-    greeting: { gu: "શુભ સ્થળ સવગઢથી લિ. શ્રી ભીખાભાઈ (કુબેરભાઈ) મોતીભાઈ પટેલના સુપુત્ર ડૉ. ભરતભાઈ કુબેરભાઈ પટેલ તથા શ્રીમતી લતાબેન (પિન્કીબેન) ભરતભાઈ પટેલના જય શ્રી સ્વામિનારાયણ વાંચશો.",
-                en: "From Savgadh, Dr. Bharatbhai Kuberbhai Patel (son of Shri Bhikhabhai Kuberbhai Motibhai Patel) and Smt. Lataben (Pinkiben) Bharatbhai Patel send warm greetings of Jay Shree Swaminarayan." },
+    invocation: { gu: "॥ શ્રી ગણેશાય નમઃ ॥", en: "Shree Ganeshay Namah" },
+    greeting: { gu: "શુભ સ્થળ સવગઢથી લિ. શ્રી ભીખાભાઈ (કુબેરભાઈ) મોતીભાઈ પટેલના સુપુત્ર ડૉ. ભરતભાઈ કુબેરભાઈ પટેલ તથા શ્રીમતી લતાબેન (પિન્કીબેન) ભરતભાઈ પટેલના સ્નેહભર્યા પ્રણામ વાંચશો.",
+                en: "From Savgadh, Dr. Bharatbhai Kuberbhai Patel (son of Shri Bhikhabhai Kuberbhai Motibhai Patel) and Smt. Lataben (Pinkiben) Bharatbhai Patel send you warm greetings." },
     welcome: { gu: "આપ સહકુટુંબ પધારશોજી", en: "You are warmly invited" },
-    invite: { gu: "સહર્ષ જણાવવાનું કે સ્વામિનારાયણ ભગવાનની અસીમ કૃપાથી અમારા સુપુત્ર ચિ.ડૉ. દર્શિતના શુભ લગ્ન ચિ.ડૉ. શ્રદ્ધા સાથે સંવત ૨૦૮૩ ને માગશર સુદ - ૨ ને શુક્રવાર તા. ૧૧-૧૨-૨૦૨૬ ના શુભ દિને નિર્ધાર્યા છે. તો આ શુભ પ્રસંગે અંતરના આશીર્વાદ આપવા સહકુટુંબ પધારી શોભામાં અભિવૃદ્ધિ કરશો.",
-              en: "By the boundless grace of Bhagwan Swaminarayan, the wedding of our beloved son Dr. Darshit with Dr. Shraddha is fixed for Friday, 11 December 2026 (Samvat 2083, Magshar Sud 2). Please grace the occasion with your family and shower your heartfelt blessings on the couple." },
+    invite: { gu: "સહર્ષ જણાવવાનું કે શ્રી ગણેશજીની અસીમ કૃપાથી અમારા સુપુત્ર ચિ.ડૉ. દર્શિતના શુભ લગ્ન ચિ.ડૉ. શ્રદ્ધા સાથે સંવત ૨૦૮૩ ને માગશર સુદ - ૨ ને શુક્રવાર તા. ૧૧-૧૨-૨૦૨૬ ના શુભ દિને નિર્ધાર્યા છે. તો આ શુભ પ્રસંગે અંતરના આશીર્વાદ આપવા સહકુટુંબ પધારી શોભામાં અભિવૃદ્ધિ કરશો.",
+              en: "By the boundless grace of Lord Ganesha, the wedding of our beloved son Dr. Darshit with Dr. Shraddha is fixed for Friday, 11 December 2026 (Samvat 2083, Magshar Sud 2). Please grace the occasion with your family and shower your heartfelt blessings on the couple." },
     from: { gu: "લિ. ડૉ. ભરતભાઈ કુબેરભાઈ પટેલ તથા શ્રીમતી લતાબેન (પિન્કીબેન) ભરતભાઈ પટેલ તથા સર્વ કુટુંબીજનો", en: "With love, Dr. Bharatbhai Kuberbhai Patel, Smt. Lataben (Pinkiben) Bharatbhai Patel & the whole family" },
     tahuko: {
       gu: "ટહુકો :– થશે જો આપનું આગમન તો ફૂલોમાં સુગંધ પ્રસરી જશે,\nહૈયે આનંદમાં પક્ષીઓ કલરવ કરશે, અમારા ભાઈ/કાકા/મામાના લગ્નમાં આવશો તો\nખુશીઓથી અમારું હૈયું હરખાઈ જશે.....\n– તનુષ, કેયા, પ્રિન્સ, જુહી, દિવ્યમ",
@@ -339,10 +342,30 @@ const both = t => `<span lang="gu">${esc(t.gu)}</span><span lang="en">${esc(t.en
 const guDigits = s => String(s).replace(/\d/g, d => "૦૧૨૩૪૫૬૭૮૯"[d]);
 const src = k => (window.ASSETS && window.ASSETS[k]) || k;
 
+const galgotaSvg = () => `<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14" fill="#e87a14"/><circle cx="20" cy="20" r="10.5" fill="#f7a01d"/><circle cx="20" cy="20" r="6.5" fill="#ffc940"/><circle cx="20" cy="20" r="3" fill="#d4550a"/></svg>`;
+const asopalavSvg = () => `<svg viewBox="0 0 36 56" aria-hidden="true"><path d="M18 2 C30 16 30 38 18 54 C6 38 6 16 18 2Z" fill="#2d6a36" stroke="#1b4721" stroke-width="1.2"/><path d="M18 6 V50 M18 18 l-7 -5 M18 18 l7 -5 M18 29 l-8 -5 M18 29 l8 -5 M18 40 l-6 -4 M18 40 l6 -4" stroke="#85bd7a" stroke-width="1" fill="none" opacity=".8"/></svg>`;
 const toran = () => {
-  let leaves = "";
-  for (let x = 72; x < 1440; x += 144) leaves += `<g transform="translate(${x} 22)"><g class="sway" style="animation-delay:${(x % 5) * -.4}s"><path d="M0 0 C14 14 14 40 0 54 C-14 40 -14 14 0 0Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M0 8 V48 M0 22 l-7 -6 M0 22 l7 -6 M0 34 l-7 -6 M0 34 l7 -6" stroke="currentColor" stroke-width="1" fill="none" opacity=".7"/></g><circle cx="0" cy="0" r="3.5" fill="currentColor"/></g>`;
-  return `<div class="toran" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="xMidYMin slice"><path d="M0 20 Q72 32 144 22 T288 22 T432 22 T576 22 T720 22 T864 22 T1008 22 T1152 22 T1296 22 T1440 22" fill="none" stroke="currentColor" stroke-width="2"/>${leaves}</svg></div>`;
+  let items = "";
+  for (let x = 48; x < 1440; x += 96) {
+    const d = (x % 5) * -.45;
+    items += `<g transform="translate(${x} 20)">
+      <g class="sway" style="animation-delay:${d}s">
+        <path d="M0 4 C13 18 13 42 0 58 C-13 42 -13 18 0 4Z" fill="#2d6a36" stroke="#1b4721" stroke-width="1.2"/>
+        <path d="M0 8 V52 M0 22 l-6 -5 M0 22 l6 -5 M0 35 l-6 -5 M0 35 l6 -5" stroke="#8ec782" stroke-width="1" fill="none" opacity=".8"/>
+      </g>
+      <circle cx="0" cy="2" r="9.5" fill="#e87a14"/><circle cx="0" cy="2" r="6.5" fill="#f7a01d"/><circle cx="0" cy="2" r="3" fill="#ffd257"/>
+    </g>`;
+  }
+  return `<div class="toran" aria-hidden="true"><svg viewBox="0 0 1440 84" preserveAspectRatio="xMidYMin slice"><path d="M0 18 Q48 28 96 20 T192 20 T288 20 T384 20 T480 20 T576 20 T672 20 T768 20 T864 20 T960 20 T1056 20 T1152 20 T1248 20 T1344 20 T1440 20" fill="none" stroke="#d4af37" stroke-width="2.2"/>${items}</svg></div>`;
+};
+const floralFloat = () => {
+  const pts = [
+    { l: "4%", t: "14%", kind: "gal", d: "0s" },
+    { l: "91%", t: "18%", kind: "leaf", d: "-1.8s" },
+    { l: "6%", t: "76%", kind: "leaf", d: "-3.2s" },
+    { l: "90%", t: "78%", kind: "gal", d: "-2.1s" }
+  ];
+  return `<div class="floral-float" aria-hidden="true">${pts.map(p => `<div class="fl-item ${p.kind === "leaf" ? "leaf" : ""}" style="left:${p.l};top:${p.t};animation-delay:${p.d}">${p.kind === "leaf" ? asopalavSvg() : galgotaSvg()}</div>`).join("")}</div>`;
 };
 const divider = () => `<svg class="divider" viewBox="0 0 160 24" width="160" height="24" aria-hidden="true"><line x1="0" y1="12" x2="62" y2="12" stroke="currentColor" stroke-opacity=".55"/><line x1="98" y1="12" x2="160" y2="12" stroke="currentColor" stroke-opacity=".55"/><circle cx="80" cy="12" r="4.5" fill="currentColor"/>${[0,1,2,3,4,5,6,7].map(i => { const a = i * Math.PI / 4; return `<line x1="${80 + 7 * Math.cos(a)}" y1="${12 + 7 * Math.sin(a)}" x2="${80 + 10 * Math.cos(a)}" y2="${12 + 10 * Math.sin(a)}" stroke="currentColor" stroke-linecap="round"/>`; }).join("")}</svg>`;
 
@@ -411,7 +434,7 @@ const html = `
 </header>
 
 <main id="top">
-<section class="hero">${toran()}
+<section class="hero">${floralFloat()}${toran()}
   <div class="container">
     <div class="hero-card">
       <div class="hero-grid">
@@ -440,7 +463,7 @@ const html = `
   </div>
 </section>
 
-<section class="sec-blush" id="invitation">${toran()}
+<section class="sec-blush" id="invitation">${floralFloat()}${toran()}
   <div class="container">
     <div class="sec-head">
       <p class="kicker">${both(C.blessing.welcome)}</p>
@@ -530,7 +553,7 @@ const html = `
   </div>
 </section>
 
-<section class="sec-navy closing" id="closing">${toran()}
+<section class="sec-navy closing" id="closing">${floralFloat()}${toran()}
   <div class="container">
     <h2 class="gu-d" style="font-size:clamp(1.8rem,6vw,2.6rem);color:var(--gold-bright)">${both({ gu: "આપની ઉપસ્થિતિ અમારા માટે આશીર્વાદ સમાન રહેશે.", en: "Your presence will be our greatest blessing." })}</h2>
     <p style="margin-top:1.25rem;font-size:1.15rem;color:var(--rose-soft)">${both(C.blessing.from)}</p>
