@@ -93,7 +93,17 @@ section::before{content:"";position:absolute;inset:0;pointer-events:none;opacity
   border:1px solid var(--gold-bright);color:var(--gold-bright);font-size:.86rem;letter-spacing:.12em;box-shadow:0 8px 24px rgba(0,0,0,.45)}
 .gate-cta .gu{font-size:1rem;letter-spacing:0}
 
-/* ---------- invitation hero (no website navbar) ---------- */
+/* ---------- invitation quick nav (no logo) ---------- */
+.topbar{position:sticky;top:0;z-index:45;background:rgba(253,250,246,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(212,175,55,.32)}
+.nav-links{display:flex;align-items:center;justify-content:center;gap:.25rem;height:52px;overflow-x:auto;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{text-decoration:none;white-space:nowrap;padding:.38rem .75rem;border-radius:999px;font-size:.82rem;color:var(--muted);transition:all .2s}
+.nav-links a:hover,.nav-links a.active{background:var(--navy);color:var(--gold-bright)}
+.nav-links .gu{font-size:.92rem}
+@media(max-width:440px){.nav-links{justify-content:flex-start;padding:0 .5rem}.nav-links a{padding:.34rem .58rem;font-size:.76rem}.nav-links .gu{font-size:.84rem}}
+
+/* ---------- invitation hero ---------- */
 .hero{padding:clamp(4rem,8svh,6rem) 0 clamp(3.5rem,7svh,5.5rem);text-align:center}
 .hero-card{position:relative;max-width:56rem;margin:0 auto;padding:clamp(2rem,5vw,3.5rem) clamp(1.25rem,4vw,3rem);
   border-radius:2rem;background:var(--bg-card);border:1.5px solid rgba(201,156,104,.55);
@@ -248,15 +258,15 @@ const CONFIG = {
   audio: { doorOpen: "audioDoor", tracks: { sacred: "audioSacred", garba: "audioGarba", procession: "audioProcession", shehnai: "audioShehnai" }, defaultMood: "sacred" },
   blessing: {
     invocation: { gu: "॥ શ્રી ગણેશાય નમઃ ॥   ॥ જય શ્રી સ્વામિનારાયણ ॥", en: "Shree Ganeshay Namah · Jay Shree Swaminarayan" },
-    greeting: { gu: "શુભ સ્થળ સવગઢથી લી. શ્રી ભીખાભાઈ (કુબેરભાઈ) મોતીભાઈ પટેલના સુપુત્ર ડૉ. ભરતભાઈ કુબેરભાઈ પટેલ તથા શ્રીમતી લતાબેન (પિન્કીબેન) ભરતભાઈ પટેલના જય શ્રી સ્વામિનારાયણ વાંચશો.",
+    greeting: { gu: "શુભ સ્થળ સવગઢથી લિ. શ્રી ભીખાભાઈ (કુબેરભાઈ) મોતીભાઈ પટેલના સુપુત્ર ડૉ. ભરતભાઈ કુબેરભાઈ પટેલ તથા શ્રીમતી લતાબેન (પિન્કીબેન) ભરતભાઈ પટેલના જય શ્રી સ્વામિનારાયણ વાંચશો.",
                 en: "From Savgadh, Dr. Bharatbhai Kuberbhai Patel (son of Shri Bhikhabhai Kuberbhai Motibhai Patel) and Smt. Lataben (Pinkiben) Bharatbhai Patel send warm greetings of Jay Shree Swaminarayan." },
     welcome: { gu: "આપ સહકુટુંબ પધારશોજી", en: "You are warmly invited" },
     invite: { gu: "સહર્ષ જણાવવાનું કે સ્વામિનારાયણ ભગવાનની અસીમ કૃપાથી અમારા સુપુત્ર ચિ.ડૉ. દર્શિતના શુભ લગ્ન ચિ.ડૉ. શ્રદ્ધા સાથે સંવત ૨૦૮૩ ને માગશર સુદ - ૨ ને શુક્રવાર તા. ૧૧-૧૨-૨૦૨૬ ના શુભ દિને નિર્ધાર્યા છે. તો આ શુભ પ્રસંગે અંતરના આશીર્વાદ આપવા સહકુટુંબ પધારી શોભામાં અભિવૃદ્ધિ કરશો.",
               en: "By the boundless grace of Bhagwan Swaminarayan, the wedding of our beloved son Dr. Darshit with Dr. Shraddha is fixed for Friday, 11 December 2026 (Samvat 2083, Magshar Sud 2). Please grace the occasion with your family and shower your heartfelt blessings on the couple." },
     from: { gu: "લિ. ડૉ. ભરતભાઈ કુબેરભાઈ પટેલ તથા શ્રીમતી લતાબેન (પિન્કીબેન) ભરતભાઈ પટેલ તથા સર્વ કુટુંબીજનો", en: "With love, Dr. Bharatbhai Kuberbhai Patel, Smt. Lataben (Pinkiben) Bharatbhai Patel & the whole family" },
     tahuko: {
-      gu: "ટહુકો :– થશે જો આપનું આગમન તો ફૂલોમાં સુગંધ પ્રસરી જશે,\nહૈયે આનંદમાં પક્ષીઓ કલરવ કરશે, અમારા કાકા/મામાના લગ્નમાં આવશો તો\nખુશીઓથી અમારું હૈયું હરખાઈ જશે.....\n– તનુજ, કેયા, પ્રિન્સ, જુહી, દિવ્યમ",
-      en: "Tahuko: Your arrival will spread fragrance among the flowers and fill the air with joy; come to our uncle's wedding and fill our hearts with happiness...\n– Tanuj, Keya, Prince, Juhi, Divyam"
+      gu: "ટહુકો :– થશે જો આપનું આગમન તો ફૂલોમાં સુગંધ પ્રસરી જશે,\nહૈયે આનંદમાં પક્ષીઓ કલરવ કરશે, અમારા ભાઈ/કાકા/મામાના લગ્નમાં આવશો તો\nખુશીઓથી અમારું હૈયું હરખાઈ જશે.....\n– તનુષ, કેયા, પ્રિન્સ, જુહી, દિવ્યમ",
+      en: "Tahuko: Your arrival will spread fragrance among the flowers and fill the air with joy; come to our brother/uncle's wedding and fill our hearts with happiness...\n– Tanush, Keya, Prince, Juhi, Divyam"
     }
   },
   families: [
@@ -272,7 +282,7 @@ const CONFIG = {
         { gu: "ડૉ. કિરીટભાઈ પ્રભુદાસ પટેલ", en: "Dr. Kiritbhai Prabhudas Patel" },
         { gu: "શ્રીમતી દીપ્તિબેન કિરીટભાઈ પટેલ", en: "Smt. Diptiben Kiritbhai Patel" } ] },
     { side: { gu: "મામેરું શોભાવશે", en: "Mameru" }, name: { gu: "મોસાળ પક્ષ", en: "Maternal Family" },
-      place: { gu: "ગામ – વેરણીના મુવાડા નિવાસી", en: "Vernina Muvada" },
+      place: { gu: "ગામ – વેરીના મુવાડા નિવાસી", en: "Verina Muvada" },
       members: [ { gu: "શ્રી પટેલ મણીલાલ રામજીભાઈ તથા સહપરિવાર", en: "Shri Patel Manilal Ramjibhai & Family" } ] }
   ],
   contact: {
@@ -299,7 +309,7 @@ const CONFIG = {
       ] },
     { id: "d3", tab: { gu: "૧૦ ડિસે · ગુરુ", en: "10 Dec · Thu" }, mood: "procession", title: { gu: "૧૦ ડિસેમ્બર ૨૦૨૬ · ગુરુવાર", en: "Thursday, 10 December 2026" },
       events: [
-        { art: "evMameru", time: { gu: "સાંજે ૪:૦૦", en: "4:00 PM" }, where: "savgadh", name: { gu: "મામેરું", en: "Mameru" }, text: { gu: "ગામ વેરણીના મુવાડા નિવાસી શ્રી પટેલ મણીલાલ રામજીભાઈ તથા સહપરિવાર મામેરું શોભાવશે.", en: "Maternal family from Vernina Muvada arrives with gifts and blessings for Mameru." } },
+        { art: "evMameru", time: { gu: "સાંજે ૪:૦૦", en: "4:00 PM" }, where: "savgadh", name: { gu: "મામેરું", en: "Mameru" }, text: { gu: "ગામ વેરીના મુવાડા નિવાસી શ્રી પટેલ મણીલાલ રામજીભાઈ તથા સહપરિવાર મામેરું શોભાવશે.", en: "Maternal family from Verina Muvada arrives with gifts and blessings for Mameru." } },
         { art: "evBhojan", time: { gu: "સાંજે ૫:૦૦ થી આગમન સુધી", en: "5:00 PM onwards" }, where: "savgadh", name: { gu: "ભોજન સમારંભ", en: "Bhojan Samarambh" }, text: { gu: "પરિવાર અને મહેમાનો સાથે મળીને સ્નેહભોજન લઈશું.", en: "Family and guests gather together for the wedding feast." } },
         { art: "evJan", time: { gu: "રાત્રે ૮:૦૦", en: "8:00 PM" }, where: "savgadh", name: { gu: "વરઘોડો", en: "Varghodo" }, text: { gu: "ઢોલ-શરણાઈના તાલે ડૉ. દર્શિતનો ભવ્ય વરઘોડો નીકળશે.", en: "Dr. Darshit's festive Varghodo procession with dhol and shehnai." } }
       ] },
@@ -389,7 +399,18 @@ const html = `
   </div>
 </div>
 
-<main>
+<header class="topbar">
+  <nav class="container nav-links" aria-label="Quick navigation">
+    <a href="#top">${both({ gu: "મુખ્ય", en: "Home" })}</a>
+    <a href="#invitation">${both({ gu: "કંકોત્રી", en: "Invite" })}</a>
+    <a href="#schedule">${both({ gu: "પ્રસંગો", en: "Events" })}</a>
+    <a href="#families">${both({ gu: "પરિવાર", en: "Family" })}</a>
+    <a href="#photos">${both({ gu: "જોડી", en: "Jodi" })}</a>
+    <a href="#venue">${both({ gu: "સ્થળ", en: "Map" })}</a>
+  </nav>
+</header>
+
+<main id="top">
 <section class="hero">${toran()}
   <div class="container">
     <div class="hero-card">
