@@ -14,8 +14,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Mukta+Vaani:wght@400;500;600&family=Rasa:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="a/door-left.158427cee3.webp" fetchpriority="high">
-<link rel="preload" as="image" href="a/door-right.cfa098f6b8.webp" fetchpriority="high">
 <link rel="preload" as="image" href="a/couple-engagement.jpg" fetchpriority="high">
 <link rel="prefetch" href="a/door-santoor.1972965edd.mp3">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -84,39 +82,52 @@ section::before{content:"";position:absolute;inset:0;pointer-events:none;opacity
 [data-reveal=clip]{clip-path:inset(0 0 100% 0);transform:translateY(12px)}
 [data-reveal].in{opacity:1;transform:none;clip-path:inset(0 0 0 0)}
 
-/* ---------- door ---------- */
-.door-stage{position:fixed;inset:0;z-index:60;overflow:hidden;cursor:pointer;
-  --art-w:1024;--art-h:2276;--disc-art:310;--disc-off:-68;
-  --stage-w:min(100vw,calc(100svh * 2 / 3));--stage-h:100svh;
-  --k:max(calc(var(--stage-w) / var(--art-w)),calc(var(--stage-h) / var(--art-h)));
-  --disc:calc(var(--k) * var(--disc-art));--disc-top:calc(50% + var(--k) * var(--disc-off))}
+/* ---------- custom emerald & gold royal gate ---------- */
+.door-stage{position:fixed;inset:0;z-index:60;overflow:hidden;cursor:pointer;background:var(--emerald-deep);perspective:2000px}
 .door-stage.leaving{pointer-events:none}
-.door-wall{display:none;position:absolute;top:0;bottom:0;width:calc((100vw - var(--stage-w)) / 2);overflow:hidden;background:var(--emerald-deep);transition:opacity .8s linear .3s}
-.door-wall.l{left:0}.door-wall.r{right:0}
-.door-wall div{position:absolute;top:0;bottom:0;height:100%;aspect-ratio:2/3;background-size:cover;background-position:center;filter:hue-rotate(10deg) saturate(.9) brightness(.85)}
-.door-wall.l div{right:0}.door-wall.r div{left:0}
-@media (min-aspect-ratio:2/3){.door-wall{display:block}}
-.door-stage.leaving .door-wall{opacity:0}
-.door-frame{position:absolute;top:0;bottom:0;left:50%;width:var(--stage-w);transform:translateX(-50%);perspective:1800px}
-.door-half{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;backface-visibility:hidden;transition:transform 1.5s cubic-bezier(.45,0,.2,1) .3s}
-.door-half.l{left:0;transform-origin:left center}.door-half.r{right:0;transform-origin:right center}
-.door-stage.leaving .door-half.l{transform:rotateY(100deg)}.door-stage.leaving .door-half.r{transform:rotateY(-100deg)}
-.door-half img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;user-select:none;-webkit-user-drag:none}
-.door-half.l img{object-position:right center}.door-half.r img{object-position:left center}
-.door-half img.tall{display:none}
-@media (max-aspect-ratio:1/2){
-  .door-stage{--art-w:852;--art-h:1846;--disc-art:281;--disc-off:-25.5}
-  .door-toran{display:none}.door-half img.tall{display:block}.door-half img.wide{display:none}}
-.door-shade{position:absolute;inset:0;background:#000;opacity:0;transition:opacity 1.5s cubic-bezier(.45,0,.2,1) .3s}
-.door-stage.leaving .door-shade{opacity:.6}
-.door-toran{position:absolute;top:0;left:0;right:0;height:64px;pointer-events:none;transition:opacity .5s}
-.door-toran .toran{color:var(--gold-bright)}
+.door-frame{position:absolute;inset:0;perspective:2000px}
+.door-half{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;backface-visibility:hidden;
+  background:radial-gradient(circle at 100% 50%,rgba(212,175,55,.16),transparent 58%),
+    linear-gradient(160deg,#133a2e 0%,#0b261e 55%,#071812 100%);
+  box-shadow:inset 0 0 60px rgba(0,0,0,.55);
+  transition:transform 1.45s cubic-bezier(.45,0,.2,1) .25s}
+.door-half.l{left:0;transform-origin:left center;border-right:1.5px solid rgba(243,220,155,.5)}
+.door-half.r{right:0;transform-origin:right center;border-left:1.5px solid rgba(243,220,155,.5);
+  background:radial-gradient(circle at 0% 50%,rgba(212,175,55,.16),transparent 58%),
+    linear-gradient(200deg,#133a2e 0%,#0b261e 55%,#071812 100%)}
+.door-stage.leaving .door-half.l{transform:rotateY(102deg)}
+.door-stage.leaving .door-half.r{transform:rotateY(-102deg)}
+.door-half::before{content:"";position:absolute;inset:18px;border:1.5px solid rgba(243,220,155,.4);pointer-events:none}
+.door-half.l::before{border-right:0;border-radius:16px 0 0 16px}
+.door-half.r::before{border-left:0;border-radius:0 16px 16px 0}
+.door-half::after{content:"";position:absolute;inset:0;opacity:.07;pointer-events:none;
+  background-image:radial-gradient(circle at 14px 14px,var(--gold-bright) 1.5px,transparent 1.6px),
+    linear-gradient(45deg,transparent 47%,var(--gold) 49%,var(--gold) 51%,transparent 53%),
+    linear-gradient(-45deg,transparent 47%,var(--gold) 49%,var(--gold) 51%,transparent 53%);
+  background-size:28px 28px}
+.door-arch{position:absolute;top:10%;bottom:10%;width:min(76%,300px);border:1.5px solid rgba(243,220,155,.32);pointer-events:none}
+.door-half.l .door-arch{right:22px;border-right:0;border-radius:180px 0 0 24px;
+  background:linear-gradient(to left,rgba(109,24,43,.28),transparent 70%)}
+.door-half.r .door-arch{left:22px;border-left:0;border-radius:0 180px 24px 0;
+  background:linear-gradient(to right,rgba(109,24,43,.28),transparent 70%)}
+.door-shade{position:absolute;inset:0;background:#000;opacity:0;transition:opacity 1.45s cubic-bezier(.45,0,.2,1) .25s}
+.door-stage.leaving .door-shade{opacity:.65}
+.door-toran{position:absolute;top:0;left:0;right:0;height:64px;pointer-events:none;transition:opacity .45s}
+.door-toran .toran{color:var(--gold-bright);opacity:.9}
 .door-stage.leaving .door-toran{opacity:0}
-.medal{position:absolute;top:var(--disc-top);width:var(--disc);aspect-ratio:1;transform:translateY(-50%);pointer-events:none}
-.door-half.l .medal{right:calc(var(--disc) / -2)}.door-half.r .medal{left:calc(var(--disc) / -2)}
+.medal{position:absolute;top:48%;width:clamp(146px,34vw,210px);aspect-ratio:1;transform:translateY(-50%);pointer-events:none;
+  filter:drop-shadow(0 14px 28px rgba(0,0,0,.55))}
+.door-half.l .medal{right:calc(clamp(146px,34vw,210px) / -2)}
+.door-half.r .medal{left:calc(clamp(146px,34vw,210px) / -2)}
 .medal svg{width:100%;height:100%;display:block}
-.door-open-btn{position:absolute;left:50%;top:var(--disc-top);width:var(--disc);aspect-ratio:1;transform:translate(-50%,-50%);border:0;background:transparent;border-radius:50%;cursor:pointer}
-.door-open-btn:focus-visible{outline:2px solid var(--gold-bright);outline-offset:4px}
+.door-open-btn{position:absolute;left:50%;top:48%;width:clamp(146px,34vw,210px);aspect-ratio:1;transform:translate(-50%,-50%);
+  border:0;background:transparent;border-radius:50%;cursor:pointer}
+.door-open-btn:focus-visible{outline:2px solid var(--gold-bright);outline-offset:6px}
+.door-prompt{position:absolute;left:50%;top:calc(48% + clamp(96px,22vw,136px));transform:translateX(-50%);
+  padding:.5rem 1.25rem;border-radius:999px;border:1px solid rgba(243,220,155,.45);background:rgba(109,24,43,.85);
+  color:var(--gold-bright);font-size:.85rem;letter-spacing:.12em;white-space:nowrap;pointer-events:none;transition:opacity .4s}
+.door-prompt .gu{font-size:1rem;letter-spacing:0}
+.door-stage.leaving .door-prompt{opacity:0}
 .ripple{position:absolute;inset:0;border-radius:50%;border:2px solid rgba(243,220,155,.8);animation:ripple 2.8s ease-out infinite}
 .ripple.two{border-width:1px;animation-delay:1.4s}
 .door-stage.leaving .ripple{display:none}
@@ -548,18 +559,17 @@ const artFor = ev => {
 };
 
 const medal = () => {
-  const ink = "#1a0b04", L = [{ y: 92, s: 28, i: 0 }, { y: 114, s: 16, i: 1 }, { y: 142, s: 28, i: 0 }];
-  const layer = draw => `<g transform="translate(0.8 1)" opacity=".6">${draw("#f2c894")}</g><g transform="translate(-0.35 -0.45)" opacity=".95">${draw(ink)}</g>${draw("url(#engF)")}`;
+  const ink = "#2a1106", L = [{ y: 92, s: 26, i: 0 }, { y: 114, s: 15, i: 1 }, { y: 142, s: 26, i: 0 }];
+  const layer = draw => `<g transform="translate(0.6 0.8)" opacity=".45">${draw("#fff3c4")}</g>${draw(ink)}`;
   let beads = "";
-  for (let i = 0; i < 48; i++) { const a = i / 48 * Math.PI * 2; beads += layer(f => `<circle cx="${100 + 85 * Math.cos(a)}" cy="${100 + 85 * Math.sin(a)}" r="1.3" fill="${f}"/>`); }
-  const rings = layer(f => `<g fill="none" stroke="${f}"><circle cx="100" cy="100" r="80" stroke-width="1.5"/><circle cx="100" cy="100" r="76.5" stroke-width="0.6"/></g>`);
-  const dias = [58, 154].map(y => layer(f => `<g fill="${f}"><path d="M100 ${y} l5 6 l-5 6 l-5 -6Z"/><circle cx="91" cy="${y + 6}" r="1.3"/><circle cx="109" cy="${y + 6}" r="1.3"/></g>`)).join("");
-  const rules = layer(f => `<g fill="${f}"><path d="M57 108.6 H74 L76 109.5 L74 110.4 H57Z"/><path d="M143 108.6 H126 L124 109.5 L126 110.4 H143Z"/><circle cx="54.5" cy="109.5" r="1.4"/><circle cx="145.5" cy="109.5" r="1.4"/></g>`);
+  for (let i = 0; i < 48; i++) { const a = i / 48 * Math.PI * 2; beads += `<circle cx="${100 + 85 * Math.cos(a)}" cy="${100 + 85 * Math.sin(a)}" r="1.4" fill="${ink}" opacity=".85"/>`; }
+  const rings = `<g fill="none" stroke="${ink}" opacity=".85"><circle cx="100" cy="100" r="80" stroke-width="1.6"/><circle cx="100" cy="100" r="76" stroke-width="0.7"/></g>`;
+  const dias = [56, 156].map(y => `<g fill="#6d182b"><path d="M100 ${y} l5 6 l-5 6 l-5 -6Z"/><circle cx="91" cy="${y + 6}" r="1.4"/><circle cx="109" cy="${y + 6}" r="1.4"/></g>`).join("");
+  const rules = `<g fill="#6d182b"><path d="M57 108.6 H74 L76 109.5 L74 110.4 H57Z"/><path d="M143 108.6 H126 L124 109.5 L126 110.4 H143Z"/><circle cx="54.5" cy="109.5" r="1.4"/><circle cx="145.5" cy="109.5" r="1.4"/></g>`;
   const text = C.doorLines.map((t, k) => { const l = L[k] || L[0]; return layer(f => `<text x="100" y="${l.y}" text-anchor="middle" font-size="${l.s}" font-family="Fraunces,Georgia,serif" font-weight="${l.i ? 500 : 700}" font-style="${l.i ? "italic" : "normal"}" letter-spacing="${l.i ? 1.2 : .8}" fill="${f}">${esc(t)}</text>`); }).join("");
   return `<svg viewBox="0 0 200 200" aria-hidden="true"><defs>
-    <linearGradient id="engF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1207"/><stop offset="1" stop-color="#5a2e14"/></linearGradient>
-    <radialGradient id="engR" cx=".46" cy=".44" r=".56"><stop offset=".6" stop-color="${ink}" stop-opacity="0"/><stop offset="1" stop-color="${ink}" stop-opacity=".35"/></radialGradient></defs>
-    <circle cx="100" cy="100" r="90" fill="url(#engR)"/>${beads}${rings}${dias}${rules}${text}</svg>`;
+    <radialGradient id="goldDisc" cx=".38" cy=".32" r=".72"><stop offset="0" stop-color="#fff4c7"/><stop offset=".45" stop-color="#e5be5c"/><stop offset=".85" stop-color="#b58325"/><stop offset="1" stop-color="#875d15"/></radialGradient></defs>
+    <circle cx="100" cy="100" r="92" fill="url(#goldDisc)" stroke="#f6e2a5" stroke-width="1.5"/>${beads}${rings}${dias}${rules}${text}</svg>`;
 };
 
 const renderEvents = dayFilter => {
@@ -590,13 +600,12 @@ const waUrl = "https://wa.me/917567347803?text=" + encodeURIComponent("Jay Shree
 
 const html = `
 <div class="door-stage" id="door" role="dialog" aria-modal="true" aria-label="${esc(C.bride.first.en)} & ${esc(C.groom.first.en)}">
-  <div class="door-wall l" aria-hidden="true"><div style="background-image:linear-gradient(to right,var(--emerald-deep),transparent 18%),url('${src("wallLeft")}')"></div></div>
-  <div class="door-wall r" aria-hidden="true"><div style="background-image:linear-gradient(to left,var(--emerald-deep),transparent 18%),url('${src("wallRight")}')"></div></div>
   <div class="door-frame">
-    <div class="door-half l"><img class="wide" src="${src("doorLeft")}" alt="" draggable="false"><img class="tall" src="${src("doorTallLeft")}" alt="" draggable="false"><div class="medal">${medal()}</div><div class="door-shade"></div></div>
-    <div class="door-half r"><img class="wide" src="${src("doorRight")}" alt="" draggable="false"><img class="tall" src="${src("doorTallRight")}" alt="" draggable="false"><div class="medal">${medal()}</div><div class="door-shade"></div></div>
+    <div class="door-half l"><div class="door-arch"></div><div class="medal">${medal()}</div><div class="door-shade"></div></div>
+    <div class="door-half r"><div class="door-arch"></div><div class="medal">${medal()}</div><div class="door-shade"></div></div>
     <div class="door-toran" aria-hidden="true">${toran()}</div>
     <button class="door-open-btn" id="doorBtn" type="button"><span class="sr-only">${both(C.ui.open)}</span><span class="ripple" aria-hidden="true"></span><span class="ripple two" aria-hidden="true"></span></button>
+    <p class="door-prompt" aria-hidden="true">${both(C.ui.open)}</p>
   </div>
   <p class="sr-only" role="status" aria-live="polite" id="doorStatus"></p>
 </div>
