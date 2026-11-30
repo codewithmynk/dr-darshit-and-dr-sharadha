@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#111e38">
+<meta name="theme-color" content="#faf6f0">
 <meta name="robots" content="noindex, nofollow">
 <title>Dr. Darshit &amp; Dr. Shraddha | Shubh Vivah</title>
 <meta name="description" content="Wedding invitation of Dr. Darshit (M.S. Ortho) and Dr. Shraddha (M.S. O & G) · 6 – 11 December 2026 · Savgadh & Lunawada, Mahisagar.">
@@ -13,361 +13,194 @@
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Mukta+Vaani:wght@400;500;600&family=Rasa:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Mukta+Vaani:wght@400;500;600&family=Rasa:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="a/ds-couple.jpg" fetchpriority="high">
 <link rel="prefetch" href="a/door-santoor.1972965edd.mp3">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
 :root{
-  --sapphire:#111e38; --sapphire-deep:#091124; --sapphire-card:#18294b;
-  --blush-deep:#6f2c3f; --blush-card:#531e2d; --blush:#f2c7ce;
-  --pearl:#fdf8f6; --silk:#f5e9e6; --ink:#1f1621; --ink-soft:#614f5b;
-  --gold:#dfb584; --gold-bright:#f8e2c5; --gold-deep:#a57648;
-  --display:"Fraunces",Georgia,serif; --body:"DM Sans",system-ui,sans-serif;
-  --gu-display:"Rasa","Noto Serif Gujarati",serif; --gu-body:"Mukta Vaani","Noto Sans Gujarati",sans-serif;
+  --bg:#faf6f0; --bg-blush:#f6ebea; --bg-card:#ffffff;
+  --navy:#14213d; --navy-deep:#0c1528; --rose:#9e4756; --rose-soft:#e8c5cb;
+  --gold:#c59b6d; --gold-light:#ecd6bc; --ink:#1f1c24; --muted:#685f6b;
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"Plus Jakarta Sans",system-ui,sans-serif;
+  --gu-serif:"Rasa","Noto Serif Gujarati",serif; --gu-sans:"Mukta Vaani","Noto Sans Gujarati",sans-serif;
   --ease:cubic-bezier(.22,1,.36,1);
-  color-scheme:light;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--sapphire);color:var(--pearl);font-family:var(--body);overflow-x:clip;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
 body.locked{overflow:hidden}
 img{max-width:100%;display:block}
 a{color:inherit}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-/* ---------- sections & textures ---------- */
-section{position:relative;padding:clamp(3.75rem,8svh,6.25rem) 0;overflow:hidden}
-section::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.07;
-  background-image:var(--paper-tex);background-size:480px 480px}
-[data-tone=sapphire]{background:radial-gradient(ellipse at 50% 0%,#1d3159 0%,var(--sapphire) 65%,var(--sapphire-deep) 100%);color:var(--pearl)}
-[data-tone=blush]{background:radial-gradient(ellipse at 50% 20%,#84374d 0%,var(--blush-deep) 68%,var(--blush-card) 100%);color:var(--pearl)}
-[data-tone=pearl]{background:var(--pearl);color:var(--ink)}
-[data-tone=silk]{background:var(--silk);color:var(--ink)}
-[data-tone=pearl]::before,[data-tone=silk]::before{opacity:.09;mix-blend-mode:multiply}
-.lattice-bg{position:absolute;inset:0;pointer-events:none;opacity:.055;
-  background-image:radial-gradient(circle at 13px 13px,var(--gold-bright) 1.4px,transparent 1.5px),
-    linear-gradient(45deg,transparent 47%,rgba(242,199,206,.35) 49%,rgba(242,199,206,.35) 51%,transparent 53%),
-    linear-gradient(-45deg,transparent 47%,rgba(242,199,206,.35) 49%,rgba(242,199,206,.35) 51%,transparent 53%);
-  background-size:26px 26px}
-[data-tone=pearl] .lattice-bg,[data-tone=silk] .lattice-bg{opacity:.045;filter:invert(.45)}
+.gu{font-family:var(--gu-sans)}
+.gu-d{font-family:var(--gu-serif);font-weight:600;line-height:1.35}
+.en-d{font-family:var(--serif)}
+.container{width:100%;max-width:68rem;margin:0 auto;padding:0 max(1.25rem,env(safe-area-inset-left,0px))}
+section{position:relative;padding:clamp(3.75rem,8svh,6rem) 0}
+.sec-navy{background:linear-gradient(155deg,#19294d 0%,var(--navy) 60%,var(--navy-deep) 100%);color:var(--bg)}
+.sec-blush{background:var(--bg-blush)}
 
-.wrap{position:relative;width:100%;max-width:62rem;margin:0 auto;padding-left:max(1.25rem,env(safe-area-inset-left,0px));padding-right:max(1.25rem,env(safe-area-inset-right,0px));text-align:center}
+/* ---------- ornate jali + wax-seal entry gate ---------- */
+.gate{position:fixed;inset:0;z-index:70;overflow:hidden;cursor:pointer;background:var(--navy-deep);perspective:2200px}
+.gate.leaving{pointer-events:none}
+.gate-panel{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;backface-visibility:hidden;
+  background:radial-gradient(circle at 100% 50%,rgba(197,155,109,.18),transparent 60%),
+    linear-gradient(160deg,#1a2a4f 0%,#0f1a33 60%,#080f20 100%);
+  transition:transform 1.4s cubic-bezier(.45,0,.2,1) .2s,opacity .9s ease .8s}
+.gate-panel.l{left:0;transform-origin:left center;border-right:1px solid rgba(236,214,188,.45)}
+.gate-panel.r{right:0;transform-origin:right center;border-left:1px solid rgba(236,214,188,.45);
+  background:radial-gradient(circle at 0% 50%,rgba(197,155,109,.18),transparent 60%),
+    linear-gradient(200deg,#1a2a4f 0%,#0f1a33 60%,#080f20 100%)}
+.gate.leaving .gate-panel.l{transform:rotateY(105deg)}
+.gate.leaving .gate-panel.r{transform:rotateY(-105deg)}
+.gate-jali{position:absolute;inset:0;width:100%;height:100%;opacity:.42;pointer-events:none}
+.gate-seal-wrap{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;text-align:center;transition:opacity .4s,transform .5s}
+.gate.leaving .gate-seal-wrap{opacity:0;transform:translate(-50%,-50%) scale(.85)}
+.wax-seal{position:relative;width:clamp(150px,36vw,210px);aspect-ratio:1;border-radius:50%;border:0;background:transparent;cursor:pointer;
+  filter:drop-shadow(0 18px 36px rgba(0,0,0,.65))}
+.wax-seal svg{width:100%;height:100%;display:block}
+.seal-ring{position:absolute;inset:-10px;border-radius:50%;border:1.5px solid rgba(236,214,188,.65);animation:pulseRing 2.6s ease-out infinite}
+.seal-ring.two{inset:-20px;border-width:1px;animation-delay:1.3s}
+@keyframes pulseRing{0%{opacity:.75;transform:scale(.95)}to{opacity:0;transform:scale(1.22)}}
+.gate-cta{margin-top:1.15rem;display:inline-block;padding:.5rem 1.35rem;border-radius:999px;background:rgba(158,71,86,.9);
+  border:1px solid var(--gold-light);color:var(--gold-light);font-size:.86rem;letter-spacing:.12em;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.gate-cta .gu{font-size:1rem;letter-spacing:0}
 
-/* ---------- ornaments & doodles ---------- */
-.toran{position:absolute;top:0;left:0;right:0;height:54px;color:var(--gold-bright);opacity:.8;pointer-events:none}
-[data-tone=pearl] .toran,[data-tone=silk] .toran{color:var(--blush-deep);opacity:.65}
-.toran svg{width:100%;height:100%;display:block}
-.divider{display:block;margin:1.2rem auto 0;color:var(--gold-bright)}
-[data-tone=pearl] .divider,[data-tone=silk] .divider{color:var(--blush-deep)}
-.kutchi{display:block;width:100%;height:46px;color:var(--gold-deep)}
-[data-tone=sapphire] .kutchi,[data-tone=blush] .kutchi{color:var(--gold-bright);opacity:.8}
+/* ---------- clean editorial header ---------- */
+.topbar{position:sticky;top:0;z-index:45;background:rgba(250,246,240,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(197,155,109,.28)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:60px}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-family:var(--serif);font-weight:700;font-size:1.15rem;color:var(--navy)}
+.brand-mark{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--gold-light);font-size:.85rem;letter-spacing:.08em}
+.nav-links{display:flex;align-items:center;gap:.25rem;overflow-x:auto;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{text-decoration:none;white-space:nowrap;padding:.4rem .75rem;border-radius:999px;font-size:.82rem;color:var(--muted);transition:all .2s}
+.nav-links a:hover,.nav-links a.active{background:var(--navy);color:var(--gold-light)}
+.nav-links .gu{font-size:.9rem}
 
-.doodle-layer{position:absolute;inset:0;pointer-events:none;overflow:hidden}
-.doodle{position:absolute;color:var(--gold-bright);opacity:.16;animation:doodleFloat 6s ease-in-out infinite alternate}
-[data-tone=pearl] .doodle,[data-tone=silk] .doodle{color:var(--blush-deep);opacity:.12}
-.doodle.tl{top:3.5rem;left:max(.75rem,3vw);width:clamp(54px,12vw,92px)}
-.doodle.tr{top:3.5rem;right:max(.75rem,3vw);width:clamp(54px,12vw,92px);animation-delay:-2s}
-.doodle.bl{bottom:2.5rem;left:max(.75rem,3vw);width:clamp(50px,11vw,86px);animation-delay:-3.5s}
-.doodle.br{bottom:2.5rem;right:max(.75rem,3vw);width:clamp(50px,11vw,86px);animation-delay:-1.2s}
-@keyframes doodleFloat{from{transform:translateY(0) rotate(-3deg)}to{transform:translateY(-8px) rotate(3deg)}}
+/* ---------- split editorial hero ---------- */
+.hero{padding:clamp(2.5rem,6svh,4.5rem) 0 clamp(3.5rem,7svh,5.5rem)}
+.hero-grid{display:grid;gap:2.5rem;align-items:center}
+@media(min-width:860px){.hero-grid{grid-template-columns:1.1fr .9fr;gap:3.5rem}}
+.hero-copy{text-align:center}
+@media(min-width:860px){.hero-copy{text-align:left}}
+.kicker{font-size:.76rem;text-transform:uppercase;letter-spacing:.28em;color:var(--rose);font-weight:600}
+.kicker .gu{font-size:1rem;text-transform:none;letter-spacing:0}
+.hero-title{margin-top:.85rem;font-size:clamp(2.35rem,7.5vw,4.1rem);line-height:1.12;color:var(--navy)}
+.hero-title .amp{font-family:var(--serif);font-style:italic;color:var(--rose);font-weight:500;margin:0 .35rem}
+.hero-meta{margin-top:1.1rem;font-size:1.05rem;color:var(--muted);line-height:1.7}
+.hero-meta .gu{font-size:1.22rem;color:var(--ink)}
+.hero-pills{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.25rem;justify-content:center}
+@media(min-width:860px){.hero-pills{justify-content:flex-start}}
+.pill{padding:.42rem .95rem;border-radius:999px;background:var(--bg-card);border:1px solid rgba(197,155,109,.45);font-size:.84rem;color:var(--navy)}
+.hero-photo{position:relative;max-width:400px;margin:0 auto;width:100%}
+.hero-photo::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1.5px solid var(--gold);border-radius:1.5rem;pointer-events:none}
+.hero-photo img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 18%;border-radius:1.5rem;box-shadow:0 24px 50px rgba(20,33,61,.18)}
 
-/* ---------- typography ---------- */
-.gu{font-family:var(--gu-body)}
-.gu-d{font-family:var(--gu-display);font-weight:600;line-height:1.35}
-.en-d{font-family:var(--display)}
-.eyebrow{font-family:var(--body);font-size:.7rem;text-transform:uppercase;letter-spacing:.28em;color:var(--blush)}
-.eyebrow .gu{font-size:.92rem;text-transform:none;letter-spacing:0}
-[data-tone=pearl] .eyebrow,[data-tone=silk] .eyebrow{color:var(--blush-deep)}
-.title{font-size:clamp(2rem,7vw,3rem);margin-top:.55rem}
-.subtitle{font-family:var(--display);text-transform:uppercase;letter-spacing:.26em;font-size:.78rem;opacity:.84;margin-top:.4rem}
-.lead-gu{font-family:var(--gu-display);font-size:clamp(1.12rem,4.1vw,1.42rem);line-height:1.8;margin-top:1.2rem}
-.lead-en{font-size:clamp(.98rem,3.5vw,1.1rem);line-height:1.65;opacity:.84;margin-top:.7rem}
+/* ---------- minimalist countdown strip ---------- */
+.countdown-strip{padding:2.75rem 0;text-align:center}
+.cd-title{font-size:clamp(1.4rem,4.5vw,2rem);color:var(--gold-light)}
+.cd-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;max-width:36rem;margin:1.5rem auto 0}
+.cd-box{padding:1.15rem .4rem;border-radius:1rem;background:rgba(255,255,255,.06);border:1px solid rgba(236,214,188,.28)}
+.cd-num{display:block;font-family:var(--gu-serif);font-size:clamp(1.6rem,6vw,2.75rem);line-height:1;color:var(--gold-light);font-variant-numeric:tabular-nums}
+.cd-unit{display:block;margin-top:.4rem;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:var(--rose-soft)}
+.cd-unit .gu{font-size:.9rem;letter-spacing:0;text-transform:none}
 
-/* ---------- reveal ---------- */
-[data-reveal]{opacity:0;transition:opacity .7s var(--ease),transform .7s var(--ease),clip-path .9s var(--ease);transition-delay:var(--d,0s)}
-[data-reveal=up]{transform:translateY(24px)}
-[data-reveal=clip]{clip-path:inset(0 0 100% 0);transform:translateY(12px)}
-[data-reveal].in{opacity:1;transform:none;clip-path:inset(0 0 0 0)}
+/* ---------- editorial kankotri + couple ---------- */
+.sec-head{text-align:center;max-width:42rem;margin:0 auto 2.5rem}
+.sec-head h2{font-size:clamp(1.9rem,6vw,2.8rem);color:var(--navy);margin-top:.4rem}
+.sec-navy .sec-head h2{color:var(--gold-light)}
+.sec-head p{margin-top:.6rem;color:var(--muted);line-height:1.65}
+.sec-navy .sec-head p{color:var(--rose-soft)}
+.kankotri-box{max-width:48rem;margin:0 auto;padding:clamp(1.75rem,4.5vw,3rem);background:var(--bg-card);border-radius:1.5rem;
+  border:1px solid rgba(197,155,109,.4);box-shadow:0 18px 44px rgba(20,33,61,.06);text-align:center;position:relative}
+.kankotri-box::after{content:"";position:absolute;inset:8px;border:1px solid rgba(158,71,86,.18);border-radius:1.15rem;pointer-events:none}
+.kankotri-greet{font-size:1.1rem;line-height:1.8;color:var(--ink)}
+.kankotri-sign{margin-top:1.5rem;font-weight:600;color:var(--rose);font-size:1.1rem}
+.tahuko-box{margin-top:1.5rem;padding:1.2rem;border-radius:1rem;background:var(--bg-blush);border-left:3px solid var(--rose);text-align:center}
+.tahuko-box p{white-space:pre-line;line-height:1.75;color:var(--navy)}
 
-/* ---------- custom sapphire & rose-gold gate ---------- */
-.door-stage{position:fixed;inset:0;z-index:60;overflow:hidden;cursor:pointer;
-  background:radial-gradient(ellipse at 50% 50%,#1d3159 0%,var(--sapphire-deep) 80%);perspective:2000px}
-.door-stage.leaving{pointer-events:none}
-.door-frame{position:absolute;top:0;bottom:0;left:50%;width:min(100vw,calc(100svh * 0.72));transform:translateX(-50%);perspective:2000px;
-  box-shadow:0 0 90px rgba(0,0,0,.75)}
-@media(max-aspect-ratio:2/3){.door-frame{width:100vw}}
-.door-half{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;backface-visibility:hidden;
-  background:radial-gradient(circle at 100% 50%,rgba(242,199,206,.14),transparent 58%),
-    linear-gradient(160deg,#1a2b4e 0%,#101c36 55%,#091124 100%);
-  box-shadow:inset 0 0 65px rgba(0,0,0,.55);
-  transition:transform 1.45s cubic-bezier(.45,0,.2,1) .25s}
-.door-half.l{left:0;transform-origin:left center;border-right:1.5px solid rgba(248,226,197,.48)}
-.door-half.r{right:0;transform-origin:right center;border-left:1.5px solid rgba(248,226,197,.48);
-  background:radial-gradient(circle at 0% 50%,rgba(242,199,206,.14),transparent 58%),
-    linear-gradient(200deg,#1a2b4e 0%,#101c36 55%,#091124 100%)}
-.door-stage.leaving .door-half.l{transform:rotateY(102deg)}
-.door-stage.leaving .door-half.r{transform:rotateY(-102deg)}
-.door-half::before{content:"";position:absolute;inset:16px;border:1.5px solid rgba(248,226,197,.36);pointer-events:none}
-.door-half.l::before{border-right:0;border-radius:18px 0 0 18px}
-.door-half.r::before{border-left:0;border-radius:0 18px 18px 0}
-.door-arch{position:absolute;top:9%;bottom:9%;width:min(78%,280px);border:1.5px solid rgba(242,199,206,.35);pointer-events:none}
-.door-half.l .door-arch{right:20px;border-right:0;border-radius:180px 0 0 24px;background:linear-gradient(to left,rgba(111,44,63,.35),transparent 72%)}
-.door-half.r .door-arch{left:20px;border-left:0;border-radius:0 180px 24px 0;background:linear-gradient(to right,rgba(111,44,63,.35),transparent 72%)}
-.door-shade{position:absolute;inset:0;background:#000;opacity:0;transition:opacity 1.45s cubic-bezier(.45,0,.2,1) .25s}
-.door-stage.leaving .door-shade{opacity:.65}
-.door-toran{position:absolute;top:0;left:0;right:0;height:64px;pointer-events:none;transition:opacity .45s}
-.door-toran .toran{color:var(--gold-bright);opacity:.92}
-.door-stage.leaving .door-toran{opacity:0}
-.medal{position:absolute;top:48%;width:clamp(146px,34vw,204px);aspect-ratio:1;transform:translateY(-50%);pointer-events:none;
-  filter:drop-shadow(0 14px 28px rgba(0,0,0,.6))}
-.door-half.l .medal{right:calc(clamp(146px,34vw,204px) / -2)}
-.door-half.r .medal{left:calc(clamp(146px,34vw,204px) / -2)}
-.medal svg{width:100%;height:100%;display:block}
-.door-open-btn{position:absolute;left:50%;top:48%;width:clamp(146px,34vw,204px);aspect-ratio:1;transform:translate(-50%,-50%);
-  border:0;background:transparent;border-radius:50%;cursor:pointer}
-.door-open-btn:focus-visible{outline:2px solid var(--gold-bright);outline-offset:6px}
-.door-prompt{position:absolute;left:50%;top:calc(48% + clamp(96px,22vw,132px));transform:translateX(-50%);
-  padding:.5rem 1.25rem;border-radius:999px;border:1px solid rgba(248,226,197,.55);background:rgba(111,44,63,.92);
-  color:var(--gold-bright);font-size:.85rem;letter-spacing:.12em;white-space:nowrap;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.45);transition:opacity .4s}
-.door-prompt .gu{font-size:1rem;letter-spacing:0}
-.door-stage.leaving .door-prompt{opacity:0}
-.ripple{position:absolute;inset:0;border-radius:50%;border:2px solid rgba(242,199,206,.8);animation:ripple 2.8s ease-out infinite}
-.ripple.two{border-width:1px;animation-delay:1.4s}
-.door-stage.leaving .ripple{display:none}
-@keyframes ripple{0%{opacity:.8;transform:scale(.94)}to{opacity:0;transform:scale(1.32)}}
+.couple-cards{display:grid;gap:1.5rem;margin-top:2.5rem}
+@media(min-width:768px){.couple-cards{grid-template-columns:1fr 1fr}}
+.bio-card{padding:2rem 1.5rem;border-radius:1.25rem;background:var(--bg-card);border:1px solid rgba(20,33,61,.1);text-align:center}
+.bio-card h3{font-size:1.75rem;color:var(--navy);margin-top:.35rem}
+.bio-deg{display:inline-block;margin-top:.45rem;padding:.22rem .8rem;border-radius:999px;background:var(--bg-blush);color:var(--rose);font-size:.8rem;font-weight:600}
+.bio-parents{margin-top:.85rem;color:var(--muted);line-height:1.65;font-size:.96rem}
 
-/* ---------- quick nav ---------- */
-.top-nav{position:fixed;top:calc(.75rem + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:45;
-  display:flex;align-items:center;gap:.2rem;padding:.35rem .55rem;border-radius:999px;
-  background:rgba(9,17,36,.84);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
-  border:1px solid rgba(242,199,206,.35);box-shadow:0 10px 30px rgba(0,0,0,.38);max-width:calc(100vw - 1.5rem);overflow-x:auto;scrollbar-width:none}
-.top-nav::-webkit-scrollbar{display:none}
-.top-nav .ds-badge{font-family:var(--display);font-weight:700;font-size:.82rem;letter-spacing:.1em;color:var(--blush);padding:.3rem .6rem;border-right:1px solid rgba(242,199,206,.25);margin-right:.15rem}
-.top-nav a{text-decoration:none;white-space:nowrap;padding:.38rem .72rem;border-radius:999px;font-size:.78rem;letter-spacing:.04em;color:var(--gold-bright);transition:background .25s,color .25s}
-.top-nav a:hover,.top-nav a.active{background:var(--blush);color:var(--sapphire-deep);font-weight:600}
-.top-nav .gu{font-size:.88rem;letter-spacing:0}
-@media(max-width:420px){.top-nav a{padding:.32rem .52rem;font-size:.72rem}.top-nav .gu{font-size:.8rem}}
+/* ---------- vertical timeline schedule ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-bottom:2.25rem}
+.filter-btn{cursor:pointer;padding:.55rem 1rem;border-radius:999px;border:1px solid rgba(236,214,188,.35);background:transparent;color:var(--gold-light);font-size:.82rem;transition:all .2s}
+.filter-btn .gu{font-size:.94rem}
+.filter-btn[aria-selected=true]{background:var(--gold-light);color:var(--navy-deep);font-weight:600;border-color:var(--gold-light)}
+.tl-wrap{max-width:52rem;margin:0 auto;position:relative;padding-left:1.5rem;border-left:1.5px solid rgba(236,214,188,.32)}
+.tl-day-title{margin:2rem 0 1rem;font-size:1.35rem;color:var(--rose-soft);text-align:left}
+.tl-item{position:relative;display:grid;gap:1.15rem;padding:1.25rem;margin-bottom:1.15rem;border-radius:1.25rem;
+  background:rgba(255,255,255,.06);border:1px solid rgba(236,214,188,.22);text-align:left;transition:transform .25s}
+.tl-item::before{content:"";position:absolute;left:-1.95rem;top:1.75rem;width:11px;height:11px;border-radius:50%;background:var(--gold-light);border:2px solid var(--navy)}
+.tl-item.hastmelap{background:rgba(158,71,86,.28);border-color:rgba(248,226,197,.55)}
+@media(min-width:640px){.tl-item{grid-template-columns:110px 1fr;align-items:center}}
+.tl-thumb{width:100%;max-width:110px;aspect-ratio:1;object-fit:cover;border-radius:.9rem;border:1px solid rgba(236,214,188,.4);margin:0 auto}
+.tl-time{display:inline-block;font-size:.8rem;color:var(--gold-light);background:rgba(197,155,109,.18);padding:.22rem .75rem;border-radius:999px;margin-bottom:.35rem}
+.tl-item h4{font-size:1.4rem;color:#fff}
+.tl-item p{margin-top:.35rem;font-size:.95rem;color:rgba(250,246,240,.85);line-height:1.6}
+.tl-loc{display:inline-block;margin-top:.45rem;font-size:.82rem;color:var(--rose-soft);text-decoration:none;border-bottom:1px dashed rgba(232,197,203,.5)}
 
-/* ---------- hero ---------- */
-#hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:5.25rem;padding-bottom:4.5rem}
-.invocation{font-family:var(--gu-display);font-size:clamp(1.15rem,4.2vw,1.45rem);color:var(--gold-bright)}
-.hero-arch{position:relative;width:min(74vw,295px);aspect-ratio:3/4;margin:1.35rem auto 0;padding:8px;
-  border-radius:999px 999px 22px 22px;background:linear-gradient(155deg,#f8e2c5,#d89aa4 45%,#f2c7ce 72%,#9b6355);
-  box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 40px rgba(242,199,206,.16)}
-.hero-arch::after{content:"";position:absolute;inset:-6px;border-radius:999px 999px 26px 26px;border:1px solid rgba(242,199,206,.35);pointer-events:none}
-.hero-arch img{width:100%;height:100%;object-fit:cover;object-position:center 18%;border-radius:999px 999px 16px 16px;user-select:none;-webkit-user-drag:none}
-.names{outline:none;margin-top:1.4rem;font-family:var(--gu-display);font-weight:600;line-height:1.15}
-.names .n{display:block;font-size:clamp(2.3rem,9.8vw,4.25rem);color:var(--pearl)}
-.names .amp{display:block;font-family:var(--display);font-style:italic;font-weight:500;color:var(--blush);font-size:clamp(1.35rem,4.8vw,2.1rem)}
-@media(min-width:768px){.names .n,.names .amp{display:inline}.names .amp{margin:0 .9rem}}
-.names-en{margin-top:.5rem;font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--blush);opacity:.9}
-.date-gu{margin-top:1rem;font-family:var(--gu-display);font-size:1.45rem;color:var(--gold-bright)}
-.date-en{font-family:var(--display);color:var(--gold-bright);opacity:.92}
-.hero-place{margin-top:.35rem;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase;opacity:.78}
-.hero-place .gu{font-size:1rem;letter-spacing:0;text-transform:none}
-.stars{position:absolute;inset:0;pointer-events:none}
-.stars i{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--blush);opacity:.55;animation:twinkle 3.2s ease-in-out infinite alternate}
-@keyframes twinkle{to{opacity:.08}}
+/* ---------- families directory ---------- */
+.fam-grid{display:grid;gap:1.25rem}
+@media(min-width:768px){.fam-grid{grid-template-columns:repeat(3,1fr)}}
+.fam-box{padding:1.5rem;border-radius:1.25rem;background:var(--bg-card);border:1px solid rgba(197,155,109,.35);text-align:center}
+.fam-box h3{font-size:1.35rem;color:var(--navy);margin-top:.3rem}
+.fam-box .sub{font-size:.9rem;color:var(--rose);margin-top:.25rem}
+.fam-box ul{list-style:none;margin-top:1rem;display:grid;gap:.55rem;font-size:.98rem}
+.dir-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:2.5rem 0 1.25rem}
+.dir-tab{cursor:pointer;padding:.5rem 1rem;border-radius:999px;border:1px solid rgba(20,33,61,.2);background:var(--bg-card);color:var(--navy);font-size:.84rem}
+.dir-tab[aria-selected=true]{background:var(--navy);color:var(--gold-light);border-color:var(--navy)}
+.dir-panel{max-width:48rem;margin:0 auto;padding:1.5rem;border-radius:1.25rem;background:var(--bg-card);border:1px solid rgba(20,33,61,.1);text-align:center}
+.dir-panel ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:.65rem 1rem}
 
-/* ---------- kankotri blessing card ---------- */
-.kankotri-card{position:relative;max-width:45rem;margin:0 auto;padding:clamp(2rem,5vw,3.5rem) clamp(1.25rem,4vw,3rem);
-  border:2px solid var(--blush-deep);border-radius:1.75rem;background:linear-gradient(180deg,rgba(255,252,251,.94),rgba(245,233,230,.88));
-  box-shadow:0 22px 50px rgba(17,30,56,.1)}
-.kankotri-card::before{content:"";position:absolute;inset:7px;border:1px solid rgba(223,181,132,.65);border-radius:1.35rem;pointer-events:none}
-.kankotri-card .invocation{color:var(--blush-deep)}
-.kankotri-from-gu{margin-top:1.75rem;font-family:var(--gu-display);font-weight:600;font-size:1.2rem;color:var(--blush-deep)}
-.kankotri-from-en{margin-top:.4rem;font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--blush-deep)}
-.tahuko{margin-top:1.75rem;padding:1.25rem 1.25rem;border-radius:1rem;background:rgba(17,30,56,.05);border:1px dashed rgba(111,44,63,.35)}
-.tahuko .gu{font-family:var(--gu-display);font-size:1.08rem;line-height:1.75;color:var(--sapphire);white-space:pre-line}
-.tahuko .en{font-family:var(--display);font-style:italic;font-size:.96rem;line-height:1.65;color:var(--ink-soft);white-space:pre-line}
-
-/* ---------- countdown + scratch ---------- */
-.scratch{position:relative;max-width:44rem;margin:2rem auto 0;border-radius:2rem;overflow:hidden;border:1px solid rgba(248,226,197,.55);
-  background:rgba(9,17,36,.45);box-shadow:inset 0 0 0 3px rgba(248,226,197,.15),0 20px 44px rgba(0,0,0,.35)}
-.scratch:focus-visible{outline:2px solid var(--gold-bright);outline-offset:4px}
-.scratch-content{padding:1.75rem .75rem}
-.scratch canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity .7s}
-.scratch-label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:0 12%;pointer-events:none;
-  text-align:center;color:#3d1622;line-height:1.25;transition:opacity .5s}
-.scratch-label [lang=gu]{font:600 clamp(1.15rem,5vw,1.7rem) var(--gu-display)}
-.scratch-label [lang=en]{font:600 clamp(1rem,4.4vw,1.4rem) var(--display)}
-.scratch.scratching .scratch-label,.scratch.revealed .scratch-label{opacity:0}
-.scratch.revealed canvas{opacity:0;pointer-events:none}
-.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:.65rem;list-style:none;max-width:40rem;margin:0 auto}
-.timer li{border:2px solid rgba(242,199,206,.85);border-radius:999px 999px 0 0;padding:3px;min-width:0}
-.timer .in{display:flex;flex-direction:column;align-items:center;border:1px solid rgba(242,199,206,.45);border-radius:999px 999px 0 0;background:rgba(0,0,0,.22);padding:1.25rem .25rem .75rem;min-width:0}
-.timer .pip{width:6px;height:6px;border-radius:50%;background:var(--blush);margin-bottom:.5rem}
-.timer .num{font-family:var(--gu-display);font-weight:600;font-size:clamp(1.4rem,6.8vw,2.9rem);line-height:1;font-variant-numeric:tabular-nums}
-.timer .rule{width:2rem;height:1px;background:rgba(242,199,206,.55);margin-top:.7rem}
-.timer .u-gu{font-family:var(--gu-body);font-size:.85rem;margin-top:.4rem}
-.timer .u-en{font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
-.timer-done{margin-top:1.25rem;font-family:var(--gu-display);font-size:1.4rem;color:var(--gold-bright)}
-@media(min-width:768px){.timer{gap:1.25rem}.timer .in{padding:2rem .25rem 1.25rem}.timer .u-en{font-size:.75rem;letter-spacing:.2em}}
-
-/* ---------- couple ---------- */
-.pic{display:block;width:auto;max-width:none;user-select:none;-webkit-user-drag:none}
-.people{display:grid;gap:2rem;margin-top:2rem}
-@media(min-width:768px){.people{grid-template-columns:1fr 1fr;gap:2rem}}
-.person-card{padding:2rem 1.5rem;border-radius:1.5rem;background:rgba(255,252,251,.82);border:1px solid rgba(111,44,63,.2);box-shadow:0 12px 30px rgba(17,30,56,.07)}
-.person-card .deg{display:inline-block;margin-top:.5rem;padding:.25rem .85rem;border-radius:999px;background:rgba(17,30,56,.08);color:var(--sapphire);font-size:.8rem;font-weight:600;letter-spacing:.08em}
-.person-card .full-gu{font-family:var(--gu-display);font-weight:600;font-size:1.7rem;margin-top:.6rem;color:var(--ink)}
-.person-card .full-en{font-family:var(--display);font-weight:600;font-size:1.5rem;color:var(--ink);margin-top:.5rem}
-.person-card .parents{margin-top:.75rem;font-size:.96rem;line-height:1.65;color:var(--ink-soft)}
-.person-card .parents .gu{display:block;font-size:1.05rem;color:var(--ink)}
-.hashtag{margin-top:2rem;font-family:var(--display);font-style:italic;font-size:1.25rem;color:var(--blush-deep)}
-[data-tone=sapphire] .hashtag,[data-tone=blush] .hashtag{color:var(--blush)}
-
-/* ---------- tabbed schedule ---------- */
-.day-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:.55rem;margin:2rem auto 0}
-.day-tab{cursor:pointer;padding:.6rem 1.05rem;border-radius:999px;border:1px solid rgba(242,199,206,.45);
-  background:rgba(24,41,75,.75);color:var(--gold-bright);font:500 .82rem var(--body);transition:all .25s}
-.day-tab .gu{font:600 .95rem var(--gu-body)}
-.day-tab[aria-selected=true]{background:var(--blush);color:var(--sapphire-deep);border-color:var(--blush);font-weight:600}
-.day-tab:hover{border-color:var(--blush)}
-.day-banner{margin-top:2rem;animation:fadeUp .35s var(--ease)}
-.day-banner h3{font-family:var(--gu-display);font-size:1.5rem;color:var(--blush)}
-.day-banner .en{font-family:var(--display);font-size:1.1rem;color:var(--blush);margin-top:.25rem}
-.events-grid{display:grid;gap:1.5rem;margin-top:1.5rem;text-align:center;animation:fadeUp .4s var(--ease)}
-@media(min-width:768px){.events-grid{grid-template-columns:repeat(2,1fr)}.events-grid .ev-card.featured{grid-column:1/-1;max-width:36rem;margin:0 auto;width:100%}}
-.ev-card{position:relative;padding:2.25rem 1.5rem 2rem;border-radius:1.5rem;background:linear-gradient(180deg,rgba(24,41,75,.92),rgba(9,17,36,.95));
-  border:1px solid rgba(242,199,206,.34);box-shadow:0 16px 36px rgba(0,0,0,.3);display:flex;flex-direction:column;align-items:center;transition:transform .3s var(--ease),border-color .3s}
-.ev-card::before{content:"";position:absolute;inset:7px;border-radius:1.15rem;border:1px solid rgba(248,226,197,.15);pointer-events:none}
-.ev-card:hover{transform:translateY(-3px);border-color:rgba(242,199,206,.68)}
-.ev-card.hastmelap{background:linear-gradient(180deg,rgba(132,55,77,.94),rgba(83,30,45,.97));border-color:rgba(248,226,197,.7)}
-.ev-num{position:absolute;top:1rem;right:1.25rem;font-family:var(--display);font-size:.78rem;letter-spacing:.12em;color:var(--blush);opacity:.65}
-.ev-card .art{margin:0 auto 1.2rem;display:flex;justify-content:center;position:relative}
-.ev-img{width:clamp(132px,34vw,170px);aspect-ratio:1;object-fit:cover;border-radius:1.15rem;border:1.5px solid rgba(248,226,197,.45);
-  box-shadow:0 12px 26px rgba(0,0,0,.38);user-select:none;-webkit-user-drag:none}
-.ev-card .ev-name-gu{font-family:var(--gu-display);font-size:clamp(1.65rem,5vw,2.1rem);color:var(--pearl);margin-top:.4rem}
-.ev-card .ev-name-en{font-family:var(--display);font-size:1.45rem;font-weight:600;color:var(--pearl);margin-top:.4rem}
-.ev-card .ev-time{display:inline-flex;align-items:center;gap:.4rem;margin-top:.85rem;padding:.38rem 1rem;border-radius:999px;
-  background:rgba(242,199,206,.15);border:1px solid rgba(242,199,206,.4);color:var(--gold-bright);font-size:.9rem}
-.ev-card .ev-desc-gu{margin-top:1rem;font-family:var(--gu-display);font-size:1.08rem;line-height:1.7;color:rgba(253,248,246,.92)}
-.ev-card .ev-desc-en{margin-top:.85rem;font-size:.95rem;line-height:1.6;color:rgba(253,248,246,.88)}
-.ev-card .ev-where{margin-top:1.1rem;font-size:.82rem;color:var(--blush);opacity:.9;text-decoration:none;border-bottom:1px dashed rgba(242,199,206,.45)}
-@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-
-/* havan glow */
-.havan{position:relative;width:fit-content;margin:0 auto}
-.havan .glow{position:absolute;left:50%;top:49%;width:18%;height:14%;transform:translate(-50%,-50%);border-radius:50%;mix-blend-mode:screen;
-  background:radial-gradient(closest-side,rgba(255,214,140,.95),rgba(255,160,60,0));animation:glow 2.6s ease-in-out infinite alternate}
-.havan .bowl{position:absolute;left:50%;bottom:4%;width:22%;height:5%;transform:translateX(-50%);border-radius:0 0 50% 50%/0 0 100% 100%;
-  background:linear-gradient(#8a4418,#3b1606);box-shadow:0 0 22px rgba(255,140,40,.65)}
-.havan .flames{position:absolute;left:50%;bottom:8.5%;width:15%;height:13%;transform:translateX(-50%)}
-.havan .flames i{position:absolute;left:30%;bottom:0;width:40%;height:80%;border-radius:50% 0 50% 50%;
-  background:linear-gradient(to top,#ff7a18,#ffd36b);animation:flame 1.6s ease-in-out infinite alternate;transform-origin:50% 100%}
-.havan .flames i:nth-child(2){left:15%;height:60%;animation-delay:-.55s}
-.havan .flames i:nth-child(3){left:48%;height:64%;animation-delay:-1.1s}
-.petal{position:absolute;width:9px;height:13px;border-radius:50% 0 50% 0;background:linear-gradient(135deg,#f2c7ce,#d87c8a);animation:petal 4.8s ease-in-out infinite}
-.breathe{animation:breathe 3.2s ease-in-out infinite alternate;transform-origin:50% 100%}
-.sway{animation:sway 2.4s ease-in-out infinite alternate;transform-origin:50% 0}
-@keyframes glow{from{opacity:.42}to{opacity:.88}}
-@keyframes flame{from{opacity:.78;transform:translateY(4%) rotate(42deg) scale(.9,.96)}to{opacity:1;transform:translateY(-5%) rotate(48deg) scale(1.06,1.12)}}
-@keyframes petal{0%{opacity:0;transform:translateY(-8px) rotate(0)}18%,72%{opacity:.9}to{opacity:0;transform:translate(-7px,34px) rotate(150deg)}}
-@keyframes breathe{from{transform:translateY(0) scale(1)}to{transform:translateY(-1.5%) scale(1.008)}}
-@keyframes sway{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
-
-/* ---------- families & circles ---------- */
-.families-grid{display:grid;gap:1.5rem;margin-top:2rem}
-@media(min-width:768px){.families-grid{grid-template-columns:repeat(3,1fr);align-items:stretch}}
-.fam-card{padding:2rem 1.25rem;border-radius:1.5rem;background:rgba(255,252,251,.85);border:1px solid rgba(111,44,63,.2);
-  box-shadow:0 12px 28px rgba(17,30,56,.06);display:flex;flex-direction:column}
-.fam-card h3{font-size:1.5rem;margin-top:.4rem;color:var(--ink)}
-.fam-card .place{margin-top:.4rem;font-size:.95rem;color:var(--blush-deep);font-weight:500}
-.fam-card ul{list-style:none;margin-top:1.15rem;display:grid;gap:.7rem}
-.fam-card li .gu{display:block;font-size:1.08rem;color:var(--ink)}
-.fam-card li .en{display:block;font-size:.92rem;color:var(--ink-soft)}
-.circles-grid{display:grid;gap:1.5rem;margin-top:2.25rem}
-@media(min-width:768px){.circles-grid{grid-template-columns:repeat(2,1fr)}}
-.circle-card{padding:1.75rem 1.25rem;border-radius:1.5rem;background:rgba(255,252,251,.72);border:1px solid rgba(17,30,56,.14)}
-.circle-card.full{grid-column:1/-1;max-width:36rem;margin:0 auto;width:100%}
-.circle-card h3{font-size:1.4rem;color:var(--blush-deep)}
-.circle-card ul{list-style:none;margin-top:1rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.55rem 1rem}
-.circle-card li .gu{display:block;font-size:1.02rem;color:var(--ink)}
-.circle-card li .en{display:block;font-size:.86rem;color:var(--ink-soft)}
-
-/* ---------- photos & lightbox ---------- */
-.frames{display:grid;gap:2rem;justify-items:center;margin-top:2.25rem}
-@media(min-width:700px){.frames{grid-template-columns:1fr 1fr;gap:2.5rem;max-width:46rem;margin-left:auto;margin-right:auto}.frame:nth-child(2){margin-top:2.5rem}}
-.frame{position:relative;width:min(78vw,320px);aspect-ratio:2/3;padding:8px;border-radius:999px 999px 18px 18px;cursor:zoom-in;
-  background:linear-gradient(160deg,#f8e2c5,#d89aa4 45%,#f2c7ce 70%,#9b6355);box-shadow:0 22px 44px rgba(0,0,0,.45);transition:transform .3s var(--ease)}
-.frame.placeholder-frame{cursor:default}
-.frame:not(.placeholder-frame):hover{transform:scale(1.02)}
-.frame::after{content:"";position:absolute;inset:3px;border-radius:inherit;border:1px solid rgba(255,248,225,.7);pointer-events:none}
-.frame img{width:100%;height:100%;object-fit:cover;object-position:center 18%;border-radius:999px 999px 12px 12px;user-select:none;-webkit-user-drag:none}
-.frame:nth-child(1){rotate:-1.5deg}.frame:nth-child(2){rotate:1.5deg}
-.lightbox{position:fixed;inset:0;z-index:80;background:rgba(9,17,36,.94);display:none;align-items:center;justify-content:center;padding:1.5rem}
-.lightbox.open{display:flex}
-.lightbox img{max-height:88svh;max-width:92vw;border-radius:1rem;border:2px solid var(--blush);box-shadow:0 25px 60px rgba(0,0,0,.6)}
-.lightbox button{position:absolute;top:1rem;right:1rem;width:44px;height:44px;border-radius:50%;border:1px solid var(--blush);background:var(--sapphire);color:var(--blush);font-size:1.5rem;cursor:pointer}
-
-/* ---------- dual venues map ---------- */
-.venues-grid{display:grid;gap:2rem;margin-top:2rem}
+/* ---------- jodi collage & venues ---------- */
+.collage{display:grid;gap:1.5rem;max-width:48rem;margin:0 auto}
+@media(min-width:680px){.collage{grid-template-columns:1fr 1fr}}
+.polaroid{padding:.85rem .85rem 1.5rem;background:#fff;border-radius:1rem;box-shadow:0 18px 40px rgba(20,33,61,.12);cursor:zoom-in;text-align:center}
+.polaroid.placeholder{cursor:default;display:flex;align-items:center;justify-content:center;min-height:300px;background:var(--bg-blush);border:1.5px dashed var(--rose);color:var(--rose);padding:2rem}
+.polaroid img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 18%;border-radius:.65rem}
+.venues-grid{display:grid;gap:1.5rem}
 @media(min-width:768px){.venues-grid{grid-template-columns:1fr 1fr}}
-.venue-box{padding:1.5rem;border-radius:1.5rem;background:rgba(255,252,251,.82);border:1px solid rgba(111,44,63,.22);box-shadow:0 14px 32px rgba(17,30,56,.08);display:flex;flex-direction:column;align-items:center}
-.venue-box h3{font-size:1.35rem;color:var(--blush-deep);margin-top:.35rem}
-.venue-box .addr{margin-top:.45rem;font-size:.98rem;color:var(--ink-soft);line-height:1.55}
-.map-card{width:100%;margin-top:1.1rem;border-radius:1.1rem;overflow:hidden;border:1px solid rgba(17,30,56,.18);background:#fff}
-.map-card iframe{width:100%;aspect-ratio:4/3;border:0;display:block}
+.v-card{padding:1.5rem;border-radius:1.25rem;background:var(--bg-card);border:1px solid rgba(197,155,109,.4);text-align:center;display:flex;flex-direction:column;align-items:center}
+.v-card h3{font-size:1.3rem;color:var(--navy);margin-top:.3rem}
+.v-card iframe{width:100%;aspect-ratio:16/10;border:0;border-radius:.85rem;margin-top:1rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;margin-top:1rem;padding:.72rem 1.35rem;border-radius:999px;
+  background:var(--navy);color:var(--gold-light);text-decoration:none;font-size:.84rem;transition:opacity .2s}
+.btn:hover{opacity:.9}
+.sec-navy .btn{background:var(--gold-light);color:var(--navy-deep);font-weight:600}
 
-/* ---------- buttons & closing ---------- */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;margin-top:1.25rem;padding:.78rem 1.4rem;border-radius:999px;
-  border:1px solid currentColor;border-color:rgba(111,44,63,.45);text-decoration:none;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;transition:background .25s,color .25s;max-width:100%;white-space:normal;text-align:center}
-.btn .gu{font-size:1rem;letter-spacing:0;text-transform:none}
-.btn:hover{background:var(--blush-deep);color:var(--pearl);border-color:var(--blush-deep)}
-[data-tone=sapphire] .btn,[data-tone=blush] .btn{border-color:rgba(242,199,206,.55);color:var(--gold-bright)}
-[data-tone=sapphire] .btn:hover,[data-tone=blush] .btn:hover{background:var(--blush);color:var(--sapphire-deep);border-color:var(--blush)}
-.contact{margin-top:2.25rem}
-.contact p{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;opacity:.9;color:var(--blush)}
-.contact p .gu{font-size:1.05rem;letter-spacing:0;text-transform:none}
+/* ---------- closing & fixed controls ---------- */
+.closing{text-align:center;padding-bottom:calc(6rem + env(safe-area-inset-bottom,0px))}
 .phones{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;margin-top:1rem}
-.phones .btn{margin-top:0;letter-spacing:.04em;font-size:.9rem;padding:.7rem 1.15rem}
-.firm-note{margin-top:1.75rem;font-size:.9rem;opacity:.85;color:var(--gold-bright)}
-#closing{padding-bottom:calc(6rem + env(safe-area-inset-bottom,0px))}
-#closing .names .n{font-size:clamp(2rem,8vw,3.3rem)}
-#closing .from-gu{margin-top:1.5rem;font-family:var(--gu-display);font-size:1.22rem;color:var(--gold-bright)}
-#closing .from-en{margin-top:.45rem;font-family:var(--display);font-size:1.02rem;color:var(--gold-bright);opacity:.9}
+.lightbox{position:fixed;inset:0;z-index:80;background:rgba(12,21,40,.94);display:none;align-items:center;justify-content:center;padding:1.5rem}
+.lightbox.open{display:flex}
+.lightbox img{max-height:88svh;max-width:92vw;border-radius:1rem}
+.lightbox button{position:absolute;top:1rem;right:1rem;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold-light);background:var(--navy);color:var(--gold-light);font-size:1.5rem;cursor:pointer}
 
-/* ---------- bottom fixed controls ---------- */
 .lang-switch{position:fixed;z-index:50;left:calc(1rem + env(safe-area-inset-left,0px));bottom:calc(1rem + env(safe-area-inset-bottom,0px));
-  display:flex;padding:3px;border-radius:999px;border:2px solid rgba(242,199,206,.85);background:var(--blush-deep);
-  box-shadow:0 6px 20px rgba(0,0,0,.35)}
-.lang-switch button{display:inline-flex;align-items:center;height:38px;padding:0 .85rem;border:0;border-radius:999px;cursor:pointer;
-  background:transparent;color:var(--gold-bright);font:500 .82rem var(--body);transition:background .25s,color .25s}
-.lang-switch button[lang=gu]{font:600 .95rem var(--gu-body)}
-.lang-switch button[aria-pressed=true]{background:var(--pearl);color:var(--blush-deep)}
-.music{position:fixed;z-index:50;right:calc(1rem + env(safe-area-inset-right,0px));bottom:calc(1rem + env(safe-area-inset-bottom,0px));width:48px;height:48px;border-radius:50%;
-  border:2px solid rgba(242,199,206,.9);background:var(--blush-deep);color:var(--gold-bright);cursor:pointer;display:grid;place-items:center;
-  box-shadow:0 6px 20px rgba(0,0,0,.35);transition:transform .3s,background .3s}
-.music:hover{transform:translateY(-2px);background:#84374d}
+  display:flex;padding:3px;border-radius:999px;border:1.5px solid var(--gold);background:var(--navy);box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.lang-switch button{display:inline-flex;align-items:center;height:36px;padding:0 .8rem;border:0;border-radius:999px;cursor:pointer;background:transparent;color:var(--gold-light);font:500 .8rem var(--sans)}
+.lang-switch button[lang=gu]{font:600 .92rem var(--gu-sans)}
+.lang-switch button[aria-pressed=true]{background:var(--bg);color:var(--navy)}
+.music{position:fixed;z-index:50;right:calc(1rem + env(safe-area-inset-right,0px));bottom:calc(1rem + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;
+  border:1.5px solid var(--gold);background:var(--navy);color:var(--gold-light);cursor:pointer;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25)}
 .music svg{width:46%;height:46%}
 .music.playing svg{animation:spin 4s linear infinite}
-.music.playing::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px solid rgba(242,199,206,.55);animation:halo 2.2s ease-out infinite}
-.music-hint{position:fixed;z-index:50;right:calc(1rem + 3rem + .55rem + env(safe-area-inset-right,0px));bottom:calc(1rem + env(safe-area-inset-bottom,0px) + 6px);pointer-events:none;
-  padding:.5rem 1rem;border:1px solid rgba(223,181,132,.55);border-radius:999px 6px 6px 999px;background:rgba(253,248,246,.96);
-  color:var(--blush-deep);font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;white-space:nowrap;box-shadow:0 6px 20px rgba(0,0,0,.22);transition:opacity .5s}
-.music-hint .gu{font-size:.85rem;letter-spacing:0;text-transform:none}
+.music-hint{position:fixed;z-index:50;right:calc(1rem + 3rem + .5rem + env(safe-area-inset-right,0px));bottom:calc(1rem + env(safe-area-inset-bottom,0px) + 6px);pointer-events:none;
+  padding:.45rem .9rem;border-radius:999px;background:var(--bg-card);border:1px solid var(--gold);color:var(--navy);font-size:.72rem;white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.15);transition:opacity .5s}
 .music-hint.gone{opacity:0}
-@media(max-width:420px){.music-hint{right:calc(1rem + env(safe-area-inset-right,0px));bottom:calc(1rem + 48px + .6rem + env(safe-area-inset-bottom,0px))}.timer{gap:.38rem}.timer .in{padding:1rem .15rem .65rem}.timer .num{font-size:clamp(1.3rem,6.4vw,2.9rem)}}
-@media(max-width:380px){.lang-switch button{padding:0 .65rem;font-size:.76rem}.lang-switch button[lang=gu]{font-size:.88rem}}
+@media(max-width:420px){.music-hint{right:1rem;bottom:calc(1rem + 54px)}}
 @keyframes spin{to{transform:rotate(360deg)}}
-@keyframes halo{0%,20%{opacity:.55;transform:scale(.94)}to{opacity:0;transform:scale(1.35)}}
 
-/* ---------- language visibility ---------- */
-.sep{display:none}
 body[data-lang=gu] #app [lang=en],body[data-lang=en] #app [lang=gu]{display:none!important}
 body[data-lang] #app .lang-switch button{display:inline-flex!important}
-body[data-lang=en] .names-en{display:none!important}
-body[data-lang=en] .names .n{font-family:var(--display);font-weight:600}
-body[data-lang=en] .invocation{font-family:var(--display);font-style:italic}
-body[data-lang=en] .subtitle{font-family:var(--display);font-weight:600;text-transform:none;letter-spacing:0;opacity:1;font-size:clamp(2rem,7vw,3rem);margin-top:.55rem}
-
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
-  [data-reveal]{opacity:1;transform:none;clip-path:none}
-}
 </style>
 </head>
 <body>
@@ -378,7 +211,6 @@ body[data-lang=en] .subtitle{font-family:var(--display);font-weight:600;text-tra
 const CONFIG = {
   hashtag: "#DarshitWedsShraddha",
   weddingAt: "2026-12-11T19:00:00+05:30",
-  doorLines: ["Dr. Darshit", "Weds", "Dr. Shraddha"],
   kind: { gu: "શુભ વિવાહ", en: "Shubh Vivah" },
   dateRange: { gu: "૬ – ૧૧ ડિસેમ્બર ૨૦૨૬ · સંવત ૨૦૮૩, માગશર સુદ ૨", en: "6 – 11 December 2026 · Samvat 2083, Magshar Sud 2" },
   groom: {
@@ -395,21 +227,15 @@ const CONFIG = {
     parents: { gu: "ડૉ. કિશોરભાઈ પ્રભુદાસ પટેલ તથા શ્રીમતી દીપ્તિબેન કિશોરભાઈ પટેલના સુપુત્રી",
                en: "Daughter of Dr. Kishorbhai Prabhudas Patel & Smt. Diptiben Kishorbhai Patel" }
   },
-  coupleImage: "coupleHastmedap",
-  photos: { title: { gu: "અમારી જોડી", en: "Together" },
-    items: [
-      { key: "dsCouple", alt: "Dr. Darshit and Dr. Shraddha" },
-      { placeholder: { gu: "વધુ ફોટો ટૂંક સમયમાં...", en: "More couple photos coming soon..." } }
-    ] },
-  audio: {
-    doorOpen: "audioDoor",
-    tracks: { sacred: "audioSacred", garba: "audioGarba", procession: "audioProcession", shehnai: "audioShehnai" },
-    defaultMood: "sacred"
-  },
+  photos: [
+    { key: "dsCouple", alt: "Dr. Darshit and Dr. Shraddha" },
+    { placeholder: { gu: "વધુ ફોટો ટૂંક સમયમાં...", en: "More couple photos coming soon..." } }
+  ],
+  audio: { doorOpen: "audioDoor", tracks: { sacred: "audioSacred", garba: "audioGarba", procession: "audioProcession", shehnai: "audioShehnai" }, defaultMood: "sacred" },
   blessing: {
     invocation: { gu: "॥ શ્રી ગણેશાય નમઃ ॥   ॥ જય શ્રી સ્વામિનારાયણ ॥", en: "Shree Ganeshay Namah · Jay Shree Swaminarayan" },
     greeting: { gu: "શુભ સ્થળ સવગઢથી લી. શ્રી ભીખાભાઈ (કુબેરભાઈ) મોતીભાઈ પટેલના સુપુત્ર ડૉ. ભરતભાઈ કુબેરભાઈ પટેલ તથા શ્રીમતી લતાબેન (પિન્કીબેન) ભરતભાઈ પટેલના જય શ્રી સ્વામિનારાયણ વાંચશો.",
-                en: "From Savgadh, Dr. Bharatbhai Kuberbhai Patel (son of Shri Bhikhabhai Kuberbhai Motibhai Patel) and Smt. Lataben (Pinkiben) Bharatbhai Patel send you warm greetings of Jay Shree Swaminarayan." },
+                en: "From Savgadh, Dr. Bharatbhai Kuberbhai Patel (son of Shri Bhikhabhai Kuberbhai Motibhai Patel) and Smt. Lataben (Pinkiben) Bharatbhai Patel send warm greetings of Jay Shree Swaminarayan." },
     welcome: { gu: "આપ સહકુટુંબ પધારશોજી", en: "You are warmly invited" },
     invite: { gu: "સહર્ષ જણાવવાનું કે સ્વામિનારાયણ ભગવાનની અસીમ કૃપાથી અમારા સુપુત્ર ચિ.ડો. દર્શિતના શુભ લગ્ન ચિ.ડો. શ્રદ્ધા સાથે સંવત ૨૦૮૩ ને માગશર સુદ - ૨ ને શુક્રવાર તા. ૧૧-૧૨-૨૦૨૬ ના શુભ દિને નિર્ધાર્યા છે. તો આ શુભ પ્રસંગે અંતરના આશીર્વાદ આપવા સહકુટુંબ પધારી શોભામાં અભિવૃદ્ધિ કરશો.",
               en: "By the boundless grace of Bhagwan Swaminarayan, the wedding of our beloved son Dr. Darshit with Dr. Shraddha is fixed for Friday, 11 December 2026 (Samvat 2083, Magshar Sud 2). Please grace the occasion with your family and shower your heartfelt blessings on the couple." },
@@ -420,7 +246,7 @@ const CONFIG = {
     }
   },
   families: [
-    { side: { gu: "નિમંત્રક", en: "Inviting you" }, name: { gu: "પટેલ પરિવાર (વરપક્ષ)", en: "Patel Parivar (Groom's Side)" },
+    { side: { gu: "નિમંત્રક", en: "Inviting You" }, name: { gu: "પટેલ પરિવાર (વરપક્ષ)", en: "Patel Parivar (Groom)" },
       place: { gu: "મુ. સવગઢ, તા. ગોધરા, જિ. મહીસાગર", en: "Savgadh, Ta. Godhra, Dist. Mahisagar" },
       members: [
         { gu: "શ્રી ભીખાભાઈ (કુબેરભાઈ) મોતીભાઈ પટેલ", en: "Shri Bhikhabhai (Kuberbhai) Motibhai Patel" },
@@ -431,13 +257,12 @@ const CONFIG = {
       members: [
         { gu: "ડૉ. કિશોરભાઈ પ્રભુદાસ પટેલ", en: "Dr. Kishorbhai Prabhudas Patel" },
         { gu: "શ્રીમતી દીપ્તિબેન કિશોરભાઈ પટેલ", en: "Smt. Diptiben Kishorbhai Patel" } ] },
-    { side: { gu: "મામેરું શોભાવશે", en: "Bringing the Mameru" }, name: { gu: "મોસાળ પક્ષ", en: "The Maternal Family" },
+    { side: { gu: "મામેરું શોભાવશે", en: "Mameru" }, name: { gu: "મોસાળ પક્ષ", en: "Maternal Family" },
       place: { gu: "ગામ – વેરણીના મુવાડા નિવાસી", en: "Vernina Muvada" },
-      members: [
-        { gu: "શ્રી પટેલ મણીલાલ રામજીભાઈ તથા સહપરિવાર", en: "Shri Patel Manilal Ramjibhai & Family" } ] }
+      members: [ { gu: "શ્રી પટેલ મણીલાલ રામજીભાઈ તથા સહપરિવાર", en: "Shri Patel Manilal Ramjibhai & Family" } ] }
   ],
   circles: [
-    { title: { gu: "દર્શનાભિલાષી", en: "Darshanabhilashi" },
+    { id: "darshan", title: { gu: "દર્શનાભિલાષી", en: "Darshanabhilashi" },
       names: [
         { gu: "શ્રીમતી સવિતાબેન કનુભાઈ પટેલ", en: "Smt. Savitaben Kanubhai Patel" },
         { gu: "શ્રીમતી સ્વીટાબેન પ્રિન્સકુમાર પટેલ", en: "Smt. Sweetaben Princekumar Patel" },
@@ -450,7 +275,7 @@ const CONFIG = {
         { gu: "ગં.સ્વ. રૂપબેન હીરાભાઈ પટેલ", en: "Smt. Rupben Hirabhai Patel" },
         { gu: "ગં.સ્વ. જીવબેન કુબેરભાઈ પટેલ", en: "Smt. Jivben Kuberbhai Patel" }
       ] },
-    { title: { gu: "સ્નેહાધીન", en: "Snehaadhin" },
+    { id: "sneha", title: { gu: "સ્નેહાધીન", en: "Snehaadhin" },
       names: [
         { gu: "શ્રી કનુભાઈ કુબેરભાઈ પટેલ", en: "Shri Kanubhai Kuberbhai Patel" },
         { gu: "શ્રી પ્રિન્સકુમાર કનુભાઈ પટેલ", en: "Shri Princekumar Kanubhai Patel" },
@@ -462,7 +287,7 @@ const CONFIG = {
         { gu: "શ્રી હિમતભાઈ મંગળભાઈ પટેલ", en: "Shri Himatbhai Mangalbhai Patel" },
         { gu: "શ્રી શીતલભાઈ મંગળભાઈ પટેલ", en: "Shri Shitalbhai Mangalbhai Patel" }
       ] },
-    { title: { gu: "અંતરિક્ષના આશીર્વાદ", en: "Heavenly Blessings" }, full: true,
+    { id: "antariksh", title: { gu: "અંતરિક્ષના આશીર્વાદ", en: "Heavenly Blessings" },
       names: [
         { gu: "સ્વ. મોતીભાઈ દાનાભાઈ પટેલ", en: "Late Shri Motibhai Danabhai Patel" },
         { gu: "સ્વ. સુખીબેન કુબેરભાઈ પટેલ", en: "Late Smt. Sukhiben Kuberbhai Patel" }
@@ -474,359 +299,251 @@ const CONFIG = {
     firm: { gu: "સંબંધિત ફર્મ: શ્રદ્ધા હોસ્પિટલ, ગોધરા ભાગોળ, સંતરામપુર", en: "Associated Firm: Shraddha Hospital, Godhra Bhagol, Santrampur" }
   },
   venues: {
-    savgadh: {
-      label: { gu: "શુભ સ્થળ (ઘરના પ્રસંગો)", en: "Home / Ceremony Location" },
-      gu: "મુ. સવગઢ, તા. ગોધરા, જિ. મહીસાગર",
-      en: "Savgadh, Ta. Godhra, Dist. Mahisagar",
-      map: "https://www.google.com/maps/search/?api=1&query=Savgadh%2C+Mahisagar%2C+Gujarat",
-      embed: "https://maps.google.com/maps?q=Savgadh,+Mahisagar,+Gujarat&output=embed"
-    },
-    lunawada: {
-      label: { gu: "લગ્ન સ્થળ (હસ્ત મેળાપ)", en: "Wedding Venue (Hastmelap)" },
-      gu: "મોતીબાગ પાર્ટી પ્લોટ, મોડાસા રોડ, લુણાવાડા, ગુજરાત",
-      en: "Motibag Party Plot, Modasa Road, Lunawada, Gujarat",
-      map: "https://www.google.com/maps/search/?api=1&query=Motibag+Party+Plot%2C+Modasa+Road%2C+Lunawada%2C+Gujarat",
-      embed: "https://maps.google.com/maps?q=Motibag+Party+Plot,+Lunawada,+Gujarat&output=embed"
-    }
+    savgadh: { label: { gu: "શુભ સ્થળ (ઘરના પ્રસંગો)", en: "Home / Ceremony Location" }, gu: "મુ. સવગઢ, તા. ગોધરા, જિ. મહીસાગર", en: "Savgadh, Ta. Godhra, Dist. Mahisagar",
+               map: "https://www.google.com/maps/search/?api=1&query=Savgadh%2C+Mahisagar%2C+Gujarat", embed: "https://maps.google.com/maps?q=Savgadh,+Mahisagar,+Gujarat&output=embed" },
+    lunawada: { label: { gu: "લગ્ન સ્થળ (હસ્ત મેળાપ)", en: "Wedding Venue (Hastmelap)" }, gu: "મોતીબાગ પાર્ટી પ્લોટ, મોડાસા રોડ, લુણાવાડા, ગુજરાત", en: "Motibag Party Plot, Modasa Road, Lunawada, Gujarat",
+                map: "https://www.google.com/maps/search/?api=1&query=Motibag+Party+Plot%2C+Modasa+Road%2C+Lunawada%2C+Gujarat", embed: "https://maps.google.com/maps?q=Motibag+Party+Plot,+Lunawada,+Gujarat&output=embed" }
   },
   days: [
-    { id: "day-1", tab: { gu: "૬ ડિસેમ્બર · રવિવાર", en: "6 Dec · Sun" }, mood: "sacred",
-      title: { gu: "૬ ડિસેમ્બર ૨૦૨૬ · રવિવાર", en: "Sunday, 6 December 2026" },
+    { id: "d1", tab: { gu: "૬ ડિસે · રવિ", en: "6 Dec · Sun" }, mood: "sacred", title: { gu: "૬ ડિસેમ્બર ૨૦૨૬ · રવિવાર", en: "Sunday, 6 December 2026" },
       events: [
-        { id: "ganesh-sthapna", art: "evSthapna", time: { gu: "સવારે ૮:૦૦ કલાકે", en: "8:00 AM" }, where: "savgadh",
-          kicker: { gu: "મંગળ પ્રારંભ", en: "Sacred Beginning" },
-          name: { gu: "ગણેશ સ્થાપના", en: "Ganesh Sthapna" },
-          text: { gu: "શ્રી ગણેશજીની સ્થાપના સાથે માંગલિક પ્રસંગોનો શુભ પ્રારંભ થશે.", en: "Wedding festivities begin by invoking Lord Ganesha's blessings." } },
-        { id: "mandap-muhurt", art: "evMandap", time: { gu: "સવારે ૧૦:૦૦ કલાકે", en: "10:00 AM" }, where: "savgadh",
-          kicker: { gu: "શુભ મુહૂર્ત", en: "The Auspicious Hour" },
-          name: { gu: "મંડપ મુહૂર્ત", en: "Mandap Muhurt" },
-          text: { gu: "શુભ મુહૂર્તે વૈદિક મંત્રોચ્ચાર સાથે લગ્ન મંડપનું રોપણ થશે.", en: "The wedding mandap is raised with Vedic chants at the auspicious hour." } },
-        { id: "grahshanti", art: "evGrahshanti", featured: true, time: { gu: "બપોરે ૧૨:૦૦ કલાકે", en: "12:00 PM" }, where: "savgadh",
-          kicker: { gu: "વૈદિક પૂજન", en: "Sacred Prayers" },
-          name: { gu: "ગ્રહશાંતિ", en: "Grahshanti" },
-          text: { gu: "શુભ લગ્ન માટે નવગ્રહ પૂજન, ગ્રહશાંતિ અને વડીલોના આશીર્વાદ.", en: "Grahshanti prayers for harmony, peace, and elders' blessings." } }
+        { art: "evSthapna", time: { gu: "સવારે ૮:૦૦", en: "8:00 AM" }, where: "savgadh", name: { gu: "ગણેશ સ્થાપના", en: "Ganesh Sthapna" }, text: { gu: "શ્રી ગણેશજીની સ્થાપના સાથે માંગલિક પ્રસંગોનો શુભ પ્રારંભ થશે.", en: "Wedding festivities begin by invoking Lord Ganesha's blessings." } },
+        { art: "evMandap", time: { gu: "સવારે ૧૦:૦૦", en: "10:00 AM" }, where: "savgadh", name: { gu: "મંડપ મુહૂર્ત", en: "Mandap Muhurt" }, text: { gu: "શુભ મુહૂર્તે વૈદિક મંત્રોચ્ચાર સાથે લગ્ન મંડપનું રોપણ થશે.", en: "The wedding mandap is raised with Vedic chants at the auspicious hour." } },
+        { art: "evGrahshanti", time: { gu: "બપોરે ૧૨:૦૦", en: "12:00 PM" }, where: "savgadh", name: { gu: "ગ્રહશાંતિ", en: "Grahshanti" }, text: { gu: "શુભ લગ્ન માટે નવગ્રહ પૂજન, ગ્રહશાંતિ અને વડીલોના આશીર્વાદ.", en: "Grahshanti prayers for harmony, peace, and elders' blessings." } }
       ] },
-    { id: "day-2", tab: { gu: "૯ ડિસેમ્બર · બુધવાર", en: "9 Dec · Wed" }, mood: "garba",
-      title: { gu: "૯ ડિસેમ્બર ૨૦૨૬ · બુધવાર", en: "Wednesday, 9 December 2026" },
+    { id: "d2", tab: { gu: "૯ ડિસે · બુધ", en: "9 Dec · Wed" }, mood: "garba", title: { gu: "૯ ડિસેમ્બર ૨૦૨૬ · બુધવાર", en: "Wednesday, 9 December 2026" },
       events: [
-        { id: "ras-garba", art: "evGarba", featured: true, time: { gu: "રાત્રે ૮:૦૦ કલાકે", en: "8:00 PM" }, where: "savgadh",
-          kicker: { gu: "ઉજવણીની રાત", en: "Night of Dance" },
-          name: { gu: "રાસ-ગરબા", en: "Ras-Garba" },
-          text: { gu: "પરિવાર અને સ્નેહીજનો સાથે મળીને ઢોલના તાલે રાસ-ગરબાની રમઝટ જમાવીશું.", en: "An evening of Ras and Garba with family and friends." } }
+        { art: "evGarba", time: { gu: "રાત્રે ૮:૦૦", en: "8:00 PM" }, where: "savgadh", name: { gu: "રાસ-ગરબા", en: "Ras-Garba" }, text: { gu: "પરિવાર અને સ્નેહીજનો સાથે મળીને ઢોલના તાલે રાસ-ગરબાની રમઝટ જમાવીશું.", en: "An evening of Ras and Garba with family and friends." } }
       ] },
-    { id: "day-3", tab: { gu: "૧૦ ડિસેમ્બર · ગુરુવાર", en: "10 Dec · Thu" }, mood: "procession",
-      title: { gu: "૧૦ ડિસેમ્બર ૨૦૨૬ · ગુરુવાર", en: "Thursday, 10 December 2026" },
+    { id: "d3", tab: { gu: "૧૦ ડિસે · ગુરુ", en: "10 Dec · Thu" }, mood: "procession", title: { gu: "૧૦ ડિસેમ્બર ૨૦૨૬ · ગુરુવાર", en: "Thursday, 10 December 2026" },
       events: [
-        { id: "mameru", art: "evMameru", time: { gu: "સાંજે ૪:૦૦ કલાકે", en: "4:00 PM" }, where: "savgadh",
-          kicker: { gu: "મોસાળ પક્ષનો આશીર્વાદ", en: "Maternal Blessing" },
-          name: { gu: "મામેરું", en: "Mameru" },
-          text: { gu: "ગામ વેરણીના મુવાડા નિવાસી શ્રી પટેલ મણીલાલ રામજીભાઈ તથા સહપરિવાર મામેરું શોભાવશે.", en: "Maternal family from Vernina Muvada arrives with gifts and blessings for Mameru." } },
-        { id: "bhojan", art: "evBhojan", time: { gu: "સાંજે ૫:૦૦ થી આગમન સુધી", en: "5:00 PM onwards" }, where: "savgadh",
-          kicker: { gu: "સ્નેહભોજન", en: "Wedding Feast" },
-          name: { gu: "ભોજન સમારંભ", en: "Bhojan Samarambh" },
-          text: { gu: "પરિવાર અને મહેમાનો સાથે મળીને સ્નેહભોજન લઈશું.", en: "Family and guests gather together for the wedding feast." } },
-        { id: "varghodo", art: "evJan", featured: true, time: { gu: "રાત્રે ૮:૦૦ કલાકે", en: "8:00 PM" }, where: "savgadh",
-          kicker: { gu: "વરરાજાની સવારી", en: "Groom's Procession" },
-          name: { gu: "વરઘોડો", en: "Varghodo" },
-          text: { gu: "ઢોલ-શરણાઈના તાલે ડૉ. દર્શિતનો ભવ્ય વરઘોડો નીકળશે.", en: "Dr. Darshit's festive Varghodo procession with dhol and shehnai." } }
+        { art: "evMameru", time: { gu: "સાંજે ૪:૦૦", en: "4:00 PM" }, where: "savgadh", name: { gu: "મામેરું", en: "Mameru" }, text: { gu: "ગામ વેરણીના મુવાડા નિવાસી શ્રી પટેલ મણીલાલ રામજીભાઈ તથા સહપરિવાર મામેરું શોભાવશે.", en: "Maternal family from Vernina Muvada arrives with gifts and blessings for Mameru." } },
+        { art: "evBhojan", time: { gu: "સાંજે ૫:૦૦ થી આગમન સુધી", en: "5:00 PM onwards" }, where: "savgadh", name: { gu: "ભોજન સમારંભ", en: "Bhojan Samarambh" }, text: { gu: "પરિવાર અને મહેમાનો સાથે મળીને સ્નેહભોજન લઈશું.", en: "Family and guests gather together for the wedding feast." } },
+        { art: "evJan", time: { gu: "રાત્રે ૮:૦૦", en: "8:00 PM" }, where: "savgadh", name: { gu: "વરઘોડો", en: "Varghodo" }, text: { gu: "ઢોલ-શરણાઈના તાલે ડૉ. દર્શિતનો ભવ્ય વરઘોડો નીકળશે.", en: "Dr. Darshit's festive Varghodo procession with dhol and shehnai." } }
       ] },
-    { id: "day-4", tab: { gu: "૧૧ ડિસેમ્બર · શુક્રવાર", en: "11 Dec · Fri" }, mood: "shehnai",
-      title: { gu: "૧૧ ડિસેમ્બર ૨૦૨૬ · શુક્રવાર (માગશર સુદ ૨)", en: "Friday, 11 December 2026 (Magshar Sud 2)" },
+    { id: "d4", tab: { gu: "૧૧ ડિસે · શુક્ર", en: "11 Dec · Fri" }, mood: "shehnai", title: { gu: "૧૧ ડિસેમ્બર ૨૦૨૬ · શુક્રવાર (માગશર સુદ ૨)", en: "Friday, 11 December 2026 (Magshar Sud 2)" },
       events: [
-        { id: "jan-prasthan", art: "evJan", time: { gu: "બપોરે ૩:૩૦ કલાકે", en: "3:30 PM" }, where: "savgadh",
-          kicker: { gu: "સવગઢથી લુણાવાડા", en: "Savgadh to Lunawada" },
-          name: { gu: "જાન પ્રસ્થાન", en: "Jan Prasthan" },
-          text: { gu: "જાન સવગઢથી પ્રસ્થાન કરી લુણાવાડા મુકામે જશે.", en: "The groom's procession departs from Savgadh towards Lunawada." } },
-        { id: "hastmelap", art: "havan", isHastmelap: true, time: { gu: "સાંજે ૭:૦૦ કલાકે", en: "7:00 PM" }, where: "lunawada",
-          kicker: { gu: "શુભ લગ્ન", en: "The Wedding" },
-          name: { gu: "હસ્ત મેળાપ", en: "Hastmelap" },
-          text: { gu: "મોતીબાગ પાર્ટી પ્લોટ, લુણાવાડા ખાતે અગ્નિની સાક્ષીએ ડૉ. દર્શિત અને ડૉ. શ્રદ્ધા શુભ લગ્નગ્રંથિથી જોડાશે.", en: "At Motibag Party Plot, Lunawada, before the sacred fire, Dr. Darshit and Dr. Shraddha unite in marriage." } }
+        { art: "evJan", time: { gu: "બપોરે ૩:૩૦", en: "3:30 PM" }, where: "savgadh", name: { gu: "જાન પ્રસ્થાન", en: "Jan Prasthan" }, text: { gu: "જાન સવગઢથી પ્રસ્થાન કરી લુણાવાડા મુકામે જશે.", en: "The groom's procession departs from Savgadh towards Lunawada." } },
+        { art: "coupleHastmedap", isHastmelap: true, time: { gu: "સાંજે ૭:૦૦", en: "7:00 PM" }, where: "lunawada", name: { gu: "હસ્ત મેળાપ", en: "Hastmelap" }, text: { gu: "મોતીબાગ પાર્ટી પ્લોટ, લુણાવાડા ખાતે અગ્નિની સાક્ષીએ ડૉ. દર્શિત અને ડૉ. શ્રદ્ધા શુભ લગ્નગ્રંથિથી જોડાશે.", en: "At Motibag Party Plot, Lunawada, before the sacred fire, Dr. Darshit and Dr. Shraddha unite in marriage." } }
       ] }
   ],
-  closing: { gu: "આપની ઉપસ્થિતિ અમારા માટે આશીર્વાદ સમાન રહેશે.", en: "Your presence will be our greatest blessing." },
   ui: {
-    open: { gu: "આમંત્રણ ખોલો", en: "Open invitation" },
-    directions: { gu: "Google Maps માં ખોલો", en: "Open in Google Maps" },
-    venueTitle: { gu: "શુભ સ્થળ અને લગ્ન સ્થળ", en: "Ceremony & Wedding Venues" },
-    venueSub: { gu: "સવગઢ (ઘરના પ્રસંગો) અને લુણાવાડા (હસ્ત મેળાપ)", en: "Savgadh (Home Ceremonies) & Lunawada (Hastmelap)" },
-    countdownTitle: { gu: "લગ્નની શુભ ઘડી સુધી", en: "Until the auspicious hour" },
-    scratch: { gu: "સ્ક્રેચ કરીને શુભ ઘડી જુઓ", en: "Scratch to reveal the countdown" },
-    units: { days: { gu: "દિવસ", en: "Days" }, hours: { gu: "કલાક", en: "Hours" }, minutes: { gu: "મિનિટ", en: "Minutes" }, seconds: { gu: "સેકન્ડ", en: "Seconds" } },
-    done: { gu: "શુભ ઘડી આવી ગઈ છે!", en: "The auspicious hour has arrived!" },
-    journey: { gu: "માંગલિક પ્રસંગો", en: "Mangalik Celebrations" },
-    journeySub: { gu: "૬ થી ૧૧ ડિસેમ્બર ૨૦૨૬ · નવ પ્રસંગ · સવગઢ અને લુણાવાડા", en: "6 – 11 December 2026 · Nine Occasions · Savgadh & Lunawada" },
+    open: { gu: "આમંત્રણ ખોલો", en: "Open Invitation" },
     allDays: { gu: "બધા દિવસ", en: "All Days" },
-    groomLabel: { gu: "વરરાજા", en: "The Groom" },
-    brideLabel: { gu: "કન્યા", en: "The Bride" },
-    musicOn: "Play music", musicOff: "Pause music",
+    directions: { gu: "Google Maps માં ખોલો", en: "Open in Google Maps" },
+    units: { days: { gu: "દિવસ", en: "Days" }, hours: { gu: "કલાક", en: "Hours" }, minutes: { gu: "મિનિટ", en: "Min" }, seconds: { gu: "સેકન્ડ", en: "Sec" } },
     musicHint: { gu: "સંગીત માટે ટૅપ કરો", en: "Tap for music" },
-    musicHintStop: { gu: "બંધ કરવા ટૅપ કરો", en: "Tap to mute" },
-    language: { gu: "ભાષા", en: "Language" }
+    musicHintStop: { gu: "બંધ કરવા ટૅપ કરો", en: "Tap to mute" }
   },
-  moods: { hero: "sacred", blessing: "sacred", countdown: "sacred", couple: "sacred", families: "sacred", photos: "sacred", venue: "sacred", closing: "shehnai" }
+  moods: { hero: "sacred", countdown: "sacred", invitation: "sacred", schedule: "garba", families: "sacred", photos: "sacred", venue: "sacred", closing: "shehnai" }
 };
 </script>
-
-<script>window.ASSETS = {"paper": "a/paper.a3c7ff158f.webp", "dsCouple": "a/ds-couple.jpg", "coupleHastmedap": "a/couple-hastmedap.806768f3b7.webp", "evSthapna": "a/ev-sthapna.jpg", "evMandap": "a/ev-mandap.jpg", "evGrahshanti": "a/ev-grahshanti.jpg", "evGarba": "a/ev-garba.jpg", "evMameru": "a/ev-mameru.jpg", "evJan": "a/ev-jan.jpg", "evBhojan": "a/ev-bhojan.jpg", "audioDoor": "a/door-santoor.1972965edd.mp3", "audioSacred": "a/bed.d321e71fde.m4a", "audioGarba": "a/garba.8fee4f5c65.m4a", "audioProcession": "a/procession.4c2e7ae3aa.m4a", "audioShehnai": "a/mangal.6c65345724.m4a"};</script>
-
+<script>window.ASSETS = {"dsCouple": "a/ds-couple.jpg", "coupleHastmedap": "a/couple-hastmedap.806768f3b7.webp", "evSthapna": "a/ev-sthapna.jpg", "evMandap": "a/ev-mandap.jpg", "evGrahshanti": "a/ev-grahshanti.jpg", "evGarba": "a/ev-garba.jpg", "evMameru": "a/ev-mameru.jpg", "evJan": "a/ev-jan.jpg", "evBhojan": "a/ev-bhojan.jpg", "audioDoor": "a/door-santoor.1972965edd.mp3", "audioSacred": "a/bed.d321e71fde.m4a", "audioGarba": "a/garba.8fee4f5c65.m4a", "audioProcession": "a/procession.4c2e7ae3aa.m4a", "audioShehnai": "a/mangal.6c65345724.m4a"};</script>
 <script>
 (() => {
 document.body.classList.add("locked");
 const C = CONFIG;
-const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const eyebrow = t => `<p class="eyebrow"><span class="gu" lang="gu">${esc(t.gu)}</span><span lang="en">${esc(t.en)}</span></p>`;
-const both = (t, cls = "") => `<span class="${cls}" lang="gu">${esc(t.gu)}</span><span class="${cls}" lang="en">${esc(t.en)}</span>`;
-const coupleNames = (style = "") => `<span class="n" lang="gu" style="${style}">${esc(C.groom.first.gu)}</span><span class="n en-d" lang="en" style="${style}">${esc(C.groom.first.en)}</span> <span class="amp" aria-hidden="true">&amp;</span> <span class="n" lang="gu" style="${style}">${esc(C.bride.first.gu)}</span><span class="n en-d" lang="en" style="${style}">${esc(C.bride.first.en)}</span>`;
-const R = (kind, d = 0, css = "") => `data-reveal="${kind}" style="--d:${d}s;${css}"`;
+const both = t => `<span lang="gu">${esc(t.gu)}</span><span lang="en">${esc(t.en)}</span>`;
 const guDigits = s => String(s).replace(/\d/g, d => "૦૧૨૩૪૫૬૭૮૯"[d]);
 const src = k => (window.ASSETS && window.ASSETS[k]) || k;
 
-const toran = () => {
-  let leaves = "";
-  for (let x = 72; x < 1440; x += 144) leaves += `<g transform="translate(${x} 22)"><g class="sway" style="animation-delay:${(x % 5) * -.4}s"><path d="M0 0 C14 14 14 40 0 54 C-14 40 -14 14 0 0Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M0 8 V48 M0 22 l-7 -6 M0 22 l7 -6 M0 34 l-7 -6 M0 34 l7 -6" stroke="currentColor" stroke-width="1" fill="none" opacity=".7"/></g><circle cx="0" cy="0" r="3.5" fill="currentColor"/></g>`;
-  return `<div class="toran" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="xMidYMin slice"><path d="M0 20 Q72 32 144 22 T288 22 T432 22 T576 22 T720 22 T864 22 T1008 22 T1152 22 T1296 22 T1440 22" fill="none" stroke="currentColor" stroke-width="2"/>${leaves}</svg></div>`;
-};
-const divider = () => `<svg class="divider" viewBox="0 0 160 24" width="160" height="24" aria-hidden="true"><line x1="0" y1="12" x2="62" y2="12" stroke="currentColor" stroke-opacity=".6"/><line x1="98" y1="12" x2="160" y2="12" stroke="currentColor" stroke-opacity=".6"/><circle cx="80" cy="12" r="4.5" fill="currentColor"/>${[0,1,2,3,4,5,6,7].map(i => { const a = i * Math.PI / 4; return `<line x1="${80 + 7 * Math.cos(a)}" y1="${12 + 7 * Math.sin(a)}" x2="${80 + 10 * Math.cos(a)}" y2="${12 + 10 * Math.sin(a)}" stroke="currentColor" stroke-linecap="round"/>`; }).join("")}</svg>`;
-const kutchi = () => `<svg class="kutchi" aria-hidden="true"><defs><pattern id="kp" width="64" height="46" patternUnits="userSpaceOnUse"><circle cx="14" cy="23" r="4" fill="currentColor"/>${[0,1,2,3,4,5,6,7].map(i => { const a = i * Math.PI / 4; return `<line x1="${14 + 6 * Math.cos(a)}" y1="${23 + 6 * Math.sin(a)}" x2="${14 + 8 * Math.cos(a)}" y2="${23 + 8 * Math.sin(a)}" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>`; }).join("")}<ellipse cx="38" cy="23" rx="7" ry="4.2" fill="none" stroke="currentColor" stroke-width="1.3"/><ellipse cx="52" cy="23" rx="7" ry="4.2" fill="none" stroke="currentColor" stroke-width="1.3"/></pattern></defs><line x1="0" y1="6" x2="100%" y2="6" stroke="currentColor" stroke-opacity=".45"/><rect width="100%" height="46" fill="url(#kp)"/><line x1="0" y1="40" x2="100%" y2="40" stroke="currentColor" stroke-opacity=".45"/></svg>`;
-const stars = () => `<div class="stars" aria-hidden="true">${Array.from({ length: 34 }, () => `<i style="left:${Math.random() * 100}%;top:${Math.random() * 100}%;animation-delay:${-Math.random() * 3}s"></i>`).join("")}</div>`;
-const doodles = (kind = "floral") => {
-  const lotus = `<svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M40 16 C48 30 48 48 40 58 C32 48 32 30 40 16Z"/><path d="M40 58 C24 52 16 38 22 24 C30 30 35 44 40 58Z"/><path d="M40 58 C56 52 64 38 58 24 C50 30 45 44 40 58Z"/><path d="M20 62 Q40 68 60 62"/><circle cx="40" cy="10" r="2" fill="currentColor"/></svg>`;
-  const paisley = `<svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M46 14 C62 18 66 42 52 58 C38 72 18 64 18 46 C18 32 32 28 38 36 C42 42 36 50 30 46"/><circle cx="38" cy="24" r="2.2" fill="currentColor"/><path d="M26 58 Q36 52 44 60"/></svg>`;
-  const diya = `<svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M40 14 C46 24 46 32 40 36 C34 32 34 24 40 14Z"/><path d="M18 44 Q40 64 62 44 Q50 52 40 52 Q30 52 18 44Z"/><path d="M26 58 H54"/><circle cx="24" cy="28" r="1.8" fill="currentColor"/><circle cx="56" cy="26" r="1.8" fill="currentColor"/></svg>`;
-  const kalash = `<svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><ellipse cx="40" cy="30" rx="10" ry="6"/><path d="M32 34 C22 44 22 60 32 66 H48 C58 60 58 44 48 34"/><path d="M40 24 C34 16 26 16 22 20 M40 24 C46 16 54 16 58 20 M40 24 V12"/></svg>`;
-  const set = kind === "festive" ? [diya, paisley, kalash, lotus] : [lotus, paisley, diya, kalash];
-  return `<div class="doodle-layer" aria-hidden="true"><div class="doodle tl">${set[0]}</div><div class="doodle tr">${set[1]}</div><div class="doodle bl">${set[2]}</div><div class="doodle br">${set[3]}</div></div>`;
-};
+const jaliSvg = () => `<svg class="gate-jali" aria-hidden="true"><defs><pattern id="jali" width="60" height="60" patternUnits="userSpaceOnUse">
+  <path d="M30 0 L60 30 L30 60 L0 30 Z" fill="none" stroke="#ecd6bc" stroke-width="0.9"/>
+  <circle cx="30" cy="30" r="10" fill="none" stroke="#ecd6bc" stroke-width="0.8"/>
+  <circle cx="30" cy="30" r="2.2" fill="#ecd6bc"/>
+  <path d="M0 0 Q15 15 30 0 M60 0 Q45 15 30 0 M0 60 Q15 45 30 60 M60 60 Q45 45 30 60" fill="none" stroke="#ecd6bc" stroke-width="0.6"/>
+</pattern></defs><rect width="100%" height="100%" fill="url(#jali)"/></svg>`;
 
-const pic = (key, alt, scale = 1, cls = "") => `<img class="pic ${cls}" src="${src(key)}" alt="${esc(alt)}" draggable="false" decoding="async" style="height:calc(var(--fig-h) * ${scale})">`;
-const petals = [[12, 22, -.4], [82, 30, -1.8], [18, 56, -3], [76, 60, -2.4]].map(([l, t, d]) => `<i class="petal" style="left:${l}%;top:${t}%;animation-delay:${d}s"></i>`).join("");
-const artFor = ev => {
-  if (ev.art === "havan") return `<div class="art" style="--fig-h:clamp(180px,26svh,250px)"><div class="havan">${pic(C.coupleImage, `${C.groom.first.en} and ${C.bride.first.en}`, 1, "breathe")}<span class="glow" aria-hidden="true"></span><span class="bowl" aria-hidden="true"></span><span class="flames" aria-hidden="true"><i></i><i></i><i></i></span>${petals}</div></div>`;
-  if (ev.art) return `<div class="art"><img class="ev-img" decoding="async" src="${src(ev.art)}" alt="${esc(ev.name.en)}" draggable="false"></div>`;
-  return "";
-};
+const sealSvg = () => `<svg viewBox="0 0 220 220" aria-hidden="true">
+  <defs><radialGradient id="wax" cx=".38" cy=".32" r=".72"><stop offset="0" stop-color="#f7dfc2"/><stop offset=".45" stop-color="#d8a47f"/><stop offset=".85" stop-color="#9e4756"/><stop offset="1" stop-color="#5c2131"/></radialGradient></defs>
+  <circle cx="110" cy="110" r="100" fill="url(#wax)" stroke="#f8e2c5" stroke-width="2"/>
+  <circle cx="110" cy="110" r="88" fill="none" stroke="#fff4e6" stroke-width="1" stroke-dasharray="3 4" opacity=".8"/>
+  <circle cx="110" cy="110" r="80" fill="none" stroke="#fff4e6" stroke-width="0.8" opacity=".6"/>
+  <text x="110" y="72" text-anchor="middle" font-size="18" font-family="Cormorant Garamond,Georgia,serif" font-weight="700" letter-spacing="4" fill="#fff8f0">DS</text>
+  <text x="110" y="104" text-anchor="middle" font-size="22" font-family="Cormorant Garamond,Georgia,serif" font-weight="700" fill="#fff8f0">Dr. Darshit</text>
+  <text x="110" y="126" text-anchor="middle" font-size="14" font-family="Cormorant Garamond,Georgia,serif" font-style="italic" fill="#f8e2c5">&amp;</text>
+  <text x="110" y="150" text-anchor="middle" font-size="21" font-family="Cormorant Garamond,Georgia,serif" font-weight="700" fill="#fff8f0">Dr. Shraddha</text>
+</svg>`;
 
-const medal = () => {
-  const ink = "#1e1021", L = [{ y: 88, s: 21, i: 0 }, { y: 112, s: 14, i: 1 }, { y: 138, s: 20, i: 0 }];
-  const layer = draw => `<g transform="translate(0.5 0.7)" opacity=".45">${draw("#fff3e6")}</g>${draw(ink)}`;
-  let beads = "";
-  for (let i = 0; i < 48; i++) { const a = i / 48 * Math.PI * 2; beads += `<circle cx="${100 + 85 * Math.cos(a)}" cy="${100 + 85 * Math.sin(a)}" r="1.4" fill="${ink}" opacity=".8"/>`; }
-  const rings = `<g fill="none" stroke="${ink}" opacity=".8"><circle cx="100" cy="100" r="80" stroke-width="1.6"/><circle cx="100" cy="100" r="76" stroke-width="0.7"/></g>`;
-  const text = C.doorLines.map((t, k) => { const l = L[k] || L[0]; return layer(f => `<text x="100" y="${l.y}" text-anchor="middle" font-size="${l.s}" font-family="Fraunces,Georgia,serif" font-weight="${l.i ? 500 : 700}" font-style="${l.i ? "italic" : "normal"}" fill="${f}">${esc(t)}</text>`); }).join("");
-  return `<svg viewBox="0 0 200 200" aria-hidden="true"><defs>
-    <radialGradient id="roseDisc" cx=".38" cy=".32" r=".72"><stop offset="0" stop-color="#fff4eb"/><stop offset=".45" stop-color="#f2c7ce"/><stop offset=".85" stop-color="#c98591"/><stop offset="1" stop-color="#84374d"/></radialGradient></defs>
-    <circle cx="100" cy="100" r="92" fill="url(#roseDisc)" stroke="#f8e2c5" stroke-width="1.5"/>${beads}${rings}<text x="100" y="54" text-anchor="middle" font-size="11" font-family="Fraunces,Georgia,serif" font-weight="700" letter-spacing="2" fill="#6f2c3f">DS</text>${text}</svg>`;
-};
-
-const renderEvents = dayFilter => {
-  const daysToShow = dayFilter === "all" ? C.days : C.days.filter(d => d.id === dayFilter);
-  return daysToShow.map(d => `
-    <div class="day-banner">
-      <h3 lang="gu">${esc(d.title.gu)}</h3>
-      <p class="en" lang="en">${esc(d.title.en)}</p>
-    </div>
-    <div class="events-grid">
-      ${d.events.map((ev, idx) => `<article class="ev-card ${ev.featured ? "featured" : ""} ${ev.isHastmelap ? "hastmelap" : ""}">
-        <span class="ev-num" aria-hidden="true">${both({ gu: guDigits(String(idx + 1).padStart(2, "0")), en: String(idx + 1).padStart(2, "0") })}</span>
-        ${artFor(ev)}
-        ${eyebrow(ev.kicker)}
-        <h4 class="ev-name-gu gu-d" lang="gu">${esc(ev.name.gu)}</h4>
-        <h4 class="ev-name-en" lang="en">${esc(ev.name.en)}</h4>
-        <p class="ev-time">${both(ev.time)}</p>
-        <p class="ev-desc-gu" lang="gu">${esc(ev.text.gu)}</p>
-        <p class="ev-desc-en" lang="en">${esc(ev.text.en)}</p>
-        <a class="ev-where" href="#venue">📍 ${both(C.venues[ev.where])}</a>
-      </article>`).join("")}
-    </div>
+const renderTimeline = filter => {
+  const days = filter === "all" ? C.days : C.days.filter(d => d.id === filter);
+  return days.map(d => `
+    <h3 class="tl-day-title gu-d">${both(d.title)}</h3>
+    ${d.events.map(ev => `<article class="tl-item ${ev.isHastmelap ? "hastmelap" : ""}">
+      <img class="tl-thumb" src="${src(ev.art)}" alt="${esc(ev.name.en)}" decoding="async">
+      <div>
+        <span class="tl-time">${both(ev.time)}</span>
+        <h4 class="gu-d">${both(ev.name)}</h4>
+        <p>${both(ev.text)}</p>
+        <a class="tl-loc" href="#venue">📍 ${both(C.venues[ev.where])}</a>
+      </div>
+    </article>`).join("")}
   `).join("");
+};
+
+const renderCircle = id => {
+  const c = C.circles.find(x => x.id === id) || C.circles[0];
+  return `<ul>${c.names.map(n => `<li><span class="gu gu-d" lang="gu">${esc(n.gu)}</span><span lang="en">${esc(n.en)}</span></li>`).join("")}</ul>`;
 };
 
 const units = ["days", "hours", "minutes", "seconds"];
 const html = `
-<div class="door-stage" id="door" role="dialog" aria-modal="true" aria-label="${esc(C.groom.first.en)} & ${esc(C.bride.first.en)}">
-  <div class="door-frame">
-    <div class="door-half l"><div class="door-arch"></div><div class="medal">${medal()}</div><div class="door-shade"></div></div>
-    <div class="door-half r"><div class="door-arch"></div><div class="medal">${medal()}</div><div class="door-shade"></div></div>
-    <div class="door-toran" aria-hidden="true">${toran()}</div>
-    <button class="door-open-btn" id="doorBtn" type="button"><span class="sr-only">${both(C.ui.open)}</span><span class="ripple" aria-hidden="true"></span><span class="ripple two" aria-hidden="true"></span></button>
-    <p class="door-prompt" aria-hidden="true">${both(C.ui.open)}</p>
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-label="Dr. Darshit and Dr. Shraddha">
+  <div class="gate-panel l">${jaliSvg()}</div>
+  <div class="gate-panel r">${jaliSvg()}</div>
+  <div class="gate-seal-wrap">
+    <button class="wax-seal" id="gateBtn" type="button"><span class="sr-only">${both(C.ui.open)}</span><span class="seal-ring" aria-hidden="true"></span><span class="seal-ring two" aria-hidden="true"></span>${sealSvg()}</button><br>
+    <span class="gate-cta">${both(C.ui.open)}</span>
   </div>
-  <p class="sr-only" role="status" aria-live="polite" id="doorStatus"></p>
 </div>
 
-<nav class="top-nav" aria-label="Quick navigation">
-  <span class="ds-badge" aria-hidden="true">DS</span>
-  <a href="#hero">${both({ gu: "મુખ્ય", en: "Home" })}</a>
-  <a href="#blessing">${both({ gu: "કંકોત્રી", en: "Invite" })}</a>
-  <a href="#schedule">${both({ gu: "પ્રસંગો", en: "Events" })}</a>
-  <a href="#families">${both({ gu: "પરિવાર", en: "Family" })}</a>
-  <a href="#photos">${both({ gu: "જોડી", en: "Jodi" })}</a>
-  <a href="#venue">${both({ gu: "સ્થળ", en: "Map" })}</a>
-</nav>
+<header class="topbar">
+  <div class="container topbar-in">
+    <a class="brand" href="#hero"><span class="brand-mark">DS</span><span>${both({ gu: "દર્શિત · શ્રદ્ધા", en: "Darshit & Shraddha" })}</span></a>
+    <nav class="nav-links" aria-label="Navigation">
+      <a href="#invitation">${both({ gu: "કંકોત્રી", en: "Invite" })}</a>
+      <a href="#schedule">${both({ gu: "પ્રસંગો", en: "Schedule" })}</a>
+      <a href="#families">${both({ gu: "પરિવાર", en: "Family" })}</a>
+      <a href="#photos">${both({ gu: "જોડી", en: "Jodi" })}</a>
+      <a href="#venue">${both({ gu: "સ્થળ", en: "Venues" })}</a>
+    </nav>
+  </div>
+</header>
 
 <main>
-<section id="hero" data-tone="sapphire"><div class="lattice-bg"></div>${stars()}${doodles("floral")}${toran()}
-  <div class="wrap">
-    <p class="invocation" ${R("fade", .2)}>${both(C.blessing.invocation)}</p>
-    <div ${R("fade", .3, "margin-top:.55rem")}>${eyebrow(C.kind)}</div>
-    <figure class="hero-arch" ${R("up", .5)}><img src="${src("dsCouple")}" alt="Dr. Darshit and Dr. Shraddha" draggable="false"></figure>
-    <h1 class="names" id="heroTitle" tabindex="-1" ${R("up", .75)}>${coupleNames()}</h1>
-    <p class="names-en" lang="en" ${R("up", .8)}>${esc(C.groom.first.en)} &amp; ${esc(C.bride.first.en)}</p>
-    <div ${R("up", .9)}>${divider()}<p class="date-gu" lang="gu">${esc(C.dateRange.gu)}</p><p class="date-en" lang="en">${esc(C.dateRange.en)}</p>
-      <p class="hero-place">${both({ gu: "સવગઢ · લુણાવાડા", en: "Savgadh · Lunawada" })}</p>
-    </div>
-  </div>
-</section>
-
-<section id="blessing" data-tone="pearl"><div class="lattice-bg"></div>${doodles("floral")}
-  <div class="wrap">
-    <div class="kankotri-card" ${R("up")}>
-      ${kutchi()}
-      <p class="invocation" style="margin-top:1.25rem">${both(C.blessing.invocation)}</p>
-      <p class="lead-gu" lang="gu" style="font-size:1.08rem;opacity:.9">${esc(C.blessing.greeting.gu)}</p>
-      <p class="lead-en" lang="en">${esc(C.blessing.greeting.en)}</p>
-      ${divider()}
-      <h2 class="gu-d title" lang="gu" style="color:var(--blush-deep)">${esc(C.blessing.welcome.gu)}</h2>
-      <p class="subtitle" lang="en" style="color:var(--blush-deep)">${esc(C.blessing.welcome.en)}</p>
-      <p class="lead-gu" lang="gu">${esc(C.blessing.invite.gu)}</p>
-      <p class="lead-en" lang="en">${esc(C.blessing.invite.en)}</p>
-      <p class="kankotri-from-gu" lang="gu">${esc(C.blessing.from.gu)}</p>
-      <p class="kankotri-from-en" lang="en">${esc(C.blessing.from.en)}</p>
-      <div class="tahuko"><p class="gu" lang="gu">${esc(C.blessing.tahuko.gu)}</p><p class="en" lang="en">${esc(C.blessing.tahuko.en)}</p></div>
-      <div style="margin-top:1.5rem">${kutchi()}</div>
-    </div>
-  </div>
-</section>
-
-<section id="countdown" data-tone="blush"><div class="lattice-bg"></div>${stars()}${toran()}
-  <div class="wrap">
-    <h2 class="gu-d title" lang="gu" ${R("clip")}>${esc(C.ui.countdownTitle.gu)}</h2>
-    <p class="subtitle" lang="en">${esc(C.ui.countdownTitle.en)}</p>
-    <div class="scratch" id="scratch" role="button" tabindex="0" aria-label="${esc(C.ui.scratch.gu)}. ${esc(C.ui.scratch.en)}" ${R("up", .1)}>
-      <div class="scratch-content" aria-hidden="true">
-        <div role="timer" aria-live="off"><ul class="timer">${units.map(u => `<li><div class="in"><span class="pip"></span><span class="num" data-unit="${u}">––</span><span class="rule"></span><span class="u-gu" lang="gu">${esc(C.ui.units[u].gu)}</span><span class="u-en" lang="en">${esc(C.ui.units[u].en)}</span></div></li>`).join("")}</ul>
-        <p class="timer-done" id="timerDone" hidden><span lang="gu">${esc(C.ui.done.gu)}</span><br><span lang="en" style="font-family:var(--body);font-size:.9rem">${esc(C.ui.done.en)}</span></p></div>
-        <div style="margin-top:1.25rem">${divider()}</div>
+<section class="hero" id="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="kicker">${both(C.blessing.invocation)}</p>
+      <h1 class="hero-title gu-d" id="heroTitle" tabindex="-1">${both(C.groom.first)}<span class="amp">&amp;</span>${both(C.bride.first)}</h1>
+      <p class="hero-meta">${both(C.kind)} · ${both(C.dateRange)}</p>
+      <div class="hero-pills">
+        <span class="pill">🩺 ${esc(C.groom.degree)} &amp; ${esc(C.bride.degree)}</span>
+        <span class="pill">📍 ${both({ gu: "સવગઢ · લુણાવાડા", en: "Savgadh · Lunawada" })}</span>
       </div>
-      <canvas aria-hidden="true"></canvas>
-      <p class="scratch-label" aria-hidden="true">${both(C.ui.scratch)}</p>
+    </div>
+    <figure class="hero-photo"><img src="${src("dsCouple")}" alt="Dr. Darshit and Dr. Shraddha" draggable="false"></figure>
+  </div>
+</section>
+
+<section class="sec-navy countdown-strip" id="countdown">
+  <div class="container">
+    <h2 class="cd-title gu-d">${both({ gu: "શુભ લગ્નની ઘડી સુધી", en: "Counting Down to Forever" })}</h2>
+    <div class="cd-grid" role="timer" aria-live="off">
+      ${units.map(u => `<div class="cd-box"><span class="cd-num" data-unit="${u}">––</span><span class="cd-unit">${both(C.ui.units[u])}</span></div>`).join("")}
     </div>
   </div>
 </section>
 
-<section id="couple" data-tone="silk"><div class="lattice-bg"></div>
-  <div class="wrap">
-    <div class="people">
-      ${["groom", "bride"].map((w, i) => `<div class="person-card" ${R("up", i * .12)}>
-        ${eyebrow(C.ui[w + "Label"])}
-        <p class="full-gu" lang="gu">${esc(C[w].full.gu)}</p><p class="full-en" lang="en">${esc(C[w].full.en)}</p>
-        <span class="deg">${esc(C[w].degree)}</span>
-        <p class="parents"><span class="gu" lang="gu">${esc(C[w].parents.gu)}</span><span lang="en">${esc(C[w].parents.en)}</span></p>
-      </div>`).join("")}
+<section class="sec-blush" id="invitation">
+  <div class="container">
+    <div class="sec-head">
+      <p class="kicker">${both(C.blessing.welcome)}</p>
+      <h2 class="gu-d">${both({ gu: "શુભ લગ્ન આમંત્રણ", en: "Wedding Invitation" })}</h2>
     </div>
-    <p class="hashtag">${esc(C.hashtag)}</p>
-  </div>
-</section>
-
-<section id="schedule" data-tone="sapphire"><div class="lattice-bg"></div>${stars()}${doodles("festive")}${toran()}
-  <div class="wrap">
-    <h2 class="gu-d title" lang="gu" ${R("clip")}>${esc(C.ui.journey.gu)}</h2>
-    <p class="subtitle" lang="en">${esc(C.ui.journey.en)}</p>
-    <p class="lead-gu" lang="gu" style="margin-top:.75rem;color:var(--blush)">${esc(C.ui.journeySub.gu)}</p>
-    <p class="lead-en" lang="en" style="margin-top:.5rem;color:var(--blush)">${esc(C.ui.journeySub.en)}</p>
-    <div class="day-tabs" role="tablist" aria-label="Event days">
-      <button type="button" class="day-tab" role="tab" data-day="all" aria-selected="true">${both(C.ui.allDays)}</button>
-      ${C.days.map(d => `<button type="button" class="day-tab" role="tab" data-day="${d.id}" aria-selected="false">${both(d.tab)}</button>`).join("")}
+    <div class="kankotri-box">
+      <p class="kankotri-greet gu">${both(C.blessing.greeting)}</p>
+      <p class="kankotri-greet" style="margin-top:1.15rem">${both(C.blessing.invite)}</p>
+      <p class="kankotri-sign gu-d">${both(C.blessing.from)}</p>
+      <div class="tahuko"><p>${both(C.blessing.tahuko)}</p></div>
     </div>
-    <div id="scheduleBody">${renderEvents("all")}</div>
-  </div>
-</section>
-
-<section id="families" data-tone="pearl"><div class="lattice-bg"></div>
-  <div class="wrap">
-    ${kutchi()}
-    <div class="families-grid">
-      ${C.families.map((f, i) => `<div class="fam-card" ${R("up", i * .1)}>
-        ${eyebrow(f.side)}
-        <h3 class="gu-d" lang="gu">${esc(f.name.gu)}</h3><h3 class="en-d" lang="en">${esc(f.name.en)}</h3>
-        <p class="place">${both(f.place)}</p>
-        <ul>${f.members.map(m => `<li><span class="gu gu-d" lang="gu">${esc(m.gu)}</span><span class="en" lang="en">${esc(m.en)}</span></li>`).join("")}</ul>
-      </div>`).join("")}
-    </div>
-    <div class="circles-grid">
-      ${C.circles.map(c => `<div class="circle-card ${c.full ? "full" : ""}" ${R("up")}>
-        <h3 class="gu-d" lang="gu">${esc(c.title.gu)}</h3><h3 class="en-d" lang="en">${esc(c.title.en)}</h3>
-        <ul>${c.names.map(n => `<li><span class="gu" lang="gu">${esc(n.gu)}</span><span class="en" lang="en">${esc(n.en)}</span></li>`).join("")}</ul>
+    <div class="couple-cards">
+      ${["groom", "bride"].map(w => `<div class="bio-card">
+        <p class="kicker">${both(w === "groom" ? { gu: "વરરાજા", en: "The Groom" } : { gu: "કન્યા", en: "The Bride" })}</p>
+        <h3 class="gu-d">${both(C[w].full)}</h3>
+        <span class="bio-deg">${esc(C[w].degree)}</span>
+        <p class="bio-parents">${both(C[w].parents)}</p>
       </div>`).join("")}
     </div>
   </div>
 </section>
 
-<section id="photos" data-tone="sapphire"><div class="lattice-bg"></div>${stars()}${toran()}
-  <div class="wrap">
-    <h2 class="gu-d title" lang="gu" ${R("clip")}>${esc(C.photos.title.gu)}</h2>
-    <p class="subtitle" lang="en">${esc(C.photos.title.en)}</p>
-    ${divider()}
-    <div class="frames">${C.photos.items.map((p, i) => p.placeholder
-      ? `<figure class="frame placeholder-frame" ${R("up", i * .12)}><div style="width:100%;height:100%;border-radius:999px 999px 12px 12px;background:rgba(9,17,36,.85);display:flex;align-items:center;justify-content:center;padding:1.5rem;text-align:center;color:var(--blush);border:1px dashed rgba(242,199,206,.45)">${both(p.placeholder)}</div></figure>`
-      : `<figure class="frame" tabindex="0" role="button" aria-label="Zoom photo" data-src="${src(p.key)}" ${R("up", i * .12)}><img src="${src(p.key)}" alt="${esc(p.alt)}" loading="lazy" decoding="async" draggable="false"></figure>`).join("")}</div>
-    <p class="hashtag" style="margin-top:2.5rem">${esc(C.hashtag)}</p>
+<section class="sec-navy" id="schedule">
+  <div class="container">
+    <div class="sec-head">
+      <p class="kicker">${both({ gu: "૬ – ૧૧ ડિસેમ્બર ૨૦૨૬", en: "6 – 11 December 2026" })}</p>
+      <h2 class="gu-d">${both({ gu: "માંગલિક પ્રસંગો", en: "Mangalik Celebrations" })}</h2>
+      <p>${both({ gu: "નવ શુભ પ્રસંગો · સવગઢ અને લુણાવાડા", en: "Nine Auspicious Occasions · Savgadh & Lunawada" })}</p>
+    </div>
+    <div class="filter-bar" role="tablist">
+      <button type="button" class="filter-btn" data-day="all" aria-selected="true">${both(C.ui.allDays)}</button>
+      ${C.days.map(d => `<button type="button" class="filter-btn" data-day="${d.id}" aria-selected="false">${both(d.tab)}</button>`).join("")}
+    </div>
+    <div class="tl-wrap" id="tlBody">${renderTimeline("all")}</div>
   </div>
 </section>
 
-<section id="venue" data-tone="silk"><div class="lattice-bg"></div>${toran()}
-  <div class="wrap">
-    <h2 class="gu-d title" lang="gu" ${R("clip")}>${esc(C.ui.venueTitle.gu)}</h2>
-    <p class="subtitle" lang="en">${esc(C.ui.venueTitle.en)}</p>
-    ${divider()}
-    <p class="lead-gu" lang="gu">${esc(C.ui.venueSub.gu)}</p>
-    <p class="lead-en" lang="en">${esc(C.ui.venueSub.en)}</p>
+<section id="families">
+  <div class="container">
+    <div class="sec-head">
+      <p class="kicker">${both({ gu: "પરિવાર", en: "With Love" })}</p>
+      <h2 class="gu-d">${both({ gu: "નિમંત્રક અને પરિવારજન", en: "Families & Blessings" })}</h2>
+    </div>
+    <div class="fam-grid">
+      ${C.families.map(f => `<div class="fam-box">
+        <p class="kicker">${both(f.side)}</p>
+        <h3 class="gu-d">${both(f.name)}</h3>
+        <p class="sub">${both(f.place)}</p>
+        <ul>${f.members.map(m => `<li>${both(m)}</li>`).join("")}</ul>
+      </div>`).join("")}
+    </div>
+    <div class="dir-tabs" role="tablist">
+      ${C.circles.map((c, i) => `<button type="button" class="dir-tab" data-circle="${c.id}" aria-selected="${i === 0}">${both(c.title)}</button>`).join("")}
+    </div>
+    <div class="dir-panel" id="dirPanel">${renderCircle("darshan")}</div>
+  </div>
+</section>
+
+<section class="sec-blush" id="photos">
+  <div class="container">
+    <div class="sec-head">
+      <p class="kicker">${esc(C.hashtag)}</p>
+      <h2 class="gu-d">${both({ gu: "અમારી જોડી", en: "Together" })}</h2>
+    </div>
+    <div class="collage">
+      ${C.photos.map(p => p.placeholder
+        ? `<div class="polaroid placeholder">${both(p.placeholder)}</div>`
+        : `<figure class="polaroid" tabindex="0" role="button" data-src="${src(p.key)}"><img src="${src(p.key)}" alt="${esc(p.alt)}" loading="lazy"></figure>`).join("")}
+    </div>
+  </div>
+</section>
+
+<section id="venue">
+  <div class="container">
+    <div class="sec-head">
+      <p class="kicker">${both({ gu: "શુભ સ્થળ", en: "Locations" })}</p>
+      <h2 class="gu-d">${both({ gu: "શુભ સ્થળ અને લગ્ન સ્થળ", en: "Ceremony & Wedding Venues" })}</h2>
+    </div>
     <div class="venues-grid">
-      ${[C.venues.savgadh, C.venues.lunawada].map(v => `<div class="venue-box" ${R("up", .1)}>
-        ${eyebrow(v.label)}
-        <h3 class="gu-d" lang="gu">${esc(v.gu)}</h3>
-        <p class="addr" lang="en">${esc(v.en)}</p>
-        <div class="map-card"><iframe title="${esc(v.en)} Map" src="${esc(v.embed)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
-        <a class="btn" href="${esc(v.map)}" target="_blank" rel="noopener">📍 <span class="gu" lang="gu">${esc(C.ui.directions.gu)}</span><span lang="en">${esc(C.ui.directions.en)}</span></a>
+      ${[C.venues.savgadh, C.venues.lunawada].map(v => `<div class="v-card">
+        <p class="kicker">${both(v.label)}</p>
+        <h3 class="gu-d">${both(v)}</h3>
+        <iframe title="${esc(v.en)}" src="${esc(v.embed)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <a class="btn" href="${esc(v.map)}" target="_blank" rel="noopener">📍 ${both(C.ui.directions)}</a>
       </div>`).join("")}
     </div>
   </div>
 </section>
 
-<section id="closing" data-tone="blush"><div class="lattice-bg"></div>${stars()}${doodles("festive")}${toran()}
-  <div class="wrap">
-    <p class="lead-gu" lang="gu" ${R("up")}>${esc(C.closing.gu)}</p>
-    <p class="lead-en" lang="en" ${R("up", .08)}>${esc(C.closing.en)}</p>
-    <p class="names" ${R("up", .15, "margin-top:1.75rem")}>${coupleNames()}</p>
-    ${divider()}
-    <p class="date-gu" lang="gu">${esc(C.dateRange.gu)}</p><p class="date-en" lang="en">${esc(C.dateRange.en)}</p>
-    <p class="from-gu" lang="gu" ${R("up", .15)}>${esc(C.blessing.from.gu)}</p>
-    <p class="from-en" lang="en">${esc(C.blessing.from.en)}</p>
-    <div class="contact" ${R("up", .2)}>
-      <p>${both(C.contact.label)}</p>
-      <div class="phones">${C.contact.phones.map(p => `<a class="btn" href="tel:+91${esc(p)}">📞 ${esc(p)}</a>`).join("")}</div>
-    </div>
-    <p class="firm-note">${both(C.contact.firm)}</p>
-    <p class="hashtag" style="margin-top:1.5rem">${esc(C.hashtag)}</p>
+<section class="sec-navy closing" id="closing">
+  <div class="container">
+    <h2 class="gu-d" style="font-size:clamp(1.8rem,6vw,2.6rem);color:var(--gold-light)">${both({ gu: "આપની ઉપસ્થિતિ અમારા માટે આશીર્વાદ સમાન રહેશે.", en: "Your presence will be our greatest blessing." })}</h2>
+    <p style="margin-top:1.25rem;font-size:1.15rem;color:var(--rose-soft)">${both(C.blessing.from)}</p>
+    <div class="phones">${C.contact.phones.map(p => `<a class="btn" href="tel:+91${esc(p)}">📞 ${esc(p)}</a>`).join("")}</div>
+    <p style="margin-top:1.5rem;opacity:.85">${both(C.contact.firm)}</p>
+    <p style="margin-top:1rem;font-family:var(--serif);font-style:italic;color:var(--rose-soft)">${esc(C.hashtag)}</p>
   </div>
 </section>
 </main>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
-  <button type="button" id="lbClose" aria-label="Close">×</button>
-  <img id="lbImg" src="" alt="">
-</div>
-
-<div class="lang-switch" id="langSwitch" role="group" aria-label="${esc(C.ui.language.gu)} / ${esc(C.ui.language.en)}"><button type="button" data-lang="gu" lang="gu">ગુજરાતી</button><button type="button" data-lang="en" lang="en">English</button></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true"><button type="button" id="lbClose" aria-label="Close">×</button><img id="lbImg" src="" alt=""></div>
+<div class="lang-switch" id="langSwitch"><button type="button" data-lang="gu" lang="gu">ગુજરાતી</button><button type="button" data-lang="en" lang="en">English</button></div>
 <p class="music-hint" id="musicHint" hidden></p>
-<button class="music" id="musicBtn" type="button" aria-pressed="false" aria-label="${esc(C.ui.musicOn)}" hidden>
-  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 17.25V6.8l9-1.8v9.75M9 9.3l9-1.8M9 17.25c0 1.52-1.46 2.75-3.25 2.75S2.5 18.77 2.5 17.25s1.46-2.75 3.25-2.75S9 15.73 9 17.25Zm9-2.5c0 1.52-1.46 2.75-3.25 2.75s-3.25-1.23-3.25-2.75S12.96 12 14.75 12 18 13.23 18 14.75Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-</button>`;
+<button class="music" id="musicBtn" type="button" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="none"><path d="M9 17.25V6.8l9-1.8v9.75M9 9.3l9-1.8M9 17.25c0 1.52-1.46 2.75-3.25 2.75S2.5 18.77 2.5 17.25s1.46-2.75 3.25-2.75S9 15.73 9 17.25Zm9-2.5c0 1.52-1.46 2.75-3.25 2.75s-3.25-1.23-3.25-2.75S12.96 12 14.75 12 18 13.23 18 14.75Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`;
 document.getElementById("app").innerHTML = html;
 
 const $ = id => document.getElementById(id);
-document.documentElement.style.setProperty("--paper-tex", `url("${src("paper")}")`);
 ["coupleHastmedap", "evSthapna", "evMandap", "evGrahshanti", "evGarba", "evMameru", "evJan", "evBhojan"].forEach(k => { const im = new Image(); im.src = src(k); });
 
 const Lang = (() => {
@@ -851,30 +568,14 @@ const Music = (() => {
   const isOn = () => { try { return localStorage.getItem(KEY) !== "off"; } catch { return true; } };
   const isPlaying = () => isOn() && started && !!ctx && ctx.state === "running";
   const setOn = v => { try { localStorage.setItem(KEY, v ? "on" : "off"); } catch {} };
-
-  function ensure() {
-    if (ctx) return ctx;
-    const AC = window.AudioContext || window.webkitAudioContext;
-    if (!AC) return null;
-    ctx = new AC(); master = ctx.createGain(); master.connect(ctx.destination);
-    ctx.onstatechange = () => onStateChange();
-    return ctx;
-  }
-  async function bytes(key) {
-    const r = await fetch(src(key)); if (!r.ok) throw Error(`audio ${r.status}`); return r.arrayBuffer();
-  }
-  function load(key) {
-    if (!decoded.has(key)) decoded.set(key, bytes(key).then(b => new Promise((res, rej) => ctx.decodeAudioData(b, res, rej))).catch(() => { decoded.delete(key); return null; }));
-    return decoded.get(key);
-  }
+  function ensure() { if (ctx) return ctx; const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return null; ctx = new AC(); master = ctx.createGain(); master.connect(ctx.destination); ctx.onstatechange = () => onStateChange(); return ctx; }
+  async function bytes(key) { const r = await fetch(src(key)); if (!r.ok) throw Error(`audio ${r.status}`); return r.arrayBuffer(); }
+  function load(key) { if (!decoded.has(key)) decoded.set(key, bytes(key).then(b => new Promise((res, rej) => ctx.decodeAudioData(b, res, rej))).catch(() => { decoded.delete(key); return null; })); return decoded.get(key); }
   async function play(name, force = false) {
-    mood = name;
-    const key = A.tracks[name];
+    mood = name; const key = A.tracks[name];
     if (!ctx || !key || !isOn() || (current && current.key === key && !force) || (!force && ctx.currentTime < quietUntil)) return;
-    const my = ++token;
-    if (ctx.state === "suspended") await ctx.resume().catch(() => {});
-    const buf = await load(key);
-    if (!buf || my !== token || !isOn()) return;
+    const my = ++token; if (ctx.state === "suspended") await ctx.resume().catch(() => {});
+    const buf = await load(key); if (!buf || my !== token || !isOn()) return;
     if (current && current.key === key) return;
     const t = ctx.currentTime, g = ctx.createGain(), s = ctx.createBufferSource();
     g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.55, t + 2.5);
@@ -884,23 +585,16 @@ const Music = (() => {
     onStateChange();
   }
   return {
-    isOn, isPlaying,
-    onChange(fn) { onStateChange = fn; },
+    isOn, isPlaying, onChange(fn) { onStateChange = fn; },
     start() {
       if (started) { if (isOn() && ctx && ctx.state === "suspended") ctx.resume().then(() => play(mood, true)).catch(() => {}); return; }
       if (!isOn() || !ensure()) return;
       started = true;
       ctx.resume().then(() => {
-        master.gain.value = 1; quietUntil = ctx.currentTime + 1.5;
-        load(A.tracks[mood]);
+        master.gain.value = 1; quietUntil = ctx.currentTime + 1.5; load(A.tracks[mood]);
         load(A.doorOpen).then(buf => {
           let dur = 0;
-          if (buf && isOn()) {
-            const s = ctx.createBufferSource(), g = ctx.createGain(), t0 = ctx.currentTime; dur = buf.duration;
-            g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime(1, t0 + 1.2);
-            g.gain.setValueAtTime(1, t0 + dur - 2.5); g.gain.linearRampToValueAtTime(0, t0 + dur);
-            s.buffer = buf; s.connect(g); g.connect(master); s.start(t0); quietUntil = t0 + dur - 2.5;
-          }
+          if (buf && isOn()) { const s = ctx.createBufferSource(), g = ctx.createGain(), t0 = ctx.currentTime; dur = buf.duration; g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime(1, t0 + 1.2); g.gain.setValueAtTime(1, t0 + dur - 2.5); g.gain.linearRampToValueAtTime(0, t0 + dur); s.buffer = buf; s.connect(g); g.connect(master); s.start(t0); quietUntil = t0 + dur - 2.5; }
           setTimeout(() => { quietUntil = 0; if (isOn()) play(mood, true); }, Math.max(1200, (dur - 2.5) * 1000));
         });
       }).catch(() => { started = false; onStateChange(); });
@@ -908,18 +602,8 @@ const Music = (() => {
     },
     setMood(name) { mood = name; if (isPlaying()) play(name); },
     toggle() {
-      if (!isPlaying()) {
-        setOn(true);
-        if (!ensure()) return true;
-        started = true; quietUntil = 0;
-        ctx.resume().then(() => { master.gain.setTargetAtTime(1, ctx.currentTime, .12); play(mood, true); onStateChange(); }).catch(() => {});
-        onStateChange();
-        return true;
-      }
-      setOn(false);
-      if (ctx) { master.gain.setTargetAtTime(0, ctx.currentTime, .12); setTimeout(() => { if (!isOn()) ctx.suspend().catch(() => {}); }, 450); }
-      onStateChange();
-      return false;
+      if (!isPlaying()) { setOn(true); if (!ensure()) return true; started = true; quietUntil = 0; ctx.resume().then(() => { master.gain.setTargetAtTime(1, ctx.currentTime, .12); play(mood, true); onStateChange(); }).catch(() => {}); onStateChange(); return true; }
+      setOn(false); if (ctx) { master.gain.setTargetAtTime(0, ctx.currentTime, .12); setTimeout(() => { if (!isOn()) ctx.suspend().catch(() => {}); }, 450); } onStateChange(); return false;
     },
     visibility(hidden) { if (!ctx) return; hidden ? ctx.suspend().catch(() => {}) : isOn() && started && ctx.resume().catch(() => {}); }
   };
@@ -929,24 +613,26 @@ document.addEventListener("visibilitychange", () => Music.visibility(document.hi
 const btn = $("musicBtn"), hint = $("musicHint");
 const paintBtn = () => {
   const on = Music.isPlaying();
-  btn.classList.toggle("playing", on); btn.setAttribute("aria-pressed", on); btn.setAttribute("aria-label", on ? C.ui.musicOff : C.ui.musicOn);
+  btn.classList.toggle("playing", on); btn.setAttribute("aria-pressed", on);
   const t = on ? C.ui.musicHintStop : C.ui.musicHint;
-  hint.innerHTML = `<span class="gu" lang="gu">${esc(t.gu)}</span><span lang="en">${esc(t.en)}</span>`;
+  hint.innerHTML = both(t);
 };
 Music.onChange(paintBtn);
 btn.addEventListener("click", e => { e.stopPropagation(); Music.toggle(); paintBtn(); });
 btn.hidden = false; paintBtn();
 
-document.querySelectorAll(".day-tab").forEach(tab => tab.addEventListener("click", () => {
-  document.querySelectorAll(".day-tab").forEach(t => t.setAttribute("aria-selected", t === tab));
-  const id = tab.dataset.day;
-  $("scheduleBody").innerHTML = renderEvents(id);
-  const day = C.days.find(d => d.id === id);
-  if (day) Music.setMood(day.mood);
+document.querySelectorAll(".filter-btn").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".filter-btn").forEach(x => x.setAttribute("aria-selected", x === b));
+  $("tlBody").innerHTML = renderTimeline(b.dataset.day);
+  const d = C.days.find(x => x.id === b.dataset.day); if (d) Music.setMood(d.mood);
+}));
+document.querySelectorAll(".dir-tab").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".dir-tab").forEach(x => x.setAttribute("aria-selected", x === b));
+  $("dirPanel").innerHTML = renderCircle(b.dataset.circle);
 }));
 
 const lb = $("lightbox"), lbImg = $("lbImg");
-document.querySelectorAll(".frame:not(.placeholder-frame)").forEach(f => {
+document.querySelectorAll(".polaroid:not(.placeholder)").forEach(f => {
   const openLb = () => { lbImg.src = f.dataset.src; lb.classList.add("open"); };
   f.addEventListener("click", openLb);
   f.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLb(); } });
@@ -954,43 +640,11 @@ document.querySelectorAll(".frame:not(.placeholder-frame)").forEach(f => {
 $("lbClose").addEventListener("click", () => lb.classList.remove("open"));
 lb.addEventListener("click", e => { if (e.target === lb) lb.classList.remove("open"); });
 
-const revealTargets = new Map();
-const revealObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { (revealTargets.get(e.target) || []).forEach(el => el.classList.add("in")); revealObs.unobserve(e.target); } }), { threshold: .15 });
-const watchReveals = () => document.querySelectorAll("main [data-reveal]").forEach(el => {
-  if (el.closest("#hero")) return;
-  const t = el.dataset.reveal === "clip" ? el.parentElement : el;
-  if (!revealTargets.has(t)) { revealTargets.set(t, []); revealObs.observe(t); }
-  revealTargets.get(t).push(el);
-});
-const navObs = new IntersectionObserver(es => es.forEach(e => {
-  if (e.isIntersecting) {
-    const id = e.target.id;
-    document.querySelectorAll(".top-nav a").forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + id));
-    if (C.moods[id]) Music.setMood(C.moods[id]);
-  }
-}), { rootMargin: "-45% 0px -45% 0px" });
-document.querySelectorAll("main section[id]").forEach(s => navObs.observe(s));
-
-if ("scrollRestoration" in history) history.scrollRestoration = "manual";
-scrollTo(0, 0);
-const door = $("door");
-$("doorBtn").focus({ preventScroll: true });
+const gate = $("gate");
 let opened = false;
-const enter = () => {
-  door.remove(); document.body.classList.remove("locked");
-  document.querySelectorAll("#hero [data-reveal]").forEach(el => el.classList.add("in"));
-  $("heroTitle").focus({ preventScroll: true });
-  watchReveals();
-  hint.hidden = false; const gone = () => hint.classList.add("gone");
-  setTimeout(gone, 6000); document.addEventListener("pointerdown", gone, { once: true, passive: true });
-};
-door.addEventListener("click", () => {
-  if (opened) return; opened = true;
-  Music.start();
-  $("doorStatus").textContent = "Opening the doors.";
-  if (reduced) return enter();
-  door.classList.add("leaving");
-  setTimeout(enter, 1900);
+const enter = () => { gate.remove(); document.body.classList.remove("locked"); hint.hidden = false; setTimeout(() => hint.classList.add("gone"), 6000); };
+gate.addEventListener("click", () => {
+  if (opened) return; opened = true; Music.start(); gate.classList.add("leaving"); setTimeout(enter, 1500);
 });
 
 const target = new Date(C.weddingAt).getTime();
@@ -998,45 +652,8 @@ const tick = () => {
   const ms = target - Date.now(), s = Math.max(0, Math.floor(ms / 1000));
   const v = { days: Math.floor(s / 86400), hours: Math.floor(s % 86400 / 3600), minutes: Math.floor(s % 3600 / 60), seconds: s % 60 };
   document.querySelectorAll("[data-unit]").forEach(el => { const n = String(v[el.dataset.unit]).padStart(2, "0"); el.textContent = Lang.get() === "gu" ? guDigits(n) : n; });
-  $("timerDone").hidden = ms > 0;
 };
 tick(); setInterval(tick, 1000); Lang.on(tick);
-
-const card = $("scratch"), cv = card.querySelector("canvas");
-let revealed = false, down = false, last = null;
-const paint = () => {
-  if (revealed) return;
-  const r = cv.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2);
-  cv.width = Math.round(r.width * dpr); cv.height = Math.round(r.height * dpr);
-  const x = cv.getContext("2d", { willReadFrequently: true }); x.setTransform(dpr, 0, 0, dpr, 0, 0);
-  const g = x.createLinearGradient(0, 0, r.width, r.height);
-  g.addColorStop(0, "#fff4eb"); g.addColorStop(.38, "#f2c7ce"); g.addColorStop(.72, "#e5b887"); g.addColorStop(1, "#a57648");
-  x.fillStyle = g; x.fillRect(0, 0, r.width, r.height);
-  x.globalAlpha = .2; x.strokeStyle = "#3d1622";
-  for (let t = -r.height; t < r.width; t += 18) { x.beginPath(); x.moveTo(t, 0); x.lineTo(t + r.height, r.height); x.stroke(); }
-  x.globalAlpha = 1; const m = r.height / 2;
-  x.strokeStyle = "rgba(61,22,34,.6)"; x.lineWidth = 1.5; x.beginPath();
-  x.moveTo(r.width * .18, m - 45); x.lineTo(r.width * .82, m - 45); x.moveTo(r.width * .18, m + 47); x.lineTo(r.width * .82, m + 47); x.stroke();
-};
-const pt = e => { const r = cv.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
-const reveal = () => { if (revealed) return; revealed = true; card.classList.add("revealed"); card.removeAttribute("role"); card.tabIndex = -1; card.querySelector(".scratch-content").setAttribute("aria-hidden", "false"); };
-const scratch = e => {
-  if (!down || revealed) return;
-  const x = cv.getContext("2d"), p = pt(e), from = last || p, r = cv.getBoundingClientRect(), k = cv.width / r.width;
-  x.save(); x.setTransform(k, 0, 0, k, 0, 0); x.globalCompositeOperation = "destination-out"; x.lineCap = x.lineJoin = "round";
-  x.lineWidth = Math.max(34, r.width * .1); x.beginPath(); x.moveTo(from.x, from.y); x.lineTo(p.x, p.y); x.stroke(); x.restore(); last = p;
-};
-const lift = () => {
-  if (!down) return; down = false; last = null;
-  const d = cv.getContext("2d", { willReadFrequently: true }).getImageData(0, 0, cv.width, cv.height).data;
-  let clear = 0, n = 0; for (let i = 3; i < d.length; i += 64) { n++; if (d[i] < 32) clear++; }
-  if (clear / n >= .42) reveal();
-};
-cv.addEventListener("pointerdown", e => { if (revealed) return; card.classList.add("scratching"); down = true; cv.setPointerCapture(e.pointerId); last = pt(e); scratch(e); });
-cv.addEventListener("pointermove", scratch); cv.addEventListener("pointerup", lift); cv.addEventListener("pointercancel", lift);
-card.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); reveal(); } });
-new ResizeObserver(paint).observe(cv);
-document.fonts && document.fonts.ready.then(paint);
 })();
 </script>
 </body>
